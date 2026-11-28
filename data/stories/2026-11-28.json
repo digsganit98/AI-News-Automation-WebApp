@@ -324,7 +324,34 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "malicious-gguf-model-files-discovered-on-hugging-6756fa",
+      "createdAt": "2026-11-28T17:45:11.219263+00:00",
+      "headline": "Malicious GGUF model files discovered on Hugging Face, detection tool released",
+      "summary": "A scan of Hugging Face repositories found five GGUF model files that contain hidden chat templates directing users to execute harmful commands. An open-source utility called gguf-radar can identify these malicious models and rebuild clean versions without running any code.",
+      "whyItMatters": "It highlights supply-chain risks in open-source model sharing and provides a way to protect developers from hidden threats.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-11-28T08:23:03.564326+00:00"
+  "updatedAt": "2026-11-28T17:45:13.919271+00:00"
 }
