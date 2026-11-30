@@ -1,0 +1,618 @@
+{
+  "date": "2026-11-30",
+  "runs": [
+    {
+      "runAt": "2026-11-30T00:36:20.826206+00:00",
+      "newItems": 24,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1430,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.830167Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.859850Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 919,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.860167Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.860380Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 94,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.860495Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.860636Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.860731Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.860821Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.860908Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.860992Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861077Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861119Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861148Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861303Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861332Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861422Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861531Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861623Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861707Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.861917Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-11-30T00:36:20.862010Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.862096Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.862787Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.862882Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-11-30T00:36:20.862966Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.863050Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.863134Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.863220Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 27,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.863306Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 7,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.863439Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-11-30T00:36:20.863924Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.864043Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.864153Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 16,
+          "error": null,
+          "checkedAt": "2026-11-30T00:36:20.864184Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: kandinskylab/Kandinsky-ImageSR-2.0",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 397,
+        "trendingScore": 305,
+        "task": "image-to-image"
+      },
+      "id": "3edc0087da837b70",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+      "publishedAt": "2026-11-29T22:49:00Z",
+      "excerpt": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "39c7f3cb7f29b9c3",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+      "publishedAt": "2026-11-29T20:05:00Z",
+      "excerpt": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM for VPC access. Now, your agents mount your file systems…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "607236f3e9cacc88",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+      "publishedAt": "2026-11-29T10:00:00Z",
+      "excerpt": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpace now includes an AI agent that works alongside them, configured for their role and governed by organizational policies. There are no separate AI tools to install, configure, or secure, so users start working with their agent from their first login. Whether a developer needs code written and…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "ed246cc85b611da0",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "AWS Transform for mainframe introduces a modernization build agent (preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "excerpt": "AWS Transform for mainframe now includes, in preview, a modernization build agent that builds the modernized application from approved requirements. Previously, teams built service by service with their coding agents and coordinated each hand-off by hand, where a business rule could be dropped. With this launch, teams modernizing mainframe applications can build anything from a single business function to an entire application in one automated build, from a recommended architecture that their…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "ad8398ae3e2ce310",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "excerpt": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with lineage from source data through model training and deployment, so you and your AI agents can trace any model to its source data in minutes. You have full visibility into how every model is built, accelerating model customization and deployment workloads for machine learning (ML)…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "d0ff1c177b15d5b1",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Why Ontology Matters in the Age of Generative AI",
+      "url": "https://medium.com/@mellowlaunch1975/why-ontology-matters-in-the-age-of-generative-ai-9d357107b3ef?source=rss------generative_ai-5",
+      "publishedAt": "2026-11-29T22:49:31Z",
+      "excerpt": "Why Ontology Matters in the Age of Generative AI Continue reading on Medium »",
+      "author": "Mellowlaunch",
+      "extra": {},
+      "id": "c3b2f370ae83261d",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "What 14,000 Article Generation Cycles Taught Me About AI-Generated Content Quality",
+      "url": "https://medium.com/@sales_36441/what-14-000-article-generation-cycles-taught-me-about-ai-generated-content-quality-cf3d72dae6d9?source=rss------generative_ai-5",
+      "publishedAt": "2026-11-29T22:48:18Z",
+      "excerpt": "An AI draft can sound ready to publish while answering a different question from the one your reader arrived with. Polished prose makes it… Continue reading on Medium »",
+      "author": "Sean Williams",
+      "extra": {},
+      "id": "c9996440200cab98",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Before You Ship an AI Agent: Ten Practices, Measured",
+      "url": "https://collin-smith.medium.com/before-you-ship-an-ai-agent-ten-practices-measured-46aaf060000c?source=rss------generative_ai-5",
+      "publishedAt": "2026-11-29T19:25:21Z",
+      "excerpt": "What a seven-article build on AWS measured: a fixed workflow beat the agents, tool design took misses from 5 to 0, no attack moved a… Continue reading on Medium »",
+      "author": "Collin Smith",
+      "extra": {},
+      "id": "892198d05c022c98",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Your AI-generated Draft Isn’t Finished. It’s Just The Beginning.",
+      "url": "https://medium.com/@manav_agarwal/your-ai-generated-draft-isnt-finished-it-s-just-the-beginning-2e4388bcf6be?source=rss------generative_ai-5",
+      "publishedAt": "2026-11-29T19:10:04Z",
+      "excerpt": "Just because the first draft was done in a second doesn’t mean sending it does. Continue reading on Medium »",
+      "author": "Manav Agarwal",
+      "extra": {},
+      "id": "4109d3bfcb89c8c9",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "LangChain vs LangGraph: What They Are and When to Use Each",
+      "url": "https://medium.com/@rchaitanya/langchain-vs-langgraph-what-they-are-and-when-to-use-each-d608a95d10fe?source=rss------generative_ai-5",
+      "publishedAt": "2026-11-29T19:01:44Z",
+      "excerpt": "A plain-English guide to the two most popular frameworks for building AI agents. Continue reading on Medium »",
+      "author": "Chaitanya Reddy",
+      "extra": {},
+      "id": "980bf908e8231423",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "publishedAt": "2026-11-29T21:46:02Z",
+      "excerpt": "",
+      "author": "nettlin",
+      "extra": {
+        "points": 271,
+        "comments": 160,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50692564"
+      },
+      "id": "1af241637b31e81c",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Big Bang Boom Solutions Doubles Down on Tamil Nadu to Set Up Strategic Technologies and Manufacturing Hub - India's News.Net",
+      "url": "https://www.indiasnews.net/news/279470733/big-bang-boom-solutions-doubles-down-on-tamil-nadu-to-set-up-strategic-technologies-and-manufacturing-hub",
+      "publishedAt": "2026-11-28T15:45:00Z",
+      "excerpt": "## Big Bang Boom Solutions Doubles Down on Tamil Nadu to Set Up Strategic Technologies and Manufacturing Hub. 28 Nov 2026, 15:45 GMT+. Chennai (Tamil Nadu) [India], November 28: Big Bang Boom Solutions Private Limited (BBBS), a Chennai-based technology company specialising in advanced solutions for Defence, Space and Clean Energy, today signed a Memorandum of Understanding (MoU) with the Government of Tamil Nadu. The MoU was signed by BBBS Co-founder & CTO Dr. Shivaraman Ramaswamy at a special…",
+      "author": null,
+      "extra": {
+        "query": "Coimbatore artificial intelligence startup news",
+        "score": 0.04
+      },
+      "id": "6c59abf0a7ed9a19",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Sapiovestis Capital Announces Business Scope Clarification and December Testing Milestone for Vestiqa AI Trading System - USA Today",
+      "url": "https://www.usatoday.com/press-release/story/61087/sapiovestis-capital-announces-business-scope-clarification-and-december-testing-milestone-for-vestiqa-ai-trading-system/",
+      "publishedAt": "2026-11-29T08:59:02Z",
+      "excerpt": "# Sapiovestis Capital Announces Business Scope Clarification and December Testing Milestone for Vestiqa AI Trading System. ***Company Reaffirms Focus on Investment Education and Financial Technology Research as Vestiqa Prepares for Core Node Testing in December 2026***. **DENVER, CO — November 29, 2026** — Sapiovestis Capital Investment Academy (“Sapiovestis”) today issued an official company announcement clarifying its business activities, reaffirming its focus on investment education and…",
+      "author": null,
+      "extra": {
+        "query": "Coimbatore artificial intelligence startup news",
+        "score": 0.034
+      },
+      "id": "94d4cebfd0fc17e6",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs - WSJ",
+      "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+      "publishedAt": "2026-11-29T10:30:00Z",
+      "excerpt": "With technology stocks swinging wildly, investors are debating whether expectations for artificial intelligence have gotten out of hand. In drug discovery, they already have. Earlier this month, investors handed $5 billion to a startup that uses AI to design drugs. It has yet to test a single medicine in humans. The financing, led by Sequoia Capital and Greenoaks with Andreessen Horowitz joining in, values Alphabet spinoff Isomorphic Labs at a reported $50 billion. Copyright ©2026 Dow Jones &…",
+      "author": null,
+      "extra": {
+        "query": "Coimbatore artificial intelligence startup news",
+        "score": 0.03
+      },
+      "id": "5cc31cfa5570adf9",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Is the newsletter business slowing down? - TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "publishedAt": "2026-11-29T20:20:12Z",
+      "excerpt": "# Is the newsletter business slowing down? A new report in The Wall Street Journal examines how newsletter platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and the threat of artificial intelligence. Substack’s revenue growth is slowing, according to the WSJ, while Beehiiv missed its third quarter revenue target. However, Substack reportedly told staff that it’s now focused on spending the $100 million Series C raised last year, and Beehiiv CEO Tyler Denk…",
+      "author": null,
+      "extra": {
+        "query": "Coimbatore artificial intelligence startup news",
+        "score": 0.024
+      },
+      "id": "8617621803e42f0c",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "AI-driven memory chip price surge weighs on smartphone demand in India: Report - India's News.Net",
+      "url": "https://www.indiasnews.net/news/279470959/ai-driven-memory-chip-price-surge-weighs-on-smartphone-demand-in-india-report",
+      "publishedAt": "2026-11-28T13:26:00Z",
+      "excerpt": "New Delhi [India], November 28 (ANI): Rising demand for memory chips from the artificial intelligence (AI) industry is contributing to higher component prices and weighing on smartphone demand in India, even as electronics manufacturers continue to report strong revenue growth, according to a sector update report by 360 ONE Capital. The brokerage noted that the strong revenue growth recorded by electronics manufacturing services (EMS) companies during the July-September quarter of FY27 masks…",
+      "author": null,
+      "extra": {
+        "query": "Coimbatore artificial intelligence startup news",
+        "score": 0.022
+      },
+      "id": "32e12a1e11a91950",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Best VPN for Claude and Claude Code in 2026 - Gizmodo",
+      "url": "https://gizmodo.com/best-vpn/claude",
+      "publishedAt": "2026-11-29T10:15:06Z",
+      "excerpt": "Best VPN Best VPN for Claude: Top 5 Picks Tested in 2026. # Best VPN for Claude: Top 5 Picks Tested in 2026. By the end of a working week, Claude has seen more of your life than most coworkers: the contract you asked it to tighten, the code you pasted in, the message you weren’t sure how to word. Keeping that traffic away from a shared office network or public Wi-Fi is a sensible reason to look for a VPN for Claude. Not if one condition is met, and it has nothing to do with which VPN you buy.…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.178
+      },
+      "id": "61cd00af87c3fb76",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Self-Hosted AI Security, Egress Controls, and Defense-in-Depth for Enterprise Environments + Video - Howl.Link",
+      "url": "https://t.co/qiVFI67K7X",
+      "publishedAt": "2026-11-29T23:10:25Z",
+      "excerpt": "# Self-Hosted AI Security, Egress Controls, and Defense-in-Depth for Enterprise Environments + Video. When organizations deploy AI assistants without strict egress filtering, least-privilege identity mappings, or isolated compute boundaries, prompts and model-connected tools can become vectors for sensitive data exposure and unauthorized actions. Self-hosted AI architectures paired with built-in network egress controls and cybersecurity guardrails aim to keep model weights, inference logs, and…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.021
+      },
+      "id": "296c2db9b25603e6",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Nvidia faces a troubling new threat in four countries - TheStreet",
+      "url": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries",
+      "publishedAt": "2026-11-28T22:03:00Z",
+      "excerpt": "# Nvidia faces a troubling new threat in four countries. New US export restrictions disrupt AI server shipments, raising questions about Nvidia’s international growth. Nvidia’s artificial intelligence business faces another unexpected challenge involving four countries that are major destinations for advanced computing equipment. After US restrictions tightened access to advanced semiconductors, Nvidia (NVDA) told its manufacturing partners to stop shipping AI servers to Malaysia, Singapore,…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.006
+      },
+      "id": "44a6bf185e4b2915",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Israel needs self-criticism, not self-demonization - Ynetnews",
+      "url": "https://www.ynetnews.com/opinions-analysis/article/rkdk2xfyqx",
+      "publishedAt": "2026-11-29T02:04:00Z",
+      "excerpt": "## Opinion: The controversial 'Mosquito Protocol' documentary is proof that Israel is a democracy capable of engaging in self-criticism and soul-searching, but exposing wrongdoing is only half the story when the media fails to investigate the conflict's wider context. The controversial film broadcast late last week by Israel's public broadcaster raises questions of morality, the purity of arms, the righteousness of Israel's cause, diplomatic collapse and the demonization of Israel. It must be…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.005
+      },
+      "id": "d6582c176253deae",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "GPT-4 versus resident in summarising ophthalmological clinical documentation: a randomised, double-masked study - Nature",
+      "url": "https://www.nature.com/articles/s41433-026-05070-3",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "excerpt": "GPT-4 versus resident in summarising ophthalmological clinical documentation: a randomised, double-masked study. We conducted a masked paired evaluation comparing GPT-4-generated with resident-generated documentation. Each case generated a general practitioner (GP) referral letter and structured clinical summary from two ophthalmology residents, with 2-4 years of postgraduate ophthalmology training, and from GPT-4. GPT-4 was accessed using ChatGPT with structured prompts; resident comparator…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.165
+      },
+      "id": "d441e1b5eb64c4cd",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "My students ask me why they should memorize facts in the age of AI. Here’s what I tell them. - Business Insider",
+      "url": "https://www.businessinsider.com/cambridge-professor-explains-why-students-need-facts-ai-era-2026-11",
+      "publishedAt": "2026-11-29T10:31:02Z",
+      "excerpt": "This as-told-to essay is based on a conversation with Henry Shevlin, speaking in his capacity as an Associate Professor at the Leverhulme Centre for the Future of Intelligence, University of Cambridge. I can vividly remember a time in 2016, when I was teaching in New York, when a student said: \"We don't need to learn facts anymore, right? I have heard students say that internalized knowledge is perhaps less important now because ChatGPT can take on so much work and it is easier to pull up…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.052
+      },
+      "id": "aafa1faf15f35b74",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Human Mathematicians Can’t Understand the AI Proof of the Riemann Hypothesis - Futurism",
+      "url": "https://futurism.com/artificial-intelligence/human-mathematicians-cant-understand-ai-riemann",
+      "publishedAt": "2026-11-28T12:49:00Z",
+      "excerpt": "# Human Mathematicians Can’t Understand the AI Proof of the Riemann Hypothesis. Levent Alpöge, a Turkish-American mathematician and Anthropic employee, released the proof, which he created with the help of the company’s AI model Claude, in the form of the programming language Lean on Friday. Mathematicians are already scrambling to understand it, but that’s hard to do, since the Lean formalization is represented as millions of lines of code, rather than a format intended to be read by humans.…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.036
+      },
+      "id": "a7de24f2c7f37ea2",
+      "collectedAt": "2026-11-30T00:36:20.826206+00:00"
+    }
+  ],
+  "updatedAt": "2026-11-30T00:36:20.826206+00:00"
+}
