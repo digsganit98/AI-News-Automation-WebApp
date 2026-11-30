@@ -108,7 +108,304 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "amazon-sagemaker-ai-launches-model-evaluation-an-d2efea",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "Amazon SageMaker AI launches model evaluation and monitoring optimizer",
+      "summary": "Amazon SageMaker AI has released an optimizer that uses an AI agent to help engineers build and monitor models meeting specific quality, latency, and cost goals. The workflow connects data preparation, evaluation, and deployment into a single process in select regions.",
+      "whyItMatters": "It streamlines the operational workflow for deploying production-ready machine learning models by automating evaluation criteria.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-bedrock-guardrails-introduces-stateful-sa-2791e5",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "Amazon Bedrock Guardrails introduces stateful safety features for chat assistants",
+      "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in a gated preview designed for multi-turn chat applications and AI agents. The tool evaluates incoming requests against the system prompt and session history rather than treating each message in isolation.",
+      "whyItMatters": "Stateful evaluation improves context retention and security enforcement across extended multi-turn conversations.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "aws-agentcore-payments-enables-embedded-checkout-c3c836",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "AWS AgentCore payments enables embedded checkout for shopping agents",
+      "summary": "AWS has launched AgentCore payments to let developers integrate checkout functionality directly into shopping agents. The system connects agents with Stripe, PayPal, and Amazon Pay to let users complete transactions inside the conversation.",
+      "whyItMatters": "It removes friction from e-commerce workflows by allowing autonomous shopping agents to handle secure payments natively.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Retail",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-bedrock-agentcore-runtime-adds-x86-archit-7971a2",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "Amazon Bedrock AgentCore Runtime adds x86 architecture support",
+      "summary": "Amazon Bedrock AgentCore Runtime version 2 now supports agents built for x86_64 architectures alongside previous ARM64 environments. This update allows engineering teams to deploy x86-native code and tools directly.",
+      "whyItMatters": "It broadens infrastructure compatibility for developers building enterprise AI agents.",
+      "category": "Infrastructure/MLOps",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "ai-analysis-of-telescope-data-leads-to-discovery-ba7e4e",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "AI analysis of telescope data leads to discovery of dwarf planet candidate",
+      "summary": "A researcher and Claude identified a dwarf planet candidate measuring about 590 km wide by evaluating archival telescope images and Rubin Observatory data. The object orbits between 32 and 79 astronomical units from the Sun and has been registered with the Minor Planet Center.",
+      "whyItMatters": "It demonstrates the practical application of AI models in processing astronomical survey data for solar system discoveries.",
+      "category": "Research",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "mistral-ai-releases-clipstral-open-weight-multim-fa12e3",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "Mistral AI releases Clipstral open-weight multimodal embedding model",
+      "summary": "Mistral AI has launched Clipstral, a 1.2 billion parameter open-weight model that maps images, videos, and multilingual text into a shared format. Released under the Apache 2.0 license, the model aims to improve retrieval and classification tasks.",
+      "whyItMatters": "It provides developers with an efficient open-weight tool for cross-modal search and classification workflows.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-trident-architecture-proposed-to-secure-dyna-38622c",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "New Trident architecture proposed to secure dynamic AI agents",
+      "summary": "Researchers have introduced Trident, a tri-LLM architecture designed to safeguard agentic systems that rely on external and untrusted data sources. The framework aims to protect execution pipelines from malicious inputs.",
+      "whyItMatters": "Securing multi-step agent architectures is critical for safe deployment in environments with untrusted data inputs.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2611.35150"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "ree-benchmark-tests-ai-agents-on-open-ended-scie-91eb62",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "REE benchmark tests AI agents on open-ended scientific research problems",
+      "summary": "A new benchmark named REE evaluates AI agents across 100 open-ended scientific problems in five domains, requiring agents to improve starter solutions within 12 hours. Results show that two frontier models outperformed expert solutions on a majority of the tested tasks.",
+      "whyItMatters": "It offers a rigorous standard for measuring autonomous agent capabilities in complex scientific discovery.",
+      "category": "Research",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2611.34646"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.34646",
+        "code": "https://github.com/TokenWave-AI/REE",
+        "model": null,
+        "demo": "https://tokenwave-ai.github.io/REE/"
+      }
+    },
+    {
+      "id": "bathys-models-introduce-iterative-deep-search-ca-ccd68f",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "Bathys models introduce iterative deep search capabilities for AI agents",
+      "summary": "Researchers have introduced the Bathys 9B and 27B models, which are engineered to handle complex tasks requiring iterative information gathering and verification. The approach moves beyond single-step retrieval methods to support deep search workflows.",
+      "whyItMatters": "It enhances the ability of AI agents to perform complex, multi-step research and information verification.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2611.32660"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.32660",
+        "code": null,
+        "model": "https://huggingface.co/Bathys",
+        "demo": null
+      }
+    },
+    {
+      "id": "lightdecision-1-framework-enables-probabilistic-a04228",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "LightDecision-1 framework enables probabilistic multimodal decisions for visual agents",
+      "summary": "LightDecision-1 is a family of open-vocabulary models that allow visual agents to produce probability distributions over natural language options for scene-grounded tasks. The 27B variant exceeded previous baselines on embodied agent benchmarks.",
+      "whyItMatters": "It provides embodied AI agents with robust tools for rapid and accurate decision-making in physical environments.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2611.37375"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.37375",
+        "code": "https://github.com/LightDecision/lightdecision-1",
+        "model": null,
+        "demo": "https://lightdecision.github.io/"
+      }
+    },
+    {
+      "id": "eponax-framework-details-recipes-for-deploying-w-037550",
+      "createdAt": "2026-11-30T14:16:32.426577+00:00",
+      "headline": "EponaX framework details recipes for deploying world-action models in autonomous driving",
+      "summary": "EponaX introduces methods for training and deploying world-action models on real vehicles. The system processes multi-camera feeds and long-horizon dynamics within the strict computing constraints of onboard automotive hardware.",
+      "whyItMatters": "It advances the practical deployment of predictive world models for real-world autonomous driving systems.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2611.35081"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.35081",
+        "code": "https://github.com/GarlicBa/EponaX",
+        "model": null,
+        "demo": "https://garlicba.github.io/EponaX/"
+      }
     }
   ],
-  "updatedAt": "2026-11-30T00:40:47.024490+00:00"
+  "updatedAt": "2026-11-30T14:16:38.778520+00:00"
 }
