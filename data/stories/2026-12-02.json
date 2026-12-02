@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-02",
+  "stories": [
+    {
+      "id": "amazon-bedrock-agentcore-adds-support-for-amazon-96967a",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Amazon Bedrock AgentCore adds support for Amazon Ergo and security tools",
+      "summary": "Amazon has updated its Bedrock AgentCore service to support the new open-weight reasoning model Amazon Ergo, alongside third-party guardrails and the Strands Box sandbox. These additions give developers more tools to build and govern autonomous agents efficiently.",
+      "whyItMatters": "Expanding model choices and governance features on managed agent platforms helps developers deploy safer and more cost-effective AI workflows.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/"
+        },
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
+        },
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/"
+        },
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "claude-managed-agents-and-openai-security-models-07bdde",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Claude Managed Agents and OpenAI security models arrive on Amazon Bedrock",
+      "summary": "AWS has launched a preview of Claude Managed Agents to support long-running tasks like code modernization. In addition, eligible customers can now access OpenAI security models on Bedrock for authorized cyber defense tasks.",
+      "whyItMatters": "Bringing advanced frontier models and specialized agents into enterprise cloud environments simplifies the execution of complex technical workflows.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+        },
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "snowflake-introduces-coco-bots-and-announces-mic-f2ee88",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Snowflake introduces CoCo Bots and announces Microsoft integrations",
+      "summary": "Snowflake has released CoCo Bots in private preview to monitor data pipelines and propose fixes for data teams. The company also announced new integrations with Microsoft to bring governed data and AI capabilities to enterprise tools.",
+      "whyItMatters": "Automated data pipeline monitoring and cross-platform integrations help data teams maintain reliable infrastructure with less manual intervention.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Snowflake",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/introducing-snowflake-coco-bots"
+        },
+        {
+          "name": "Snowflake",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-microsoft-ignite-2026-recap"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "gomodel-and-draftmux-released-for-managing-ai-pr-d67c17",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "GoModel and Draftmux released for managing AI providers and coding agents",
+      "summary": "GoModel provides a self-hosted, open-source gateway to switch between multiple AI providers through a unified API. Draftmux offers a desktop graphical interface to help users edit and polish text generated by AI coding agents.",
+      "whyItMatters": "Open-source developer tools improve multi-model interoperability and streamline workflows involving AI-generated code and text.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://gomodel.enterpilot.io/"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://draftmux.raine.dev/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "developer-workflow-highlights-multi-agent-coordi-4f6cf3",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Developer workflow highlights multi-agent coordination strategies",
+      "summary": "A developer shared a practical setup for managing multiple AI coding agents across different computers to merge pull requests daily. The approach demonstrates how distributed agent teams can reduce manual coding effort.",
+      "whyItMatters": "Sharing practical orchestration patterns helps engineering teams understand how to scale productivity using autonomous agent workflows.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nvidia-announces-orbital-computing-system-and-te-911b0a",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "NVIDIA announces orbital computing system and Texas infrastructure expansion",
+      "summary": "NVIDIA unveiled the Kyber Galaxy supercomputer system designed with SpaceX for orbital computing, scheduled for a 2027 launch. The company also announced that Foxconn will manufacture NVIDIA data center containers in Texas.",
+      "whyItMatters": "Expanding domestic infrastructure and space-based computing hardware highlights the ongoing physical scaling required for advanced AI systems.",
+      "category": "Infrastructure/MLOps",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "NVIDIA (generative AI)",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-web-services-makes-nvidia-vera-rubin-syst-2e82fc",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Amazon Web Services makes NVIDIA Vera Rubin systems generally available on EC2",
+      "summary": "Amazon Web Services has launched EC2 P7 UltraServers powered by NVIDIA Vera Rubin hardware. The new instances provide accelerated computing performance to support large-scale model training and inference workloads.",
+      "whyItMatters": "Broad availability of next-generation hardware on cloud platforms helps organizations scale their AI development and infrastructure capabilities.",
+      "category": "Infrastructure/MLOps",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "NVIDIA (generative AI)",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "hugging-face-releases-dr-tulu-2-open-deep-resear-8ce253",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Hugging Face releases DR Tulu 2 open deep research agent",
+      "summary": "Hugging Face has introduced DR Tulu 2, an open-source deep research agent that achieves high benchmark performance with 4 billion parameters. The release also includes the DR-Anything framework for building and scaling simulated training environments.",
+      "whyItMatters": "Releasing efficient open-source research agents and training environments democratizes advanced capability exploration for the community.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "mistral-ai-launches-voxtral-transcribe-3-for-mul-eafead",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Mistral AI launches Voxtral Transcribe 3 for multilingual speech recognition",
+      "summary": "Mistral AI has introduced Voxtral Transcribe 3, a system that provides speech transcription and speaker diarization across more than 50 languages. The tool is built to deliver real-time accuracy for a global user base.",
+      "whyItMatters": "Multilingual transcription tools with speaker diarization expand the accessibility and utility of audio data processing.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-study-investigates-how-language-models-encod-340af8",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "New study investigates how language models encode temporal horizons",
+      "summary": "A research paper explores how large language models represent time-based horizons during processing. Understanding these internal mechanisms is essential for improving temporal reasoning and planning tasks.",
+      "whyItMatters": "Analyzing how models understand time can lead to better planning capabilities in complex multi-step workflows.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2611.37970"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.37970",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "research-examines-belief-revision-in-language-mo-215436",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Research examines belief revision in language models after evidence withdrawal",
+      "summary": "A new study evaluates how large language models update their judgments when supporting evidence is retracted. The research tests whether models can identify if alternative evidence still justifies a conclusion.",
+      "whyItMatters": "Robust belief revision is critical to ensuring models handle changing information and corrections reliably.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2611.37980"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.37980",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "undercurrent-tool-enables-production-grade-activ-2b2a52",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Undercurrent tool enables production-grade activation probing for live LLM inference",
+      "summary": "Researchers have introduced a tool called Undercurrent to read the internal activations of large language models during live inference. This technology allows developers to check for issues like deception or harmful intent before text is generated.",
+      "whyItMatters": "Live activation probing provides a proactive safety layer for catching problematic model behaviors in real time.",
+      "category": "Framework/Tooling",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2611.37983"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.37983",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "textcanvasbench-evaluates-long-text-generation-i-7c8cbf",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "TextCanvasBench evaluates long-text generation in image models",
+      "summary": "A new benchmark called TextCanvasBench assesses text-to-image models on complex, long-text generation tasks. It specifically evaluates the creation of extensive text regions such as scientific figures and presentation slides.",
+      "whyItMatters": "Advanced text rendering benchmarks help image generators meet the practical demands of creating professional documents.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2611.38066"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.38066",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "stateforge-method-creates-verifiable-training-da-845d7a",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "StateForge method creates verifiable training data for tool-using AI agents",
+      "summary": "Researchers introduced StateForge to generate long-horizon training data for tool-using agents with verifiable outcomes. The technique ensures that goals are reachable and prevents false positives where successful tool calls fail to complete tasks.",
+      "whyItMatters": "Verifiable training data improves the reliability and task completion rates of autonomous agent systems.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2611.38108"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "agentdog2-framework-addresses-safety-risks-in-lo-947ac8",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "AgentDoG2 framework addresses safety risks in long-horizon AI agents",
+      "summary": "A new framework called AgentDoG2 helps identify and mitigate covert safety risks in large language model agents performing long-term tasks. The approach characterizes these risks to improve overall agent safety.",
+      "whyItMatters": "Mitigating covert risks is essential as AI agents take on more autonomous, multi-day workflows.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2611.41434"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.41434",
+        "code": "https://github.com/AI45Lab/AgentDoG",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "sampler-replay-optimizes-training-samplers-to-im-b0b708",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Sampler Replay optimizes training samplers to improve reinforcement learning",
+      "summary": "Researchers proposed Sampler Replay to address train-inference mismatches in reinforcement learning with verifiable rewards. The method optimizes the sampler alongside the trainer to enhance performance.",
+      "whyItMatters": "Better alignment between training samplers and inference conditions helps stabilize reinforcement learning algorithms.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2611.41862"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.41862",
+        "code": "https://github.com/chandar-lab/Sampler-Replay",
+        "model": null,
+        "demo": "https://chandar-lab.github.io/Sampler-Replay/"
+      }
+    },
+    {
+      "id": "amazon-releases-ergo-open-weights-model-with-1-1-b0bd07",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Amazon releases Ergo open-weights model with 1.1 trillion parameters",
+      "summary": "Amazon has released Ergo, a large open-weights model with 1.1 trillion parameters supporting up to 1 million tokens of context. The model scored 38 on the Artificial Analysis Intelligence Index.",
+      "whyItMatters": "Large open-weights releases provide high-capacity options for organizations building custom applications.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-deepmind-engineers-discuss-gemini-4-engin-67731e",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Google DeepMind engineers discuss Gemini 4 engineering capabilities",
+      "summary": "Google DeepMind researchers detailed how Gemini 4 is trained and tested for real-world engineering tasks. The discussion covered post-training processes and internal testing with over 100,000 users.",
+      "whyItMatters": "Insights into frontier model training reveal how labs prepare systems for complex multi-day assignments.",
+      "category": "Research",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "GCP",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nvidia-releases-nemotron-4-open-weight-model-for-57c73d",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Nvidia releases Nemotron 4 open-weight model for coding and AI agents",
+      "summary": "Nvidia announced the open-weight Nemotron 4 model aimed at software development and autonomous AI agents. The company said it will keep supporting open models and is a major contributor to Hugging Face.",
+      "whyItMatters": "Open-weight models enable broader community access and innovation in AI tooling.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Nvidia",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "pwc-and-aws-form-intelligent-cloud-group-to-embe-d69f12",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "PwC and AWS form Intelligent Cloud Group to embed AI agents in enterprises",
+      "summary": "PwC and Amazon Web Services signed a three-year agreement to create a joint group that helps clients integrate AI agents into business processes. The initiative will start in the US, UK, Germany, Australia and India.",
+      "whyItMatters": "The partnership aims to accelerate practical adoption of AI agents across multiple industries.",
+      "category": "Business & Funding",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://thenextweb.com/news/pwc-aws-intelligent-cloud-group-agentic-ai"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "anthropic-delays-next-model-training-and-propose-f5a50a",
+      "createdAt": "2026-12-02T03:31:43.966741+00:00",
+      "headline": "Anthropic delays next model training and proposes safety waiting period",
+      "summary": "Anthropic announced a six-week delay to the pre-training of its upcoming model to improve security and alignment, moving many staff to focus on safety. CEO Dario Amodei also called for a 14-day waiting period on certain AI advancements to enhance monitoring.",
+      "whyItMatters": "The steps highlight growing industry focus on safety and alignment before releasing powerful models.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "followUp",
+      "followUpOf": "anthropic-delays-training-of-its-next-frontier-m-c043a5",
+      "cloudPlatform": "Anthropic",
+      "industryVertical": "Cross-industry",
+      "researcher": "Dario Amodei",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.straitstimes.com/world/united-states/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself"
+        },
+        {
+          "name": "Web search",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-02T03:31:54.486534+00:00"
+}
