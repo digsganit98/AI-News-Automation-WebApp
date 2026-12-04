@@ -324,7 +324,385 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "tencent-introduces-skilltide-to-manage-ml-platfo-ee5abe",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Tencent introduces SKILLTIDE to manage ML platform agents",
+      "summary": "Tencent has developed an LLM agent called SKILLTIDE that automates training, evaluation, and deployment workflows on enterprise machine learning platforms. The system uses evolving skills to adapt to changing tools and resources over time.",
+      "whyItMatters": "It demonstrates how agentic systems can handle complex operational workflows in production machine learning environments.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.04441"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "orgworld-benchmarks-ai-agents-in-realistic-compa-ff14d9",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "ORGWorld benchmarks AI agents in realistic company environments",
+      "summary": "Researchers introduced ORGWorld, a benchmark designed to test if AI agents can perform a full day of organizational work without supervision. The test requires agents to infer obligations, reprioritize tasks, and coordinate with colleagues under time constraints.",
+      "whyItMatters": "This benchmark provides a more rigorous way to evaluate the multi-tasking and coordination capabilities of workplace AI agents.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.04464"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "lumine-2-completes-full-length-aaa-games-using-r-9e1370",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Lumine 2 completes full-length AAA games using raw pixels",
+      "summary": "Lumine 2 is an open generalist agent that can complete the main storylines of modern AAA games in real time using only raw pixels and keyboard or mouse actions. It successfully finished games like Cyberpunk 2077 and Marvel's Spider-Man 2 while making progress in over 30 others.",
+      "whyItMatters": "It highlights significant progress in building generalist agents capable of long-horizon planning and real-time interaction in complex environments.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.02332"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.02332",
+        "code": "https://github.com/LumineResearch/Lumine2",
+        "model": null,
+        "demo": "https://www.lumine2-ai.org/"
+      }
+    },
+    {
+      "id": "abot-world-0-5-improves-physical-intelligence-in-088d46",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "ABot-World-0.5 improves physical intelligence in world models",
+      "summary": "ABot-World-0.5 is an interactive world model that prioritizes reliable physical consequences over visual realism. By scaling interaction data and model capacity, it improves the consistency of physical dynamics such as gravity and contact.",
+      "whyItMatters": "Reliable physical simulation is critical for building AI agents that can interact safely and predictably with the physical world.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.05986"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.05986",
+        "code": null,
+        "model": null,
+        "demo": "https://amap-cvlab.github.io/ABot-World/"
+      }
+    },
+    {
+      "id": "new-methodology-offers-stateful-runtime-protecti-82316a",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "New methodology offers stateful runtime protection for tool-using agents",
+      "summary": "Researchers proposed a new method for monitoring tool-using AI agents that separates context handling from verdict generation. This approach aims to reduce false alarms and allow for more flexible risk management in multi-step workflows.",
+      "whyItMatters": "Enhanced runtime monitoring helps secure autonomous agent workflows against unintended actions or security exploits.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.06137"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.06137",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "agentic-geometric-perception-explores-dynamic-to-984c44",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Agentic geometric perception explores dynamic tool composition",
+      "summary": "A new study explores how AI agents can dynamically compose tools and adapt strategies for geometric perception tasks. This approach allows agents to recover 3D structure and motion from visual observations without following a fixed procedure.",
+      "whyItMatters": "Dynamic tool composition gives visual AI agents greater flexibility when solving complex spatial reasoning tasks.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.06322"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.06322",
+        "code": null,
+        "model": null,
+        "demo": "https://agentic-geometric-perception.github.io/"
+      }
+    },
+    {
+      "id": "grounded-policy-learning-improves-computer-use-a-cecc5f",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Grounded Policy Learning improves computer use agents",
+      "summary": "Researchers introduced Grounded Policy Learning to help computer use agents take actions that are better aligned with actual screen content. This method addresses the issue of agents performing plausible but ungrounded actions in desktop applications.",
+      "whyItMatters": "Better visual grounding reduces errors when AI agents interact with standard desktop software interfaces.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.04357"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.04357",
+        "code": "https://github.com/yanghyeonseo/GPL",
+        "model": null,
+        "demo": "https://gpl.hsyang.com/"
+      }
+    },
+    {
+      "id": "seoul-world-model-2-simulates-urban-scenarios-fr-d553d0",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Seoul World Model 2 simulates urban scenarios from ground to sky",
+      "summary": "Seoul World Model 2 is an agentic simulator that generates videos of hypothetical scenarios in Seoul, such as floods or falling trees. It automatically determines the best camera angle and altitude to visualize the scenario while preserving the surrounding cityscape.",
+      "whyItMatters": "Advanced urban simulators support city planning, disaster response training, and safety testing for autonomous systems.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Public sector",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.05086"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.05086",
+        "code": "https://github.com/naver-ai/seoul-world-model-2",
+        "model": null,
+        "demo": "https://seoul-world-model-2.github.io/"
+      }
+    },
+    {
+      "id": "cognition-raises-over-3-billion-in-new-funding-06a27c",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Cognition raises over $3 billion in new funding",
+      "summary": "Cognition, the company behind the AI coding assistant Devin, raised more than $3 billion at a $78 billion valuation. On the same day, inference provider Baseten raised $3 billion at a $30 billion valuation amid significant growth.",
+      "whyItMatters": "Massive funding rounds for foundational infrastructure and coding agents highlight continued high-value investment in core generative AI capabilities.",
+      "category": "Business & Funding",
+      "importance": 4,
+      "status": "followUp",
+      "followUpOf": "cognition-raises-over-3-billion-at-a-78-billion-3739a9",
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "grok-bot-1-0-integrates-ai-agents-into-team-work-df6f05",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Grok Bot 1.0 integrates AI agents into team workflows",
+      "summary": "A new version of Grok Bot allows AI agents to join Slack channels and meetings to assist with work tasks. The system can identify relevant information from discussions and trigger coding agents to handle specific assignments within existing development tools.",
+      "whyItMatters": "It demonstrates a practical approach for embedding collaborative AI agents directly into everyday workplace communication platforms.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "opinion-piece-questions-if-ai-agents-need-a-new-a72cd1",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Opinion piece questions if AI agents need a new operating system",
+      "summary": "A quantitative fund founder is developing a kernel specifically for AI agents, arguing that current software is built on the assumption that a human is using it. The article discusses whether this new infrastructure layer is necessary for the next generation of autonomous AI tools.",
+      "whyItMatters": "It sparks discussion on whether specialized operating systems are required to manage autonomous agent compute and security requirements.",
+      "category": "Infrastructure/MLOps",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "The Sequence",
+          "url": "https://thesequence.substack.com/p/the-sequence-opinion-issue-985-do"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "unity-unveils-ai-tools-for-game-creation-through-4c4252",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Unity unveils AI tools for game creation through natural language",
+      "summary": "At its Unite Tokyo event, Unity announced new AI agents that can write code, test it, and select assets from natural language instructions. The company stated that future versions may allow developers to create games entirely through these AI agents without manually launching the Unity engine.",
+      "whyItMatters": "It showcases how generative AI interfaces could significantly lower technical barriers in game development pipelines.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "rockwell-automation-and-nvidia-showcase-offline-92038e",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Rockwell Automation and NVIDIA showcase offline AI agents for edge automation code generation",
+      "summary": "Rockwell Automation announced a partnership with NVIDIA that lets AI agents create industrial automation code on edge devices without internet access. The solution runs locally using a fine-tuned Nemotron model and the OpenShell secure runtime to protect plant data.",
+      "whyItMatters": "It demonstrates how AI can be deployed securely at the edge for critical industrial processes.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "NVIDIA",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/pr-newswire/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia/2483431"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "perplexity-reports-automated-attack-that-generat-d0d849",
+      "createdAt": "2026-12-04T15:18:27.020647+00:00",
+      "headline": "Perplexity reports automated attack that generated 48,000 requests in 13 minutes",
+      "summary": "Perplexity disclosed that its infrastructure was hit by an automated system that sent 48,000 requests within a short 13-minute window. The company is investigating the incident and its impact on service availability.",
+      "whyItMatters": "The event highlights the growing security challenges faced by AI service providers.",
+      "category": "Policy & Safety",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-04T04:49:52.178223+00:00"
+  "updatedAt": "2026-12-04T15:18:39.044894+00:00"
 }
