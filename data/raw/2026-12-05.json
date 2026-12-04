@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-05",
+  "runs": [
+    {
+      "runAt": "2026-12-04T22:40:29.700254+00:00",
+      "newItems": 25,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1445,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.704296Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.733830Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 928,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.734220Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.734444Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.734559Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.734662Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.734758Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.734849Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.734964Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735066Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 12,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735153Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735196Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735226Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735381Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735410Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735505Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735595Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735683Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.735768Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.736005Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-04T22:40:29.736104Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.736192Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.736893Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.737008Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-04T22:40:29.737099Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.737192Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.737276Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.737360Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 28,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.737444Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 14,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.737580Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-04T22:40:29.738062Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.738182Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 1,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.738292Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-04T22:40:29.738323Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "author": null,
+      "extra": {},
+      "id": "9d20888656615720",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publishedAt": "2026-12-04T15:30:06Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "294380d1fa5d8b93",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "nvidia-developer",
+      "sourceName": "NVIDIA Developer (generative AI)",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "publishedAt": "2026-12-04T17:49:23Z",
+      "excerpt": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "author": "Rajath Narasimha",
+      "extra": {},
+      "id": "a7a57e128edf6834",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "meta-engineering",
+      "sourceName": "Meta Engineering (ML)",
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "publishedAt": "2026-12-04T18:56:54Z",
+      "excerpt": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set [...] Read More... The post Meta Long Memory Search Modeling: How Meta Is Scaling Extended History…",
+      "author": "",
+      "extra": {},
+      "id": "2188180bade550f5",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "url": "https://huggingface.co/papers/2612.05210",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "excerpt": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it. However, it treats the draft and the teacher as alternatives, ignoring that an accepted draft can still be improved and that a rejected one still carries useful information. To…",
+      "author": "Yuye Li, Liulei Li, Ruoyu Qi, Guanghui Ren, Wei-Shi Zheng, Wenguan Wang",
+      "extra": {
+        "upvotes": 12,
+        "githubRepo": null,
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.05210"
+      },
+      "id": "383cbc0d48afec68",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: poseljacob/Inkling-2-Mini-tweet-v5",
+      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 373,
+        "trendingScore": 269,
+        "task": null
+      },
+      "id": "6a82a1a928808b2b",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "publishedAt": "2026-12-04T15:47:36Z",
+      "excerpt": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "author": "Mohit Banka",
+      "extra": {},
+      "id": "fbb2fc1e71c485b3",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "publishedAt": "2026-12-04T17:00:00Z",
+      "excerpt": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading datasets for distributed training. Furthermore, their processing pipelines face severe external network bottlenecks during burst checkpoint writes, and internal memory-bandwidth bottlenecks when…",
+      "author": "Barak Epstein",
+      "extra": {},
+      "id": "b6f33a9158c6f7c9",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "publishedAt": "2026-12-04T17:00:00Z",
+      "excerpt": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your accounts, people and systems that helps multi-agent workflows resolve cross-system questions accurately. The Google Cloud Marketplace lists many…",
+      "author": "Ben Lackey",
+      "extra": {},
+      "id": "0f6ab336be4a1db7",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "publishedAt": "2026-12-04T19:48:56Z",
+      "excerpt": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "author": "Basil Chatha",
+      "extra": {},
+      "id": "e835193ce520497d",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "publishedAt": "2026-12-04T18:24:42Z",
+      "excerpt": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "author": "Latent.Space",
+      "extra": {},
+      "id": "5bdc46f36c4abc08",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Beyond the AI Demo: How a Forward Deployed Engineer Brings Generative AI to Pharma!",
+      "url": "https://medium.com/@khasnobis.sanjit890/beyond-the-ai-demo-how-a-forward-deployed-engineer-brings-generative-ai-to-pharma-f20e14956f64?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-04T22:21:55Z",
+      "excerpt": "In today’s AI-driven job market, everyone seems to want to become a Forward Deployed Engineer (FDE) — and the attractive salary packages… Continue reading on Medium »",
+      "author": "Sanjit Khasnobis",
+      "extra": {},
+      "id": "7485874f1a5f5ee8",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "The Missing Layer in Enterprise AI: How Ontologies and AWS Context Make AI Agents Trustworthy",
+      "url": "https://medium.com/@msaksham123/the-missing-layer-in-enterprise-ai-how-ontologies-and-aws-context-make-ai-agents-trustworthy-b1d8246fcfe6?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-04T20:18:07Z",
+      "excerpt": "Why the next leap in enterprise AI is not a bigger model, but a better understanding of your business. Continue reading on Medium »",
+      "author": "Saksham Mittal",
+      "extra": {},
+      "id": "d6f932836c8e3939",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Grounding Agentforce with Real-Time Data 360: Building a Shopping Agent That Knows Its Customer",
+      "url": "https://medium.com/@pavithranilupul101/grounding-agentforce-with-real-time-data-360-building-a-shopping-agent-that-knows-its-customer-04ce1edad54b?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-04T18:49:02Z",
+      "excerpt": "How we turned website clicks into an AI agent that remembers your cart, answers from a real catalog and only offers a discount when the… Continue reading on Medium »",
+      "author": "Pavithra Nilupul",
+      "extra": {},
+      "id": "ed3eae3d1581c200",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Saying no: guardrails for a taxi assistant",
+      "url": "https://medium.com/@nadeeshadileen/saying-no-guardrails-for-a-taxi-assistant-336154b3de55?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-04T18:41:07Z",
+      "excerpt": "Add an Amazon Bedrock guardrail to a knowledge base query so the assistant refuses fake bookings. Continue reading on Medium »",
+      "author": "Nadeesha Nawagaththegama",
+      "extra": {},
+      "id": "b25881d1c9b7cdf6",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "AI Agents: How They Think, Plan, and Actually Get Things Done",
+      "url": "https://ai.plainenglish.io/ai-agents-how-they-think-plan-and-actually-get-things-done-f4382a3d6ad4?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-04T15:51:20Z",
+      "excerpt": "Imagine you tell an assistant: “Plan my weekend trip to Goa, find a hotel under $80, and add everything to my calendar.” Continue reading on Artificial Intelligence in Plain English »",
+      "author": "Arpan Kumar Das",
+      "extra": {},
+      "id": "390eb5a25484917b",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "publishedAt": "2026-12-04T19:33:25Z",
+      "excerpt": "",
+      "author": "cyril-crutches",
+      "extra": {
+        "points": 77,
+        "comments": 27,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50765708"
+      },
+      "id": "1a7d0172129d17eb",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "publishedAt": "2026-12-04T18:03:19Z",
+      "excerpt": "",
+      "author": "speckx",
+      "extra": {
+        "points": 232,
+        "comments": 115,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50764475"
+      },
+      "id": "977b13d55e777f24",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "publishedAt": "2026-12-04T16:00:11Z",
+      "excerpt": "",
+      "author": "cbeuw",
+      "extra": {
+        "points": 649,
+        "comments": 456,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50762585"
+      },
+      "id": "28b623dd60bf5fbc",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "publishedAt": "2026-12-04T13:52:04Z",
+      "excerpt": "",
+      "author": "jcolot",
+      "extra": {
+        "points": 236,
+        "comments": 141,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50760716"
+      },
+      "id": "f51f5f4dfa9438d6",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Zocdoc Integrates Real-Time Booking and Deductible Checks into Meta’s Muse - HIT Consultant",
+      "url": "https://hitconsultant.net/2026/12/03/zocdoc-brings-appointment-booking-deductible-checks-muse-meta/",
+      "publishedAt": "2026-12-03T14:30:00Z",
+      "excerpt": "* Zocdoc announced an integration with Muse, from Meta, enabling users to describe care needs, compare verified providers and real-time availability, and have Muse book confirmed appointments powered by Zocdoc’s MCP server. * The integration draws on Zocdoc’s network of more than 200,000 verified providers across more than 200 specialties and 10,000 insurance plans, while making Muse Zocdoc’s first agentic partner to support insurance deductible checks for eligible carriers (verifying…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.22
+      },
+      "id": "5a854c08ea268a8b",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Qwen4-35B-A3B weights on Hugging Face, 1M context - Meteora Web",
+      "url": "https://meteoraweb.com/en/news/qwen4-35b-a3b-alibaba-releases-weights-1m-context",
+      "publishedAt": "2026-12-04T08:36:59Z",
+      "excerpt": "# Qwen4-35B-A3B, Alibaba releases the model weights with a 1 million token context. Qwen4-35B-A3B is now on Hugging Face with 35 billion parameters, 3 billion active and a native 1,048,576-token context. Here is what the model card says. Image 3: Qwen4-35B-A3B, Alibaba releases the model weights with a 1 million token context. The Qwen team has published the weights of Qwen4-35B-A3B on Hugging Face, a model with 35 billion parameters, 3 billion of which are active for each token. The model…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.048
+      },
+      "id": "1898902f54cbab2e",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Amazon Ergo Lands on Bedrock: When Does Self-Hosting Make Sense? - TechRepublic",
+      "url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting/",
+      "publishedAt": "2026-12-03T12:09:31Z",
+      "excerpt": "The Enterprise Guide to Scalable AI  The AI-Ready Workplace Hub  The IRIS Reality Check   TechRepublic Premium  TechRepublic Academy  Newsletters  Resource Library  Forums  Sponsored. # Amazon Ergo Lands on Bedrock: When Does Self-Hosting Make Sense? Amazon Ergo’s smallest model download weighs in at 626 GB. Amazon Ergo gives enterprises a choice between managed AI inference and independent deployment. You can download Amazon’s new AI model. Amazon introduced Ergo on Dec. 1 at AWS re:Invent,…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.035
+      },
+      "id": "836930a6bc0bfd11",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "CMP Opens the Container Terminal of the Future in Copenhagen - The Maritime Executive",
+      "url": "https://maritime-executive.com/article/cmp-opens-the-container-terminal-of-the-future-in-copenhagen",
+      "publishedAt": "2026-12-04T02:31:36Z",
+      "excerpt": "# CMP Opens the Container Terminal of the Future in Copenhagen. Today, Copenhagen Malmö Port (CMP) brings its new container terminal in Ydre Nordhavn into operation. The modern, future-proof terminal strengthens Copenhagen's position as a key hub for container goods and provides a strong foundation for efficient and reliable supplies to the Capital Region and eastern Denmark. With an 85 percent share of the container market\\* in eastern Denmark, CMP plays a central role in the region's supply…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.008
+      },
+      "id": "e258d6647e1495fb",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Just a moment...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26001621",
+      "publishedAt": null,
+      "excerpt": "About ScienceDirect\n   Remote access\n   Contact and support\n   Terms and conditions\n   Privacy policy\n   Cookie settings\n\nAll content on this site: Copyright © 2026 Elsevier B.V., its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies. For all open access content, the relevant licensing terms apply.\n\nImage 3: RELX group home page [...] # Just a moment...\n\nImage 1: Elsevier logo\n\n   Help   \n\n# Are you a…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.003
+      },
+      "id": "13f28d26e3c70ba1",
+      "collectedAt": "2026-12-04T22:40:29.700254+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-04T22:40:29.700254+00:00"
+}
