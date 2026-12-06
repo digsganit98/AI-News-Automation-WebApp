@@ -81,7 +81,61 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "study-shows-llms-can-transfer-factual-knowledge-58b91e",
+      "createdAt": "2026-12-06T08:00:57.445609+00:00",
+      "headline": "Study shows LLMs can transfer factual knowledge via simple rotation",
+      "summary": "Researchers found that one large language model can retrieve facts stored in another by applying a basic mathematical rotation and scaling. The technique achieved a median transfer accuracy of 41% across twelve models without any retraining.",
+      "whyItMatters": "It reveals a shared structure for factual knowledge in LLMs, opening new ways to reuse and combine models.",
+      "category": "Research",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "raw-event-logs-outperform-specialized-memory-sys-25ccf9",
+      "createdAt": "2026-12-06T08:00:57.445609+00:00",
+      "headline": "Raw event logs outperform specialized memory systems for AI agents",
+      "summary": "A new paper demonstrates that letting AI agents query their own unprocessed event logs with SQL yields performance equal to or better than dedicated memory architectures on major benchmarks. Deferring compression until query time preserves more task-relevant information.",
+      "whyItMatters": "The finding suggests simpler, more transparent memory designs can be effective for building capable AI agents.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-06T00:29:00.062328+00:00"
+  "updatedAt": "2026-12-06T08:00:59.798961+00:00"
 }
