@@ -1,0 +1,834 @@
+{
+  "date": "2026-12-08",
+  "runs": [
+    {
+      "runAt": "2026-12-07T23:08:00.432630+00:00",
+      "newItems": 40,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1447,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.436153Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.464853Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 929,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.465188Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.465403Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.465518Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.465650Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.465757Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.465857Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.465952Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466044Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 20,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466138Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466182Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466213Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466365Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466396Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466493Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 1,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466606Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466699Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466785Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.466997Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.467093Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.467181Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.467918Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.468038Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.468138Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.468236Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.468330Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.468426Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 29,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.468524Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 9,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.468683Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-07T23:08:00.469133Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.469249Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 1,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.469361Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-07T23:08:00.469392Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "40bcf391c440e771",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "meta-engineering",
+      "sourceName": "Meta Engineering (ML)",
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "publishedAt": "2026-12-07T17:00:57Z",
+      "excerpt": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one [...] Read More... The post From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at…",
+      "author": "",
+      "extra": {},
+      "id": "00192d15d834b903",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Asynchronous Agentic Poisoning",
+      "url": "https://huggingface.co/papers/2612.06851",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "excerpt": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a…",
+      "author": "Guangnian Wan, Shizun Wang, Qi Li, Xinchao Wang",
+      "extra": {
+        "upvotes": 14,
+        "githubRepo": null,
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.06851"
+      },
+      "id": "79443f810b149dd8",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "url": "https://huggingface.co/papers/2612.05699",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "excerpt": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm. This raises two questions: Does stronger VLM performance correlate with better VLA performance? Do VLM capabilities persist through adaptation to influence action predictions? To…",
+      "author": "Pengyu Yan, Yichen Zhu, Kaixuan Wang, Zecong Tang, Shaojia Xing, Yechi Liu, Haoran Li, Lingyi Meng, Songkai Cheng, Tianjian Gao, Bolin Zhang, Ping Luo, Yu Zhang",
+      "extra": {
+        "upvotes": 21,
+        "githubRepo": null,
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.05699"
+      },
+      "id": "de0fa1a7d82b30cf",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+      "url": "https://huggingface.co/papers/2612.04855",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "excerpt": "Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modalities, and it remains unclear how to unify them without sacrificing generation quality. We introduce BLIP-3D, a unified model for text-to-3D, image-to-3D, and multi-view-to-3D generation. BLIP-3D conditions a shared native 3D generator on complementary vision-language and dense visual…",
+      "author": "Weikai Huang, An Yan, Luyu Yang, Jieyu Zhang, Ziqi Ma, Sijun Li, Jared Darlington, Hongqiao Chen, Bohao Chen, Chenhao Zheng, Letian Zhang, Silvio Savarese, Georgia Gkioxari, Zhongzheng Ren, Ranjay Krishna, Zeyuan Chen, Ran Xu",
+      "extra": {
+        "upvotes": 14,
+        "githubRepo": "https://github.com/SalesforceAIResearch/BLIP-3D",
+        "projectPage": "https://weikaih04.github.io/blip3d/",
+        "arxivUrl": "https://arxiv.org/abs/2612.04855"
+      },
+      "id": "7069f19c3769eb34",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+      "url": "https://huggingface.co/papers/2611.40739",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "excerpt": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in…",
+      "author": "Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang, Guan Huang, Guo Li, Guosheng Zhao, Hao Huang, Haoyun Li, Jiwen Lu, Jiangnan Shao, Lingfeng Wang, Mingxuan Ma, Peng Li, Qiuping Deng, Songling Liu, Wentao Tan, Xinze Chen, Xiaojie Jin, Xiaoyu Tian, Xiaofeng Wang, Xinyu Zhou, Yifan Chang, Yanping Fu, Yiquan Gao, Yang Wang, Yun Ye, Zongyan Deng, Zihan Guan, Zhanqian Wu, Zhekai Wang, Zheng Zhu",
+      "extra": {
+        "upvotes": 14,
+        "githubRepo": null,
+        "projectPage": "https://open-gigaai.github.io/giga-world-policy/",
+        "arxivUrl": "https://arxiv.org/abs/2611.40739"
+      },
+      "id": "beb49ed5e68e7f3f",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+      "url": "https://huggingface.co/papers/2611.38708",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "excerpt": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering offers a lightweight way to improve model behavior at inference time without expensive weight optimization by shifting internal activations of selected model components (e.g., attention heads). Its effectiveness depends on finding suitable components that influence the desired behavior.…",
+      "author": "Patricia Stöhr, Hannah Kniesel, Timo Ropinski",
+      "extra": {
+        "upvotes": 11,
+        "githubRepo": null,
+        "projectPage": "https://stoehr-pa.github.io/projects/projective-steering/",
+        "arxivUrl": "https://arxiv.org/abs/2611.38708"
+      },
+      "id": "6db9408b51681920",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "url": "https://huggingface.co/papers/2612.07271",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "excerpt": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook…",
+      "author": "Gongjie Zhang, Lanting Zeng, Hang-Yu Fan, Zuping Xi, Xinyi Wu, Siquan Li, Yihe Huang, Quyu Kong, Panrong Tong, Hui Xue, Jianan Zhang, Steven Hoi, Jialing Tao, Geng Hong, Yue Wang",
+      "extra": {
+        "upvotes": 19,
+        "githubRepo": "https://github.com/Tongyi-MAI/MobileWorld-Safety",
+        "projectPage": "https://tongyi-mai.github.io/MobileWorld-Safety",
+        "arxivUrl": "https://arxiv.org/abs/2612.07271"
+      },
+      "id": "bb7c53c0d797c26e",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 973,
+        "trendingScore": 252,
+        "task": "text-generation"
+      },
+      "id": "69b4ed6979d8d989",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: sliderforthewin/Looped-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 312,
+        "trendingScore": 226,
+        "task": null
+      },
+      "id": "7e7720b47e12c2af",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Introducing the new Amazon Bedrock console",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "publishedAt": "2026-12-07T15:43:00Z",
+      "excerpt": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right model and move quickly from evaluation to production. Start in the model catalog to discover the latest frontier and open-weight models from leading providers, then compare them in…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "0eede24af9bc60c3",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "publishedAt": "2026-12-07T15:11:00Z",
+      "excerpt": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without switching endpoints, and use it with cross-Region inference to route requests across AWS Regions for higher throughput. Web Search is a built-in, server-side tool that performs web search entirely…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "948897cc862bb7ae",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "publishedAt": "2026-12-07T21:20:42Z",
+      "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+      "author": "Harini Narayanan",
+      "extra": {},
+      "id": "d081aecc0d0f2cbd",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "publishedAt": "2026-12-07T17:08:31Z",
+      "excerpt": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
+      "author": "Mahesh Kotha",
+      "extra": {},
+      "id": "664c1a72d801e1b9",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "publishedAt": "2026-12-07T16:54:18Z",
+      "excerpt": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+      "author": "Balu Nair",
+      "extra": {},
+      "id": "0b2eba8cf0813054",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "publishedAt": "2026-12-07T16:45:13Z",
+      "excerpt": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+      "author": "Nivedha Balakrishnan",
+      "extra": {},
+      "id": "4e05c7e476cd91ae",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "publishedAt": "2026-12-07T16:25:10Z",
+      "excerpt": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
+      "author": "Ismael Murillo",
+      "extra": {},
+      "id": "007e03f65aa51228",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+      "publishedAt": "2026-12-07T16:24:34Z",
+      "excerpt": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.",
+      "author": "Monica Jain",
+      "extra": {},
+      "id": "3512e873a6fb1ed4",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+      "publishedAt": "2026-12-07T16:24:27Z",
+      "excerpt": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result.",
+      "author": "Jareb Fohne",
+      "extra": {},
+      "id": "44da750797d36d67",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-07T16:22:10Z",
+      "excerpt": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
+      "author": "Michael Butler",
+      "extra": {},
+      "id": "edd33ae5f1c4203b",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+      "publishedAt": "2026-12-07T17:00:00Z",
+      "excerpt": "With Conversational Analytics in BigQuery generally available (GA), domain experts and analysts can build and publish no-code data agents in minutes. Putting those agents into production across an enterprise, however, requires more than manual console updates. In this post, we share a practical AgentOps blueprint for wrapping no-code BigQuery data agents in automated continuous integration and continuous delivery (CI/CD) pipelines — so you can version agent configurations in Git, promote…",
+      "author": "Azul Luquet",
+      "extra": {},
+      "id": "946cc09c6b8a0c20",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "snowflake",
+      "sourceName": "Snowflake",
+      "title": "Build Medical Coding Workflow with Cortex Code and AI Functions",
+      "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/medical-coding-workflow",
+      "publishedAt": "2026-12-07T17:37:01Z",
+      "excerpt": "Build an ICD-10-CM medical coding assistance pipeline with Cortex Code and Cortex AI Functions. Get suggested codes, evidence and built-in evaluation.",
+      "author": "Hanna Mykula, Jeevan Rag, Anthony Melatti",
+      "extra": {},
+      "id": "591c129410983ec0",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs/",
+      "publishedAt": "2026-12-07T22:44:03Z",
+      "excerpt": "What does a factory look like when the entire production run is for one person? We went to Multiply Labs ( https://www.multiplylabs.com/ ) to see the robots with cofounder and CEO Fred Parietti ( https://www.multiplylabs.com/team ). Fred gives us a use...",
+      "author": "Latent.Space",
+      "extra": {},
+      "id": "dc2b9aee66de5a60",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "import-ai",
+      "sourceName": "Import AI",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "publishedAt": "2026-12-07T14:02:45Z",
+      "excerpt": "Who decides about the moon?",
+      "author": "Jack Clark",
+      "extra": {},
+      "id": "5a3da60e49834e2d",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "interconnects",
+      "sourceName": "Interconnects",
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "publishedAt": "2026-12-07T22:01:39Z",
+      "excerpt": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "author": "Nathan Lambert",
+      "extra": {},
+      "id": "a8432a9cc1f1ae20",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Ling 3.2 Flash Uncensored: inclusionAI’s 560B model without refusals, open weights on Hugging Face",
+      "url": "https://medium.com/@info_20028/ling-3-2-flash-uncensored-inclusionais-560b-model-without-refusals-open-weights-on-hugging-face-4556d62746f2?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-07T22:31:35Z",
+      "excerpt": "inclusionAI released Ling 3.2 Flash on December 6: a native multimodal mixture of experts model with 560 billion parameters (25 billion… Continue reading on Medium »",
+      "author": "OpenUncensored Team",
+      "extra": {},
+      "id": "e685259bc9b0c5c8",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "From Zero to Understanding LLMs: The Technology Behind Generative AI",
+      "url": "https://pub.towardsai.net/from-zero-to-understanding-llms-the-technology-behind-generative-ai-93a3b2999013?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-07T18:35:20Z",
+      "excerpt": "From predicting the next word to understanding Transformers, model training, and Mixture of Experts — a beginner-friendly guide to how… Continue reading on Towards AI »",
+      "author": "Padmanabha B",
+      "extra": {},
+      "id": "3cc09df55c8c3e47",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Beyond Traditional SEO: 7 Ways to Prepare Your Website for AI Search",
+      "url": "https://medium.com/@seoglintofficial/beyond-traditional-seo-7-ways-to-prepare-your-website-for-ai-search-1e4d7db28858?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-07T17:50:22Z",
+      "excerpt": "How website owners can improve their search readiness for ChatGPT, Google AI Overviews, and Perplexity. Continue reading on Medium »",
+      "author": "SEOGlintofficial",
+      "extra": {},
+      "id": "02c44859a7ded984",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "How AI-Powered Automation Is Transforming SaaS Customer Support",
+      "url": "https://medium.com/@mykhailouvarov/how-ai-powered-automation-is-transforming-saas-customer-support-66446fa3bd41?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-07T17:04:23Z",
+      "excerpt": "Imagine a software company that doubles its customer base within a year. More subscriptions mean more revenue, but they also mean more… Continue reading on Medium »",
+      "author": "Mykhailo Uvarov",
+      "extra": {},
+      "id": "ff016da72f9ca561",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Part 1: Rebuilding a RAG, and stopping it from making things up",
+      "url": "https://medium.com/@dnarayan_14810/part-1-rebuilding-a-rag-and-stopping-it-from-making-things-up-27e8a0bd6d2d?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-07T16:49:35Z",
+      "excerpt": "This series was written with the help of Claude, an AI assistant. Claude also wrote most of the code in the project it describes. Being… Continue reading on Medium »",
+      "author": "Deepankar Narayanan",
+      "extra": {},
+      "id": "40473feb1e6ef3b5",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "publishedAt": "2026-12-07T18:47:02Z",
+      "excerpt": "",
+      "author": "cdrnsf",
+      "extra": {
+        "points": 109,
+        "comments": 71,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50798847"
+      },
+      "id": "e5b760226359d8cc",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "publishedAt": "2026-12-07T08:28:33Z",
+      "excerpt": "",
+      "author": "ifiamyourllm",
+      "extra": {
+        "points": 106,
+        "comments": 34,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50792703"
+      },
+      "id": "7dc40c65088a56d9",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "publishedAt": "2026-12-07T07:08:03Z",
+      "excerpt": "",
+      "author": "fbrusch",
+      "extra": {
+        "points": 233,
+        "comments": 95,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50792109"
+      },
+      "id": "c23e5b105743bf0c",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "ai-explained",
+      "sourceName": "AI Explained",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "publishedAt": "2026-12-07T15:40:40Z",
+      "excerpt": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how unpredictable the near future might be...\n\nhttps://www.patreon.com/AIExplained/posts/crucial-curve-in-176463479\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 -…",
+      "author": "AI Explained",
+      "extra": {},
+      "id": "cae14675b1706e55",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough - VentureBeat",
+      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
+      "publishedAt": "2026-12-06T17:00:00Z",
+      "excerpt": "# When AI agents rewrite their own workflows, a one-time safety review is no longer enough. For two years, recursive self-improvement (RSI) sat in a strange corner of the AI conversation — alignment researchers argued about it, product teams ignored it, investors filed it under AGI timelines. ## What recursive self-improvement actually is. Strip the science fiction away and recursive self-improvement is three loops wired together. * The middle loop evaluates that output and turns it into a…",
+      "author": null,
+      "extra": {
+        "query": "AGI research statement from AI lab",
+        "score": 0.459
+      },
+      "id": "4f800db8d7766b88",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Jakub Pachocki: ‘We must establish a stopping point’ for AI - The Next Web",
+      "url": "https://thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review",
+      "publishedAt": "2026-12-07T16:52:55Z",
+      "excerpt": "OpenAI chief scientist Jakub Pachocki wants AI labs to agree on a hard limit to how capable their models can become, he told MIT Technology Review. In an interview with Will Douglas Heaven, he said unchecked development could produce systems smarter than people that people cannot control. > “The scenario I am most concerned about is that we will enter an arms race on AI,” Pachocki said. He spoke to MIT Technology Review by video call on 1 December. There is a genuine desire to slow down across…",
+      "author": null,
+      "extra": {
+        "query": "AGI research statement from AI lab",
+        "score": 0.309
+      },
+      "id": "156f81ac44311bb6",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "The Blogs: Continual Learning vs AGI - The Times of Israel",
+      "url": "https://blogs.timesofisrael.com/continual-learning-vs-agi/",
+      "publishedAt": "2026-12-07T00:22:00Z",
+      "excerpt": "And are humans a form of AGI? *Ilya Sutskever’s thought experiment about a brilliant 15-year-old raises an awkward question. Would we recognise general intelligence before it had work experience?*. Imagine interviewing a 15-year-old for a senior engineering position at a bank. You give her access to the database, a diagram of the systems and an afternoon to investigate. Someone in the bank decided, years ago, to give them the same name. You would probably give the teenager some credit for…",
+      "author": null,
+      "extra": {
+        "query": "AGI research statement from AI lab",
+        "score": 0.26
+      },
+      "id": "ebe736347f5fedb4",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "G42 CEO warns against AI self-improvement without human oversight - Arabian Business",
+      "url": "https://www.arabianbusiness.com/business/technology/g42-ceo-warns-against-ai-self-improvement-without-human-oversight",
+      "publishedAt": "2026-12-07T10:39:13Z",
+      "excerpt": "Peng Xiao identifies alignment and containment as critical priorities as artificial intelligence moves closer to developing itself independently. G42 Group Chief Executive Officer Peng Xiao has called for greater human oversight in artificial intelligence development as the technology moves closer to being capable of improving itself without human intervention. Speaking at GITEX 2026 in Dubai on Monday, Xiao highlighted the importance of ensuring that increasingly autonomous AI systems remain…",
+      "author": null,
+      "extra": {
+        "query": "AGI research statement from AI lab",
+        "score": 0.202
+      },
+      "id": "6aa626632ac51637",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "IBM and MIT say a small tweak could cut AI training compute by up to 37% - The Next Web",
+      "url": "https://thenextweb.com/news/ibm-mit-dynamic-short-convolutions-transformers-training-compute",
+      "publishedAt": "2026-12-07T17:40:00Z",
+      "excerpt": "Researchers from MIT and the MIT-IBM Watson AI Lab say dynamic short convolutions, a small addition to transformer models, need 25% to 37% less training compute to reach the same quality, based on projections from models up to 2B parameters. Researchers at MIT and the MIT-IBM Watson AI Lab say a small add-on can cut the computing power needed to train AI language models by up to 37%. The add-on, called a dynamic short convolution, changes how a model combines each word with the few words next…",
+      "author": null,
+      "extra": {
+        "query": "AGI research statement from AI lab",
+        "score": 0.152
+      },
+      "id": "1eb50a5e8255e025",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "AIDataTech Connect: Global Virtual Networking Event for AI",
+      "url": "https://techsnap.in/events/aidatatech-connect-global-virtual-networking-event-for-ai-data-tech-pr-b8ff551c",
+      "publishedAt": "2026-12-07T03:00:00Z",
+      "excerpt": "\\- General – A central hub for orientation, announcements, and community-wide discussions. - Intros – Introduce yourself, your background, and your AI/tech journey. Spark meaningful introductions. - Networking – Share your resume, startup, or project pitch. Meet employers, peers, or collaborators. - Help Wanted – Ask for help or offer support on coding, data, research, or AI model deployment. - Industry Room Tech – Discuss AI frameworks, tools, and the latest tech trends in data and [...] ##…",
+      "author": null,
+      "extra": {
+        "query": "Coimbatore artificial intelligence startup news",
+        "score": 0.041
+      },
+      "id": "340c9c0ccb1883e1",
+      "collectedAt": "2026-12-07T23:08:00.432630+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-07T23:08:00.432630+00:00"
+}

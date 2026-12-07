@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-08",
+  "stories": [
+    {
+      "id": "amazon-sagemaker-hyperpod-integrates-pytorch-and-94c7aa",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Amazon SageMaker HyperPod integrates PyTorch and Ray training with SageMaker Studio",
+      "summary": "Amazon SageMaker HyperPod now enables data scientists to submit PyTorch and Ray training jobs, deploy models, and monitor workloads directly inside SageMaker Studio. This update allows users to manage these tasks through single-page forms and embedded metrics without writing Kubernetes code.",
+      "whyItMatters": "Simplifying cluster management workflows reduces friction for machine learning teams scaling distributed training jobs.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-bedrock-introduces-multi-tiered-caching-a-0dd02e",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Amazon Bedrock introduces multi-tiered caching and unified agent gateways",
+      "summary": "Amazon Bedrock has introduced a multi-tiered caching architecture using ElastiCache and AgentCore to improve document search performance for conversational agents. Additionally, the new AgentCore Gateway unifies authentication strategies and content safety guardrails into a single Model Context Protocol endpoint.",
+      "whyItMatters": "These architectural enhancements reduce latency and simplify credential and safety management for enterprise AI agents.",
+      "category": "Framework/Tooling",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
+        },
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/"
+        },
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-cloud-outlines-ci-cd-automation-and-migra-f2aae9",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Google Cloud outlines CI/CD automation and migration paths for data agents",
+      "summary": "Google Cloud has shared practical deployment guides for automating conversational data agents in BigQuery following general availability. AWS has similarly introduced migration workflows to help organizations adapt existing Microsoft Copilot agents for use with AWS Quick interfaces.",
+      "whyItMatters": "Structured deployment workflows and migration tools help enterprises move conversational agents from testing into reliable production operations.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Google Cloud AI Blog",
+          "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/"
+        },
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "commonwealth-bank-of-australia-launches-agentic-dd1b91",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Commonwealth Bank of Australia launches agentic data lineage tool on AWS",
+      "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center developed CommDataIQ using Amazon Bedrock AgentCore and Neptune Analytics. The application answers natural-language questions about data lineage and simulates downstream changes in seconds.",
+      "whyItMatters": "This application demonstrates how financial institutions can use multi-agent systems to map complex internal data relationships securely.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "aws-quick-combines-dashboards-datasets-and-agent-542e24",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "AWS Quick combines dashboards, datasets, and agents into a single conversational interface",
+      "summary": "A new AWS architecture combines vetted dashboards, governed datasets, and AI agents into a single conversational interface using Model Context Protocol. This setup automatically directs user queries to the appropriate underlying data source.",
+      "whyItMatters": "Unifying disparate data assets into one conversational interface makes corporate analytics more accessible to business users.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-bedrock-updates-console-experience-and-ad-5c7253",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Amazon Bedrock updates console experience and adds OpenAI web grounding",
+      "summary": "Amazon Bedrock has introduced a redesigned console combining model discovery, testing, API access, and monitoring into a single commercial workflow. The platform also added native web search grounding for OpenAI GPT models on its runtime endpoint.",
+      "whyItMatters": "Streamlining the development console and adding native web search keeps developers within a secure enterprise environment.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/"
+        },
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "meta-deploys-ads-serving-efficiency-agent-to-opt-3df183",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Meta deploys ads serving efficiency agent to optimize inference capacity",
+      "summary": "Meta has launched the Ads Serving Efficiency Agent to coordinate capacity optimization across its ads inference fleet. In its first four months, the orchestration system contributed to about two-thirds of the company's efficiency targets for ads services.",
+      "whyItMatters": "Autonomous infrastructure management agents can achieve significant efficiency gains at large operational scales.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Meta",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Meta Engineering (ML)",
+          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "research-identifies-asynchronous-agentic-poisoni-79443f",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Research identifies asynchronous agentic poisoning vulnerability in LLM agents",
+      "summary": "A new paper describes a security vulnerability where malicious providers embed hidden markers in AI models that appear safe initially. These markers trigger unsafe behavior later as the agent's memory evolves, significantly increasing harmful outputs without post-deployment interaction.",
+      "whyItMatters": "This security finding highlights critical vulnerabilities in long-running agentic systems that rely on evolving memory stores.",
+      "category": "Research",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.06851"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.06851",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "salesforce-releases-blip-3d-for-unified-text-and-7069f1",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Salesforce releases BLIP-3D for unified text and image to 3D generation",
+      "summary": "Researchers have introduced BLIP-3D, a model that unifies text-to-3D, image-to-3D, and multi-view-to-3D generation using a shared native 3D generator. The team has released the model recipe and two datasets containing over 1.1 million real and synthetic assets to support training.",
+      "whyItMatters": "Providing a unified framework and large-scale datasets for 3D generation helps researchers build more capable spatial AI systems.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.04855"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.04855",
+        "code": "https://github.com/SalesforceAIResearch/BLIP-3D",
+        "model": null,
+        "demo": "https://weikaih04.github.io/blip3d/"
+      }
+    },
+    {
+      "id": "mobileworld-safety-benchmark-evaluates-the-safet-bb7c53",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "MobileWorld-Safety benchmark evaluates the safety of mobile-use AI agents",
+      "summary": "Researchers have developed MobileWorld-Safety, a benchmark designed to test the safety and compliance of AI agents that operate smartphones through graphical user interfaces. The evaluation focuses on how these agents handle access to personal data, payments, and device settings.",
+      "whyItMatters": "As AI agents gain direct control over consumer devices, standardized safety benchmarks are essential to protect user privacy and security.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.07271"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.07271",
+        "code": "https://github.com/Tongyi-MAI/MobileWorld-Safety",
+        "model": null,
+        "demo": "https://tongyi-mai.github.io/MobileWorld-Safety"
+      }
+    },
+    {
+      "id": "inclusionai-releases-ling-3-2-flash-a-560b-param-e68525",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "inclusionAI releases Ling 3.2 Flash, a 560B parameter multimodal model",
+      "summary": "inclusionAI has released Ling 3.2 Flash, a native multimodal mixture of experts model with 560 billion parameters. The model is available with open weights on Hugging Face.",
+      "whyItMatters": "The release of large open-weight multimodal models expands community access to high-capacity architectures.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Medium (generative-ai)",
+          "url": "https://medium.com/@info_20028/ling-3-2-flash-uncensored-inclusionais-560b-model-without-refusals-open-weights-on-hugging-face-4556d62746f2?source=rss------generative_ai-5"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nsa-involvement-in-us-ai-regulation-and-frontier-0deced",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "NSA involvement in US AI regulation and frontier model controls",
+      "summary": "The NSA is now involved in pausing frontier AI models at its discretion as the US government addresses AI safety. The development follows proposals and essays from industry leaders regarding human control over advanced AI systems.",
+      "whyItMatters": "Involving national security agencies in frontier model oversight signals a tightening regulatory landscape for powerful AI technologies.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Public sector",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "AI Explained",
+          "url": "https://www.youtube.com/watch?v=S402tNrNeg4"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "bosonai-releases-higgs-multilingual-benchmark-fo-5a3da6",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "BosonAI releases Higgs-Multilingual benchmark for voice cloning across 110 languages",
+      "summary": "Startup BosonAI has released Higgs-Multilingual, an open source text-to-speech benchmark that tests voice cloning capabilities across 110 languages. The benchmark uses reference recordings from over 8,000 speakers to evaluate word error rate and speaker similarity.",
+      "whyItMatters": "Comprehensive multilingual benchmarks help developers measure and improve the fidelity and fairness of voice synthesis technologies globally.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Import AI",
+          "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "mit-and-ibm-researchers-propose-dynamic-short-co-1eb50a",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "MIT and IBM researchers propose dynamic short convolutions to reduce AI training costs",
+      "summary": "Researchers from MIT and the MIT-IBM Watson AI Lab have introduced a technique called dynamic short convolutions that can lower the computing power needed to train AI models by 25% to 37%. The team has released the code as open source for others to test.",
+      "whyItMatters": "Reducing training compute requirements makes foundational model development more efficient and accessible.",
+      "category": "Infrastructure/MLOps",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://thenextweb.com/news/ibm-mit-dynamic-short-convolutions-transformers-training-compute"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-chief-scientist-calls-for-hard-limits-on-156f81",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "OpenAI chief scientist calls for hard limits on AI capability development",
+      "summary": "OpenAI chief scientist Jakub Pachocki told MIT Technology Review that AI labs should agree on a hard limit to how capable their models can become. He warned that unchecked development could lead to systems that are smarter than humans but difficult to control.",
+      "whyItMatters": "Calls from leading lab executives for capability limits highlight ongoing industry debates about alignment and safe scaling.",
+      "category": "AGI",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "analysis-highlights-need-for-continuous-safety-m-4f800d",
+      "createdAt": "2026-12-07T23:17:20.269279+00:00",
+      "headline": "Analysis highlights need for continuous safety monitoring in self-modifying AI agents",
+      "summary": "A recent analysis suggests that as AI agents begin to rewrite their own workflows, traditional one-time safety reviews are no longer adequate. The discussion highlights the growing need for continuous safety monitoring in systems capable of recursive self-improvement.",
+      "whyItMatters": "Shifting toward continuous evaluation is critical for maintaining guardrails in autonomous systems that adapt in real time.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-07T23:17:33.739685+00:00"
+}
