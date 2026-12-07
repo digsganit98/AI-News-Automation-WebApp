@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-07",
+  "stories": [
+    {
+      "id": "gemini-api-adds-mid-conversation-system-instruct-cc1f90",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "Gemini API adds mid-conversation system instructions",
+      "summary": "Google has introduced a preview feature in the Gemini API that allows developers to update system instructions and tools during an active conversation. This update helps long-running agents adapt to new rules without reprocessing the entire chat history, which reduces costs and latency.",
+      "whyItMatters": "Enables more efficient and responsive long-running AI agents by eliminating the need to reprocess entire conversation histories.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "research-paper-proposes-transformer-model-using-830a3b",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "Research paper proposes transformer model using only attention layers",
+      "summary": "A 2019 research paper introduces a model that replaces standard feed-forward layers in transformers with persistent memory vectors. The authors demonstrate that this all-attention architecture maintains performance on language modeling benchmarks while simplifying the model structure.",
+      "whyItMatters": "Simplifies transformer architectures while preserving competitive performance on language benchmarks.",
+      "category": "Research",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://arxiv.org/abs/1907.01470"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "anthropic-expands-cyber-verification-program-for-a22a6c",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "Anthropic expands Cyber Verification Program for security professionals",
+      "summary": "Anthropic has launched an expanded version of its Cyber Verification Program, which provides vetted security teams with access to advanced AI models and reduced safety filters. The new program integrates previous initiatives into three access tiers to support defensive cybersecurity work.",
+      "whyItMatters": "Provides specialized access tiers for authorized security professionals to leverage advanced AI in defensive operations.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Anthropic",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/cyber-verification-program"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-releases-cellgemma-and-medgemma-2-for-med-b9bf08",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "Google releases CellGemma and MedGemma 2 for medical research and clinical workflows",
+      "summary": "Google has introduced CellGemma, an open model that predicts cellular responses to interventions to help prioritize experiments, and MedGemma 2, which assists in clinical workflows by querying authorized records and calculating scores. In lab tests, CellGemma helped identify drugs that made resistant thyroid cancer cells susceptible to CAR T immunotherapy.",
+      "whyItMatters": "Provides specialized open models that accelerate biomedical discovery and streamline clinical workflows.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "The Sequence",
+          "url": "https://thesequence.substack.com/p/the-sequence-radar-ai-is-getting"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nsa-urges-national-security-systems-to-accelerat-b9bf08",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "NSA urges national security systems to accelerate migration to post-quantum cryptography",
+      "summary": "The NSA has advised operators of national security systems to speed up their transition to post-quantum cryptography following recent disclosures from AI companies. A separate joint government statement noted that these advances do not currently pose an immediate, widespread threat.",
+      "whyItMatters": "Highlights proactive government directives to safeguard national security systems against future cryptographic threats.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Public sector",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "The Sequence",
+          "url": "https://thesequence.substack.com/p/the-sequence-radar-ai-is-getting"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "cognition-reaches-78-billion-valuation-in-new-fu-b9bf08",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "Cognition reaches $78 billion valuation in new funding round",
+      "summary": "Cognition has secured a new funding round that values the company at $78 billion. This financial milestone arrives alongside broader industry discussions regarding the security implications of advanced AI systems.",
+      "whyItMatters": "Reflects massive capital allocation toward advanced AI software development companies.",
+      "category": "Business & Funding",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "The Sequence",
+          "url": "https://thesequence.substack.com/p/the-sequence-radar-ai-is-getting"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "deepseek-introduces-safety-policy-restricting-op-0ddf52",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "DeepSeek introduces safety policy restricting open-weight releases for high-risk models",
+      "summary": "DeepSeek has published a new safety policy that may prevent it from releasing its most powerful models as open weights. The policy requires a model to remain closed if it matches world-leading systems in high-risk areas like cyberattacks or loss of control, unless a documented safety margin is established.",
+      "whyItMatters": "Establishes formal criteria for withholding open-weight releases based on capability thresholds and safety margins.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "followUp",
+      "followUpOf": "deepseek-expands-framework-to-assess-open-weight-8f8596",
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "novo-nordisk-opens-250-million-ai-drug-discovery-adc901",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "Novo Nordisk opens $250 million AI drug-discovery lab and biotech incubator",
+      "summary": "Novo Nordisk has opened a $250 million facility in Waltham, Massachusetts, that uses AI and robotics to automate drug discovery experiments. The site also hosts Novo Horizon, an incubator providing lab space, scientific advice, and early-stage capital to biotech teams.",
+      "whyItMatters": "Demonstrates major enterprise investment in physical automation and AI infrastructure for drug discovery.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://superpowerdaily.com/posts/novo-nordisk-opens-250-million-ai-drug-discovery-lab-and-biotech-incubator"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "microsoft-releases-mai-transcribe-2-5-with-suppo-fdb8d4",
+      "createdAt": "2026-12-07T00:35:35.055453+00:00",
+      "headline": "Microsoft releases MAI Transcribe 2.5 with support for 65 languages",
+      "summary": "Microsoft has released MAI Transcribe 2.5, an audio transcription model available on Foundry, OpenRouter, and Vercel. The service supports 65 languages and is priced at $0.10 per hour of audio.",
+      "whyItMatters": "Expands multilingual audio transcription options for developers across multiple deployment platforms.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://meteoraweb.com/en/news/microsoft-mai-transcribe-25-65-languages-010-dollars-per-hour"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-07T00:35:39.528313+00:00"
+}
