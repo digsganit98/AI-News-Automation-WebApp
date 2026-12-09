@@ -448,7 +448,682 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "reflex-guard-speeds-up-safety-checks-for-ai-mode-051a08",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Reflex-Guard speeds up safety checks for AI models using dense semantic embeddings",
+      "summary": "Researchers introduced Reflex-Guard, a new system that uses dense semantic embeddings to detect unsafe prompts. This approach aims to provide faster safety monitoring compared to traditional methods that add significant latency.",
+      "whyItMatters": "Faster safety checks reduce the operational overhead of deploying guardrails in production AI systems.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.11742"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11742",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-explores-how-ai-agents-process-language-by-37ef35",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Study explores how AI agents process language by examining internal computation",
+      "summary": "A new paper investigates whether AI agents use natural language as their primary method of internal computation. The study draws parallels with human aphasia to better understand how these systems reason.",
+      "whyItMatters": "Understanding internal computation paths helps researchers build more transparent and reliable AI agents.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.11743"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11743",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-medical-ai-agent-method-separates-simple-dec-ad7dea",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "New medical AI agent method separates simple decision-making from text generation",
+      "summary": "Researchers proposed a method that separates simple decision-making steps from text generation in medical AI agents. This allows the system to handle choices, such as selecting tools or verifying evidence, more efficiently.",
+      "whyItMatters": "Decoupling logic from generation improves the reliability and efficiency of clinical AI workflows.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.11744"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11744",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "impact-framework-measures-the-impact-of-swapping-89bc06",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "IMPACT framework measures the impact of swapping AI models in complex workflows",
+      "summary": "A new framework called IMPACT helps measure how replacing a single AI model with a smaller one affects the rest of an agent's workflow. This is useful for understanding the cost and reliability trade-offs in complex AI systems.",
+      "whyItMatters": "It provides a structured way to evaluate cost savings against performance drops when optimizing AI pipelines.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.11747"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11747",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-benchmark-evaluates-clinical-safety-and-empa-610b01",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "New benchmark evaluates clinical safety and empathy in medical large language models",
+      "summary": "Researchers developed a new benchmark to evaluate large language models in medical settings. It measures clinical safety, empathy, and the tendency to agree with patients, going beyond standard language metrics.",
+      "whyItMatters": "Standardized clinical benchmarks help ensure models are safe for patient-facing interactions.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.11759"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11759",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "locally-hosted-ai-agent-optimizes-hardware-desig-397b93",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Locally hosted AI agent optimizes hardware design code within a constrained budget",
+      "summary": "A study tested a locally hosted AI agent to rewrite hardware description code for a specific chip design. The goal was to improve timing performance within a constrained interaction budget.",
+      "whyItMatters": "Automating code optimization for silicon design can accelerate hardware development cycles.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.11765"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11765",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "multimodal-ai-agent-supports-maintenance-and-ope-b82c40",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Multimodal AI agent supports maintenance and operations of power lines",
+      "summary": "A new multimodal AI agent helps manage power transmission infrastructure by linking drone imagery to component data and engineering knowledge. This supports more reliable operations and maintenance decisions.",
+      "whyItMatters": "Multimodal agents can automate complex physical infrastructure inspections and reduce downtime.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.11766"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11766",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "clad-system-uses-an-ai-agent-to-help-debug-hardw-b69809",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "CLAD system uses an AI agent to help debug hardware verification tools",
+      "summary": "Researchers introduced CLAD, a system where an AI agent helps break down complex proof gaps in hardware model checking. This assists in identifying where verification tools like IC3 get stuck.",
+      "whyItMatters": "AI assistance in formal verification can streamline bug detection in safety-critical hardware.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.11771"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11771",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-analyzes-limits-of-knowledge-transfer-in-o-b41cca",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Study analyzes limits of knowledge transfer in on-policy AI distillation",
+      "summary": "A new paper examines on-policy distillation, a method for transferring capabilities from large AI models to smaller ones. The authors use a statistical perspective to identify cases where a smaller model cannot fully replicate the behavior of its teacher model.",
+      "whyItMatters": "Knowing the theoretical limits of model distillation helps developers choose the right architectures for compressed models.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.11322"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11322",
+        "code": "https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable",
+        "model": null,
+        "demo": "https://jmh0527.github.io/Not-All-Teachers-Are-Reachable/"
+      }
+    },
+    {
+      "id": "new-technique-enables-localized-image-and-video-f37847",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "New technique enables localized image and video editing without full regeneration",
+      "summary": "Researchers developed a technique that edits only specific parts of an image or video without regenerating the entire file. This approach preserves unedited content and reduces the computational cost of making local changes.",
+      "whyItMatters": "Targeted local editing significantly cuts down the compute time and resources needed for media iteration.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.11698"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11698",
+        "code": "https://github.com/chih-hao-lin/revelio",
+        "model": null,
+        "demo": "https://chih-hao-lin.github.io/revelio-page/"
+      }
+    },
+    {
+      "id": "ecos-framework-improves-ai-self-training-with-ca-6b0886",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "ECOS framework improves AI self-training with calibrated supervision",
+      "summary": "A new framework called ECOS enhances on-policy self-distillation by adjusting how the model learns from its own outputs. The method aims to create more effective learning targets to improve the performance of AI agents.",
+      "whyItMatters": "Better self-training supervision methods can lead to more robust autonomous agents with less human data overhead.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.09310"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.09310",
+        "code": "https://github.com/AMAP-ML/ECOS",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "fireant-agent-enables-efficient-smartphone-contr-642413",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "FireAnt agent enables efficient smartphone control on mobile devices",
+      "summary": "Researchers introduced FireAnt, an agent designed to control smartphone interfaces with lower resource usage. The system focuses on efficiency by optimizing both the AI policy and the way it interacts with the phone's environment.",
+      "whyItMatters": "Resource-efficient mobile agents make on-device task automation more practical for everyday hardware.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.06285"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.06285",
+        "code": null,
+        "model": null,
+        "demo": "https://qualcomm-ai-research.github.io/device-api-agent/"
+      }
+    },
+    {
+      "id": "dreamlite2-brings-high-quality-image-generation-1ece27",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "DreamLite2 brings high-quality image generation and editing to mobile devices",
+      "summary": "A new compact model called DreamLite2 enables text-to-image generation and editing directly on mobile devices. It relies on a hybrid diffusion transformer to handle diverse tasks while maintaining high visual quality.",
+      "whyItMatters": "Running advanced image generation models locally on mobile devices reduces cloud dependency and lowers latency for end users.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.12225"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.12225",
+        "code": null,
+        "model": null,
+        "demo": "https://echrao.github.io/DreamLite2/"
+      }
+    },
+    {
+      "id": "study-explores-memory-compression-for-interactiv-7a8def",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Study explores memory compression for interactive video world models",
+      "summary": "Researchers investigated how interactive video world models can maintain scene consistency over time. The paper proposes methods to compress visual history into compact states to reduce the computational cost of retaining long-term context.",
+      "whyItMatters": "Efficient memory compression is essential for scaling interactive video models and simulations over longer horizons.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.13504"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.13504",
+        "code": "https://github.com/Aswhalefall/AptMem",
+        "model": null,
+        "demo": "https://aswhalefall.github.io/AptMem/"
+      }
+    },
+    {
+      "id": "metromesh-reconstructs-3d-city-models-from-spars-f59d2a",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "MetroMesh reconstructs 3D city models from sparse aerial images",
+      "summary": "A new system called MetroMesh reconstructs 3D city meshes from limited aerial views. It uses geometry-anchored masked voxel completion to fill in unobserved regions without requiring dense observations for every new location.",
+      "whyItMatters": "This approach significantly reduces the data collection effort required to build accurate 3D models of urban environments.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.13005"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.13005",
+        "code": "https://github.com/naver-ai/metro-mesh",
+        "model": null,
+        "demo": "https://metro-mesh.github.io/"
+      }
+    },
+    {
+      "id": "oscp-method-improves-reinforcement-learning-effi-528abc",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "OSCP method improves reinforcement learning efficiency for AI agents",
+      "summary": "Researchers developed OSCP, a method for ordered state-change prediction to help AI agents learn from limited interactions. The approach provides additional supervision to improve sample efficiency in complex tasks.",
+      "whyItMatters": "Improving sample efficiency helps train reinforcement learning agents faster and with fewer trial-and-error interactions.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.13675"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.13675",
+        "code": "https://github.com/zyy182/OSCP",
+        "model": null,
+        "demo": "https://zyy182.github.io/OSCP/"
+      }
+    },
+    {
+      "id": "fuxi-balances-multimodal-understanding-and-gener-47b5e9",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Fuxi balances multimodal understanding and generation within a single network",
+      "summary": "Fuxi introduces a conflict-aware tri-level coordination approach to balance the competing demands of visual understanding and generation within a single network backbone. This architecture resolves conflicts between perception and creation tasks.",
+      "whyItMatters": "Unified models that handle both vision tasks and image generation more effectively simplify deployment architectures.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.09674"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.09674",
+        "code": "https://github.com/facebookresearch/fuxi",
+        "model": null,
+        "demo": "https://fuxi-umm.github.io/"
+      }
+    },
+    {
+      "id": "riboloop-provides-parameter-efficient-rna-founda-8b560a",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "RiboLoop provides parameter-efficient RNA foundation models",
+      "summary": "RiboLoop is a family of RNA foundation models that repeatedly applies shared layers to learn biological structures, interactions, and functions from unlabeled sequences. The design reduces parameter overhead while capturing complex biological patterns.",
+      "whyItMatters": "Parameter-efficient foundation models make it easier to analyze large biological datasets with standard computing hardware.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.12434"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.12434",
+        "code": "https://github.com/mbzuai-pai/RiboLoop",
+        "model": null,
+        "demo": "https://pa-interp.github.io/riboloop/"
+      }
+    },
+    {
+      "id": "dexwam-uses-egocentric-human-data-for-robot-mani-7022f6",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "DexWAM uses egocentric human data for robot manipulation policies",
+      "summary": "DexWAM uses egocentric human demonstrations as a scalable source of supervision to help generalist robots learn dexterous manipulation policies. The method leverages natural human movement videos to guide robotic hands.",
+      "whyItMatters": "Scaling robot learning from readily available human video data accelerates the development of general-purpose robotic manipulation.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.09718"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.09718",
+        "code": "https://github.com/zhaorw02/DexWAM",
+        "model": null,
+        "demo": "https://zhaorw02.github.io/DexWAM/"
+      }
+    },
+    {
+      "id": "liteva-offers-compact-vision-action-policy-for-i-152e8f",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "LiteVA offers compact vision-action policy for industrial workcells",
+      "summary": "LiteVA provides a compact vision-action policy tailored for industrial workcells where upstream schedulers already specify the task. By removing the need for heavy open-ended language grounding, the model runs efficiently in real time.",
+      "whyItMatters": "Task-conditioned policies eliminate unnecessary language processing overhead in structured industrial automation settings.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.07734"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.07734",
+        "code": "https://github.com/aitu-tech/LiteVA",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "wearact-enables-streaming-virtual-try-on-with-dy-92ab4a",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "WearAct enables streaming virtual try-on with dynamic user interactions",
+      "summary": "WearAct is a streaming virtual try-on framework designed to render garments with high fidelity. It accurately models dynamic user interactions like opening a jacket or lifting a hood in real time.",
+      "whyItMatters": "Streaming virtual try-on improves the realism and interactivity of online fashion shopping applications.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Retail",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.13700"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.13700",
+        "code": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+        "model": null,
+        "demo": "https://taobaotmall-algorithmproducts.github.io/wearact/"
+      }
+    },
+    {
+      "id": "study-highlights-the-financial-impact-of-product-5d1c21",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Study highlights the financial impact of production harnesses on coding agents",
+      "summary": "A systematic study across multiple models and benchmarks reveals that production coding-agent harnesses have little effect on success rates. However, they significantly impact operating costs, a phenomenon the authors call the harness tax.",
+      "whyItMatters": "Understanding the cost drivers of agent harnesses helps engineering teams optimize their deployment expenses.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.05657"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.05657",
+        "code": "https://github.com/HarnessTax/harnesstax",
+        "model": null,
+        "demo": "https://harnesstax.github.io/"
+      }
+    },
+    {
+      "id": "armil-introduces-verifiable-recursive-self-impro-cbbf4d",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "Armil introduces verifiable recursive self-improvement for AI infrastructure",
+      "summary": "Armil is a system that enables language models to safely optimize their own execution infrastructure. It relies on independent operator verification and automated controllers to prevent silent numerical errors during self-improvement.",
+      "whyItMatters": "Verifiable self-improvement frameworks provide safety boundaries for AI systems optimizing underlying computational workloads.",
+      "category": "Infrastructure/MLOps",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.11567"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11567",
+        "code": "https://github.com/INTOSYN/aritheia",
+        "model": null,
+        "demo": "https://intosyn.github.io/armil"
+      }
+    },
+    {
+      "id": "amphionlive-offers-open-source-full-duplex-voice-ffb92e",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "AmphionLive offers open-source full-duplex voice interaction agent",
+      "summary": "AmphionLive is an open-source full-duplex voice agent that pairs a fast, always-on spoken frontend with an asynchronous backend language model agent. This design enables direct and fluid conversation without unnatural delays.",
+      "whyItMatters": "Full-duplex architectures improve conversational pacing and responsiveness in voice-based AI applications.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.13684"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.13684",
+        "code": "https://github.com/AmphionTeam/AmphionLive",
+        "model": null,
+        "demo": "https://amphionlive.github.io/"
+      }
+    },
+    {
+      "id": "rsi-exam-1-0-benchmark-evaluates-recursive-self-0a9233",
+      "createdAt": "2026-12-09T11:58:20.178970+00:00",
+      "headline": "RSI-Exam 1.0 benchmark evaluates recursive self-improvement in AI agents",
+      "summary": "A new benchmark called RSI-Exam 1.0 tests whether AI agents can improve their methods and generalize gains to unseen inputs. Early results show that current top systems still struggle with true recursive self-improvement, performing worse on hidden data than on visible data.",
+      "whyItMatters": "Understanding recursive self-improvement is key to building more capable and adaptable AI systems.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.12838"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.12838",
+        "code": "https://github.com/aiming-lab/RSI-Exam",
+        "model": null,
+        "demo": "https://rsi-exam.ai/"
+      }
     }
   ],
-  "updatedAt": "2026-12-08T23:51:53.349026+00:00"
+  "updatedAt": "2026-12-09T11:58:41.920853+00:00"
 }
