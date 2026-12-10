@@ -1,0 +1,465 @@
+{
+  "date": "2026-12-11",
+  "stories": [
+    {
+      "id": "amazon-sagemaker-ai-optimizer-streamlines-data-p-93c05b",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Amazon SageMaker AI optimizer streamlines data preparation",
+      "summary": "Amazon SageMaker AI optimizer is a new tool that guides users from a task description to training-ready data. It handles steps such as generating synthetic labeled data, scoring quality, and formatting the final dataset.",
+      "whyItMatters": "It simplifies and automates the labor-intensive process of preparing high-quality training data for machine learning models.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "hyland-and-aws-prototype-ai-agent-governance-sys-0330eb",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Hyland and AWS prototype AI agent governance system",
+      "summary": "Hyland and AWS built a prototype on Amazon Bedrock AgentCore that uses signed passports to verify AI agent approvals. The system checks these passports at two checkpoints during every agent call to ensure governance rules are enforced.",
+      "whyItMatters": "It provides a technical blueprint for enforcing compliance and security controls during automated AI agent executions.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-cloud-enables-ai-agents-to-query-looker-a1f08d",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Google Cloud enables AI agents to query Looker",
+      "summary": "Google Cloud has introduced a connection that allows AI agents to use Looker's semantic layer. This enables agents to answer business questions and build dashboards using governed metrics instead of writing raw SQL.",
+      "whyItMatters": "It bridges enterprise business intelligence with AI agents by utilizing standardized, governed semantic definitions.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "GCP",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Google Cloud AI Blog",
+          "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "guess-launches-virtual-styling-assistant-on-amaz-1c9624",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "GUESS launches virtual styling assistant on Amazon Bedrock",
+      "summary": "GUESS built a virtual styling assistant using Amazon Bedrock that converts open-ended requests into shippable outfits from its live catalog. The system uses a hybrid retrieval method to find relevant items for users.",
+      "whyItMatters": "It demonstrates how retail brands can deploy specialized generative AI assistants for natural language product discovery.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Retail",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "databricks-genie-code-cli-becomes-generally-avai-fd4e2b",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Databricks Genie Code CLI becomes generally available",
+      "summary": "Databricks has made Genie Code CLI generally available, providing a local coding agent for data and AI work. The tool requires no separate model subscription and can manage local files, run commands, and deploy resources to Databricks workspaces.",
+      "whyItMatters": "It gives developers a localized, integrated coding agent directly connected to their enterprise data environments.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Databricks",
+          "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "databricks-launches-genie-for-financial-services-da194f",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Databricks launches Genie for Financial Services",
+      "summary": "Databricks introduced Genie for Financial Services, a new offering featuring five Context Engines for workflows like credit risk and anti-money laundering. These engines use industry ontologies to help financial firms build AI agents grounded in their own governed data.",
+      "whyItMatters": "It targets complex industry workflows by combining specialized financial ontologies with governed data platforms.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Databricks",
+          "url": "https://www.databricks.com/blog/genie-for-financial-services"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-releases-gemini-transcribe-1-and-live-1-f-5c32d3",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Google releases Gemini Transcribe 1 and Live 1 for improved audio accuracy",
+      "summary": "Google has introduced two new audio models, Gemini Transcribe 1 and Gemini Transcribe Live 1, which offer higher accuracy for both real-time and batch transcription tasks. The models support up to 1,000 custom terms to improve recognition of specific terms like drug names or account numbers.",
+      "whyItMatters": "It improves domain-specific speech recognition by allowing users to supply large custom glossaries for batch and live pipelines.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "qwen-svg-uses-code-to-generate-vision-language-a-c75683",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Qwen-SVG uses code to generate vision, language, and audio",
+      "summary": "Researchers have proposed Qwen-SVG, a system that generates images, text, and sound using a shared representation written entirely in code. This approach uses standard web elements like paths and gradients to create visual and audio content that can be rendered directly in a browser.",
+      "whyItMatters": "It introduces a unified code-centric paradigm for multi-modal generation without requiring complex specialized decoders.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/QwenLM/Qwen-SVG"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "ai2-and-google-cloud-train-next-olmo-model-on-tp-cf1108",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Ai2 and Google Cloud train next Olmo model on TPUs",
+      "summary": "Ai2 is collaborating with Google Cloud to train the next version of the Olmo open model using TPU infrastructure. The new model is a mixture-of-experts design with 72.6 billion total parameters, pretrained on 14 trillion tokens in under 18 days.",
+      "whyItMatters": "It showcases efficient large-scale training of open mixture-of-experts models on enterprise TPU infrastructure.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "GCP",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "seamem-proposes-structured-evidence-access-for-a-b424e0",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "SeaMem proposes structured evidence access for agent memory",
+      "summary": "A new paper introduces SeaMem, a system designed to improve how long-horizon agents access historical data. The research addresses the limitation that current memory systems often perform worse than simply reading raw history in a long context.",
+      "whyItMatters": "It tackles the efficiency and retrieval bottlenecks of managing long-horizon context for autonomous AI agents.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.13756"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "erasure-index-measures-if-models-truly-forget-un-80d429",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Erasure Index measures if models truly forget unlearned facts",
+      "summary": "Researchers introduced the Erasure Index to distinguish between facts a model has truly forgotten and those it is merely hiding. The metric compares the effort required to relearn a fact after unlearning against the original learning cost.",
+      "whyItMatters": "It provides a rigorous evaluation method to verify whether machine unlearning techniques are genuine rather than superficial.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.05870"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.05870",
+        "code": null,
+        "model": null,
+        "demo": "https://anya-wuw.github.io/unlearning-journey/#post-erasure"
+      }
+    },
+    {
+      "id": "spec2repo-benchmarks-coding-agents-on-full-softw-db37a8",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Spec2Repo benchmarks coding agents on full software generation",
+      "summary": "A new benchmark called Spec2Repo evaluates how well coding agents can build software repositories from scratch using only natural language descriptions. The best-performing model in the study solved 73.2% of the defined capabilities but only fully resolved 8.7% of the problems.",
+      "whyItMatters": "It exposes the gap between partial capability and complete software engineering execution in current coding agents.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.13254"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.13254",
+        "code": null,
+        "model": null,
+        "demo": "https://openenvision.github.io/Spec2Repo"
+      }
+    },
+    {
+      "id": "new-study-compares-decision-models-for-securing-aaa3ae",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "New study compares decision models for securing AI agent tool calls",
+      "summary": "A recent study tested three decision models to see which best blocks malicious tool calls in AI agents without stopping legitimate ones. Gemini performed best overall, while Jev was faster and cheaper but let through more attacks.",
+      "whyItMatters": "Evaluating tool call security helps developers choose the right balance of safety and efficiency for AI agents.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/decision-models-security/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "stanford-study-finds-most-previously-published-l-62712f",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Stanford study finds most previously published LLM failures are now expired",
+      "summary": "Researchers at Stanford re-evaluated 50 previously published failures of large language models and found that 39 of them are now expired or weakened. For instance, the rate of fake citations dropped significantly in the updated tests.",
+      "whyItMatters": "This study shows that rapid updates to language models actively fix previously documented reliability issues.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Medium (generative-ai)",
+          "url": "https://srikanthdoddi.medium.com/i-always-assumed-a-published-llm-failure-stays-true-stanford-re-tested-50-of-them-c1834bf40457?source=rss------generative_ai-5"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "bytedance-ceo-takes-direct-oversight-of-seed-ai-0318cd",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "ByteDance CEO takes direct oversight of Seed AI lab",
+      "summary": "ByteDance CEO Liang Rubo has assumed direct control of the company's Seed AI lab to accelerate development on foundation models and data. The restructuring aims to help ByteDance compete with rival domestic labs and incubate new AI-native businesses.",
+      "whyItMatters": "Executive restructuring highlights the intense corporate focus on catching up in the competitive foundation model landscape.",
+      "category": "Business & Funding",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "jpmorgan-builds-ai-lab-to-train-foundation-model-d59285",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "JPMorgan builds AI lab to train foundation models for markets",
+      "summary": "JPMorgan Chase is developing an artificial intelligence project to build foundation models that learn from vast amounts of market data. The initiative is designed to help the bank compete with a new generation of Wall Street trading firms.",
+      "whyItMatters": "Financial institutions are increasingly investing in proprietary foundation models to maintain a competitive trading edge.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "reflection-robotics-unveils-rm-1-model-for-elect-d40f3f",
+      "createdAt": "2026-12-10T18:54:26.461725+00:00",
+      "headline": "Reflection Robotics unveils RM-1 model for electronics manufacturing",
+      "summary": "Reflection Robotics has released its first foundation model, RM-1, designed to be compatible with existing factory robot arms. The transformer-based model learns precise manufacturing tasks like sorting and fastening after a brief demonstration.",
+      "whyItMatters": "Demonstration-based learning models can simplify the deployment of robots in electronics manufacturing.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://t.co/kypV5AMtC8"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-10T18:54:54.244015+00:00"
+}

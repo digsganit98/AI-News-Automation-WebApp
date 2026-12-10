@@ -1,0 +1,1034 @@
+{
+  "date": "2026-12-11",
+  "runs": [
+    {
+      "runAt": "2026-12-10T18:45:00.002058+00:00",
+      "newItems": 54,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1455,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.006685Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.037917Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 935,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.038222Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.038456Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 99,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.038585Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.038704Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.038814Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.038921Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039025Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039147Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 12,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039260Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039304Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039337Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039496Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039527Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039632Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039734Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039832Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.039926Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.040151Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-10T18:45:00.040263Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.040363Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.041075Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.041282Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-10T18:45:00.041452Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.041625Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.041806Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.041977Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 29,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.042164Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 13,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.042419Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-10T18:45:00.043166Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.043405Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.043596Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 14,
+          "error": null,
+          "checkedAt": "2026-12-10T18:45:00.043644Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "author": null,
+      "extra": {},
+      "id": "6038bf24f14a4bd6",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "author": null,
+      "extra": {},
+      "id": "26704865ba4f1c54",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "publishedAt": "2026-12-10T17:06:40Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "2ec9060bd9533f2e",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "publishedAt": "2026-12-10T13:59:25Z",
+      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "author": null,
+      "extra": {},
+      "id": "309d0c9ecfc1484b",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Why Open Models Matter, and When Should Teams Customize Them",
+      "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+      "publishedAt": "2026-12-10T18:37:56Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "ce12b257dd3ab10e",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "publishedAt": "2026-12-10T15:05:52Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "cf110853a2fa5f53",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "publishedAt": "2026-12-10T09:18:08Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "2a964702e794a8be",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "349bca1a08ccae47",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "f213d469e56914e6",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "3b535143f8aa33bc",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://huggingface.co/papers/2612.14607",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely…",
+      "author": "Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu, Delin Qu, Jiacheng Bao, Haoran Yang, Dong Wang, Zhigang Wang, Bin Zhao",
+      "extra": {
+        "upvotes": 12,
+        "githubRepo": "https://github.com/xkqin/SpatialRT",
+        "projectPage": "https://www.spatialrt.com/",
+        "arxivUrl": "https://arxiv.org/abs/2612.14607"
+      },
+      "id": "fc8f0cb1704e6d15",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "url": "https://huggingface.co/papers/2612.05870",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual question-answering benchmarks, after fine-tuning each model to answer the forget and retain facts.…",
+      "author": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina",
+      "extra": {
+        "upvotes": 22,
+        "githubRepo": null,
+        "projectPage": "https://anya-wuw.github.io/unlearning-journey/#post-erasure",
+        "arxivUrl": "https://arxiv.org/abs/2612.05870"
+      },
+      "id": "80d429c48a34177c",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "url": "https://huggingface.co/papers/2612.15485",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present…",
+      "author": "Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jin Hyeon Kim, Jihye Park, Hyunhee Park, Park Min Kyu, Hyungju Chun, Jeany Son, Seungryong Kim",
+      "extra": {
+        "upvotes": 21,
+        "githubRepo": null,
+        "projectPage": "https://cvlab-kaist.github.io/DiFF3R/",
+        "arxivUrl": "https://arxiv.org/abs/2612.15485"
+      },
+      "id": "7f2b62891c8c10ce",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "url": "https://huggingface.co/papers/2612.15486",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby…",
+      "author": "Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong Kim, Thiemo Alldieck",
+      "extra": {
+        "upvotes": 24,
+        "githubRepo": null,
+        "projectPage": "https://crossbow-paper.github.io/",
+        "arxivUrl": "https://arxiv.org/abs/2612.15486"
+      },
+      "id": "03d88a86c9e740d2",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "url": "https://huggingface.co/papers/2612.15097",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and…",
+      "author": "Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu",
+      "extra": {
+        "upvotes": 51,
+        "githubRepo": "https://github.com/Tencent/WeMM-Embedding",
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.15097"
+      },
+      "id": "5eea0b7192962d2a",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "url": "https://huggingface.co/papers/2612.13254",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a…",
+      "author": "Chuan Xiao, Zhengbo Jiao, Yiming Cheng, Juanxi Tian, Weiwei Xu, Bingxiang He, Hongyu Xian, Zhikang Chen, Chenhang Cui, Rui Huang, Jiadong Hou, Zhiqian Li, Junming Liu, Tailai Chen, Yuxin Tang, Yanghao Zhou, Jiahao Ni, Yangfu Li, Yanhan Zhou, Chenyu Liu, Zijian Zhou, Kaijie Zhang, Weidong Tang, Xin Yan, Qinglong Wang, Tianle Pu, Lingxiao Jing, Bofan Zhu, Zifan Zhang, Tianyi Jiang, Baojie Wang, Haizhao Fan, Fushun Cui, Qinlei Xie, De Hua, Chenxu Zhang, Jianghan Shen, Haitian Li, Mingyu Luo, Shanyu Rong, Wanhua Li, Zhijiang Guo, Mouxiang Chen, Qi Wang, Jingyuan Zhang, Wei Wang, Bing Zhao",
+      "extra": {
+        "upvotes": 31,
+        "githubRepo": null,
+        "projectPage": "https://openenvision.github.io/Spec2Repo",
+        "arxivUrl": "https://arxiv.org/abs/2612.13254"
+      },
+      "id": "db37a8d91c7a90dc",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "url": "https://huggingface.co/papers/2612.15352",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.\n  To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and…",
+      "author": "Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding",
+      "extra": {
+        "upvotes": 14,
+        "githubRepo": "https://github.com/tapeo-ai/robot-daily-exam",
+        "projectPage": "https://www.robot-daily-exam.com/",
+        "arxivUrl": "https://arxiv.org/abs/2612.15352"
+      },
+      "id": "772b86c688a8097d",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "url": "https://huggingface.co/papers/2612.11463",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent…",
+      "author": "Muxi Diao, Lele Yang, Jiankang Chen, Bin Wen, Jiapeng Chen, Yulong Chen, Haonan Fan, Kaiyu Jiang, Yingxin Li, Changyi Liu, Xinwei Long, Na Nie, Yijie Nie, Jianxiong Wang, Qingliu Wu, Yu Xia, Qi Zhang, Tianke Zhang, Xuanyu Zheng, Lingzhi Zhou, Tingting Gao, Chengru Song",
+      "extra": {
+        "upvotes": 140,
+        "githubRepo": null,
+        "projectPage": "https://causalvit.github.io/",
+        "arxivUrl": "https://arxiv.org/abs/2612.11463"
+      },
+      "id": "d8bd4a38adbe853a",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "url": "https://huggingface.co/papers/2612.11116",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only where to click but also when not to click. However, existing grounding benchmarks focus on target localization and test refusal only when the target is missing, not when it is visible but blocked by a dialog or disabled. We introduce ClickWise, a benchmark of 3,473 instruction-screenshot pairs…",
+      "author": "Yoonsik Park, Doohyuk Jang, Hyun Ryu, Eunho Yang, Joonhyung Park",
+      "extra": {
+        "upvotes": 27,
+        "githubRepo": "https://github.com/yoonsik-park/clickwise",
+        "projectPage": "https://yoonsik-park.github.io/clickwise/",
+        "arxivUrl": "https://arxiv.org/abs/2612.11116"
+      },
+      "id": "b8fac27677649006",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+      "url": "https://huggingface.co/papers/2612.14355",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Vision-Language-Action (VLA) policies are fine-tuned to perform new tasks. However, fine-tuning for each newly encountered task incurs cumulative computational costs and task execution delays. Recent approaches thus enable In-Context Learning (ICL) in VLA policies through post-training, since pretrained VLA policies do not readily support ICL. Yet these approaches do not fully utilize demonstration information given as context, limiting task adaptation. To address this, we propose BRIDGE…",
+      "author": "Taewook Kang, Minjae Lee, Minjae Lee, Jonghyun Choi",
+      "extra": {
+        "upvotes": 15,
+        "githubRepo": null,
+        "projectPage": "https://twkang43.github.io/projects/bridge/",
+        "arxivUrl": "https://arxiv.org/abs/2612.14355"
+      },
+      "id": "01c18d0184d7a364",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+      "url": "https://huggingface.co/papers/2612.14240",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Pixel-level abilities let a multimodal large language model (MLLM) perceive and refer to image regions. SAMTok shows that two discrete tokens can represent an object, enabling an unchanged MLLM to learn region understanding and mask generation through next-token prediction. However, its tokenizer requires mask inputs, its training data provide limited dense grounded descriptions, and balancing region understanding with mask generation remains challenging. We present SAMTok-v2 with four…",
+      "author": "Haobo Yuan, Yueyi Sun, Yujing Wang, Ceyuan Yang, Haodong Duan, Xin Zhang, Ming Zeng, Cheng Chen, Guangcan Mai, Lu Qi, Yunhai Tong, Tao Zhang, Yikang Zhou, Yuhao Wang, Haochen Wang, Jiacong Wang, Qingyu Shi, Dengxian Gong, Zhengdong Hu, Yuanzheng Wu, Zhuochen Wang, Bingyue Peng, Ming-Hsuan Yang, Xiangtai Li",
+      "extra": {
+        "upvotes": 32,
+        "githubRepo": "https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2",
+        "projectPage": "https://samtok-v2.harboryuan.workers.dev",
+        "arxivUrl": "https://arxiv.org/abs/2612.14240"
+      },
+      "id": "c5ca59c62b5b6041",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Coding2Anything",
+      "url": "https://huggingface.co/papers/2612.11844",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review…",
+      "author": "Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong, Runming He, Haoyuan Liang, Xi Chen, Dave Christian Thio, Yunpu Xu, Guowen Li, Qiuyan Sun, Zhen Huang, Yizhi Gao, Yukang Huo, Fanyu Lin, Xinyu Liu, Bohan Zeng, Zhou Liu, Hongcheng Gao, Shipeng Luo, Guanting Dong, Gangtao Xin, Chong Chen, Zhenyu Liu, Wentao Zhang",
+      "extra": {
+        "upvotes": 128,
+        "githubRepo": "https://github.com/OpenDCAI/Coding2Anything",
+        "projectPage": "https://arxiv.org/abs/2612.11844",
+        "arxivUrl": "https://arxiv.org/abs/2612.11844"
+      },
+      "id": "72b587d96c5f9698",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 552,
+        "trendingScore": 455,
+        "task": "image-to-image"
+      },
+      "id": "4da6176eedd36bc2",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "publishedAt": "2026-12-10T17:09:29Z",
+      "excerpt": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
+      "author": "Dheeraj Hegde",
+      "extra": {},
+      "id": "617c5fe853431a59",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "publishedAt": "2026-12-10T17:02:23Z",
+      "excerpt": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
+      "author": "Gilbert V Lepadatu",
+      "extra": {},
+      "id": "9e7c3f17fae9b712",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "publishedAt": "2026-12-10T16:52:43Z",
+      "excerpt": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
+      "author": "Marie Yap",
+      "extra": {},
+      "id": "b080b2e5393598bf",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "Build and query Looker from Antigravity",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "excerpt": "Many data teams want to use AI agents to answer business questions, build dashboards, and maintain LookML projects. Without a connection to Looker's semantic layer, an agent has to guess table schemas and write raw SQL directly against the warehouse. That approach bypasses governed LookML metrics, joins, and row-level access controls. Two prompts asking for the same metric can easily return two different numbers. Connecting an agent to Looker solved the governance problem, but setting it up on…",
+      "author": "Minhaz Kazi",
+      "extra": {},
+      "id": "8e462be949fe6a01",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+      "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+      "publishedAt": "2026-12-10T16:50:00Z",
+      "excerpt": "We are excited to announce that&nbsp;Genie Code CLI is now generally available. All Databricks...",
+      "author": null,
+      "extra": {},
+      "id": "707a85863df800c8",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
+      "url": "https://www.databricks.com/blog/genie-for-financial-services",
+      "publishedAt": "2026-12-10T15:00:33Z",
+      "excerpt": "Today we're launching Genie for Financial Services, the first offering in Genie for...",
+      "author": null,
+      "extra": {},
+      "id": "7fe05aa9615b8157",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+      "url": "https://arxiv.org/abs/2612.13750",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "excerpt": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct teacher using teacher-generated one-sentence summaries, requiring no human-written training summaries. The distillation targets a strict output contract: every summary is…",
+      "author": "Murat Kalender, Jeannie M. Fitzgerald, Samaksh Gulati, Aashutosh Nema, Ian Roche, Mustafa S. Cetin",
+      "extra": {},
+      "id": "fc55a24f9ad74687",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Large language models' biased associations towards people with HIV",
+      "url": "https://arxiv.org/abs/2612.13754",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "excerpt": "arXiv:2612.13754v1 Announce Type: new \nAbstract: As large language models (LLMs) are being explored for various health applications, it is important to know whether their responses contain bias toward people with HIV. We examined four LLMs in two evaluations. First, we evaluated their responses to two survey questions from UNAIDS reporting guidelines. Second, we used a word-association task inspired by the Implicit Association Test, which asked each model to assign positive and negative words…",
+      "author": "Qingyan Xiang, Fan Yang, Ke Xu, Peter F. Rebeiro",
+      "extra": {},
+      "id": "9346221def514a87",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+      "url": "https://arxiv.org/abs/2612.13755",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "excerpt": "arXiv:2612.13755v1 Announce Type: new \nAbstract: Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs). Existing approaches either require predefined symbolic language specifications or rely on raw dialogue that lacks the abstraction needed for stable and transferable linguistic conventions. We present Dial2Lang, a novel memory-driven framework in which agents iteratively distill…",
+      "author": "Xinghai Wei, Tingting Yuan, Jie Yuan, Hwei-Ming Chung, Xiaoming Fu",
+      "extra": {},
+      "id": "33d472d40e166931",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+      "url": "https://arxiv.org/abs/2612.13756",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "excerpt": "arXiv:2612.13756v1 Announce Type: new \nAbstract: Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw history in its native context window with no memory system. Long-context reading errs on a quarter of single-hop fact consolidation questions whose answer is in context. What determines the answer is which original records…",
+      "author": "Zian Zhao, Mingxing Mu, Lu Mi",
+      "extra": {},
+      "id": "b424e056b521804e",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "excerpt": "arXiv:2612.13797v1 Announce Type: new \nAbstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using…",
+      "author": "Anik Ekka, Tashin Ahamed",
+      "extra": {},
+      "id": "d8f8da51adca3f1d",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models",
+      "url": "https://arxiv.org/abs/2612.13889",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "excerpt": "arXiv:2612.13889v1 Announce Type: new \nAbstract: We investigate the proposal that mathematical concepts are largely learned through experience in the symbolic environment. This proposal has previously been investigated using relatively small corpora. Here we use the Pile, an NLP corpus of 800GB. We explore its statistical structure and the correlation between this structure and the mathematical performance of the Pythia family of models trained on this corpus. We first find that frequency of…",
+      "author": "Ke Wei Zhang, Varshini Chinta, Sashank Varma",
+      "extra": {},
+      "id": "efaa729bb16221a4",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling",
+      "url": "https://arxiv.org/abs/2612.13892",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "excerpt": "arXiv:2612.13892v1 Announce Type: new \nAbstract: We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual bypass. Such architectures suffer from a training-test mismatch where intermediate self-attention layers tend to overfit during training, leading to to a severe covariate shift at inference time. We…",
+      "author": "Ayoub Hammal, Pierre Zweigenbaum, Caio Corro",
+      "extra": {},
+      "id": "94eeedd7818abcb9",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "publishedAt": "2026-12-10T05:00:00Z",
+      "excerpt": "arXiv:2612.13894v1 Announce Type: new \nAbstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a…",
+      "author": "Jerry Lin",
+      "extra": {},
+      "id": "216567e8599ab253",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "excerpt": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "author": "Katrina Rai",
+      "extra": {},
+      "id": "6426c15cebffafeb",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "publishedAt": "2026-12-10T04:44:23Z",
+      "excerpt": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "author": "swyx .ai",
+      "extra": {},
+      "id": "a4238b8a95e9aab6",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Authoring and Editing Books with Generative AI",
+      "url": "https://medium.com/@erfan-soltanzadeh/authoring-and-editing-books-with-generative-ai-95347195c4d6?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-10T18:27:18Z",
+      "excerpt": "Abstract Continue reading on Medium »",
+      "author": "Erfan Soltanzadeh",
+      "extra": {},
+      "id": "943d3cd7d778c756",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Why Temperature 0 Still Gives Different Answers on Production GPUs",
+      "url": "https://arminnorouzi.medium.com/why-temperature-0-still-gives-different-answers-on-production-gpus-42f243fdbdaa?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-10T14:01:03Z",
+      "excerpt": "Part 6 of AI under the hood: How LLMs pick each next word, and why their answers are not fully repeatable Continue reading on Medium »",
+      "author": "Armin Norouzi, Ph.D",
+      "extra": {},
+      "id": "8a70b089e2bc79ff",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "One Injury, Seven Steps: How AI Learns to Prevent the Next Accident",
+      "url": "https://medium.com/@spchandankandikattu/one-injury-seven-steps-how-ai-learns-to-prevent-the-next-accident-5852e663ee9f?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-10T13:57:16Z",
+      "excerpt": "By S P Chandan Kandikattu · Dec 10, 2026 Continue reading on Medium »",
+      "author": "Spchandankandikattu",
+      "extra": {},
+      "id": "64764b6c1ebae8c0",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "AWS re:Invent 2026: The Beginning of the Agentic Enterprise",
+      "url": "https://prarthitmehta.medium.com/aws-re-invent-2026-the-beginning-of-the-agentic-enterprise-e7213ad0bf34?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-10T13:44:44Z",
+      "excerpt": "Perhaps the biggest challenge with enterprise AI is no longer making AI intelligent enough. It’s making our enterprises ready for that… Continue reading on Medium »",
+      "author": "Prarthit Mehta",
+      "extra": {},
+      "id": "1a7ec15363233ae4",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "I Always Assumed a Published LLM Failure Stays True. Stanford Re-Tested 50 of Them.",
+      "url": "https://srikanthdoddi.medium.com/i-always-assumed-a-published-llm-failure-stays-true-stanford-re-tested-50-of-them-c1834bf40457?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-10T13:36:38Z",
+      "excerpt": "Thirty-nine are now expired or weakened. Fake citations fell from 55% to about 0%. Continue reading on Medium »",
+      "author": "Srikanth Doddi",
+      "extra": {},
+      "id": "62712fc375a70976",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "publishedAt": "2026-12-10T17:17:34Z",
+      "excerpt": "",
+      "author": "acossta",
+      "extra": {
+        "points": 159,
+        "comments": 60,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50841026"
+      },
+      "id": "943cb21e642c292e",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "publishedAt": "2026-12-10T17:04:23Z",
+      "excerpt": "",
+      "author": "acossta",
+      "extra": {
+        "points": 73,
+        "comments": 101,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50840859"
+      },
+      "id": "dbc27f8f3e6de42a",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+      "url": "https://whyileftgoogle.ai/",
+      "publishedAt": "2026-12-10T14:57:43Z",
+      "excerpt": "",
+      "author": "jklingner",
+      "extra": {
+        "points": 76,
+        "comments": 124,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50839045"
+      },
+      "id": "dca6a1d8519e83e9",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "publishedAt": "2026-12-10T12:50:21Z",
+      "excerpt": "",
+      "author": "theanonymousone",
+      "extra": {
+        "points": 448,
+        "comments": 72,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50837516"
+      },
+      "id": "c75683e9a0581ff0",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "publishedAt": "2026-12-10T08:34:00Z",
+      "excerpt": "",
+      "author": "romania1",
+      "extra": {
+        "points": 168,
+        "comments": 64,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50835309"
+      },
+      "id": "e427db6d39508a90",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "publishedAt": "2026-12-10T04:24:35Z",
+      "excerpt": "",
+      "author": "freakynit",
+      "extra": {
+        "points": 404,
+        "comments": 316,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50833479"
+      },
+      "id": "1eeca6e0621d7e85",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets",
+      "publishedAt": "2026-12-09T14:09:39Z",
+      "excerpt": "# JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets. ## Takeaways by Bloomberg AI. JPMorgan Chase & Co. is taking on a new generation of Wall Street trading firms with an ambitious artificial intelligence project: building so-called foundation models that can learn from vast amounts of market data in a bid to predict price moves. It’s an undertaking in which even the world’s most valuable bank sees itself as something of an upstart. Led by newcomer Xi Chen, a New York University…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.367
+      },
+      "id": "cd27ad9258343c6a",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Reflection Robotics' new model aims to one-shot electronics manufacturing | TechCrunch - Howl.Link",
+      "url": "https://t.co/kypV5AMtC8",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth and don’t tell the story,” Cota Capital founder Bobby Yazdani told TechCrunch. Now, Reflection is revealing its first foundation model, RM-1, which is intended to be compatible with…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.338
+      },
+      "id": "d40f3ff76df68d8e",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "ByteDance CEO Liang Rubo takes direct control of its Seed AI lab - The Next Web",
+      "url": "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle",
+      "publishedAt": "2026-12-09T19:52:22Z",
+      "excerpt": "ByteDance CEO Liang Rubo has taken direct charge of Seed, the company’s AI model lab. Teams working on foundation and multimedia models, data, and benchmarking now report straight to him, according to an internal memo reviewed by Bloomberg. Claudia Chong wrote that ByteDance is trying to catch up with Chinese rivals such as Moonshot AI and DeepSeek. TNW has not seen the memo. The company also set up a new group to incubate AI-native businesses. In the memo, Liang said ByteDance is returning to…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.235
+      },
+      "id": "0318cdd9eb000edc",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "3 decisions CIOs must make before deploying agentic AI | CIO",
+      "url": "https://www.cio.com/article/4258708/3-decisions-cios-must-make-before-deploying-agentic-ai.html",
+      "publishedAt": "2026-12-09T18:37:46Z",
+      "excerpt": "## Early enterprise adopters of agentic AI have reached positive ROI in months by focusing on data readiness, human oversight, and balanced governance.\n\ncustomer support laptop\n\nIT leaders are moving quickly to deploy AI agents in business workflows, but governance and planning don’t always keep up. A Salesforce study of more than 2,000 agentic AI decision-makers offers CIOs lessons from organizations that are already using agents. [...] According to the State of Agentic AI in the Enterprise…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.623
+      },
+      "id": "2f51e286a9d124a8",
+      "collectedAt": "2026-12-10T18:45:00.002058+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-10T18:45:00.002058+00:00"
+}
