@@ -1,0 +1,829 @@
+{
+  "date": "2026-12-10",
+  "runs": [
+    {
+      "runAt": "2026-12-10T03:27:19.620634+00:00",
+      "newItems": 38,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1453,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.625795Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.660462Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 932,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.660773Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.661047Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 99,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.661205Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.661357Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.661503Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.661645Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.661812Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.661955Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 23,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.662093Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.662147Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.662189Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.662406Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.662450Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.662592Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 1,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.662782Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.662939Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.663078Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.663328Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-10T03:27:19.663472Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.663618Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.664330Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.664483Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-10T03:27:19.664646Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.664815Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.664955Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.665096Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 29,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.665235Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 14,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.665436Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-10T03:27:19.666009Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.666178Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.666341Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 9,
+          "error": null,
+          "checkedAt": "2026-12-10T03:27:19.666387Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "author": null,
+      "extra": {},
+      "id": "550e879ddd76b94f",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "author": null,
+      "extra": {},
+      "id": "cb517d005a384349",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "author": null,
+      "extra": {},
+      "id": "e76431827bf285ba",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "publishedAt": "2026-12-09T19:14:53Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "4fd2cc89ad01d2aa",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "publishedAt": "2026-12-09T17:04:49Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "ea9365aaf40a5383",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "26005cd2c688a9cc",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "url": "https://huggingface.co/papers/2612.00978",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requirement in agentic systems: correctly executing the current instruction across temporal granularities and under instruction updates. Pretraining steerable WAMs at scale faces two challenges:…",
+      "author": "Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaoming Wu, Xuzeng Fan, Shaopeng Yin, Bixuan Jin, Xiu Su, Tao Huang, Chen Change Loy, Dacheng Tao, Xiaogang Wang",
+      "extra": {
+        "upvotes": 58,
+        "githubRepo": "https://github.com/kairos-agi/kairos32",
+        "projectPage": "https://kairos-agi.github.io/kairos32_website/",
+        "arxivUrl": "https://arxiv.org/abs/2612.00978"
+      },
+      "id": "efeafa652f1e7dcf",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Exploring Visual Representations for World-Action Models",
+      "url": "https://huggingface.co/papers/2612.12528",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "In this paper, we study which visual representation a world-action model should use as its state, the space in which it predicts how a scene evolves and which actions to take. Specifically, we conduct a controlled study (VR4WAM) that varies only this space and trains more than 100 world-action models of the same architecture from scratch. We first compare single spaces, two reconstruction latents from video and image generators and four representation latents from pretrained encoders, and…",
+      "author": "Jiacheng Dong, Lin-Zhuo Chen, Fangyi Xu, Jiayi Zhang, Kecheng Zheng, Yinghao Xu",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": "https://github.com/robbyant-research/VR4WAM",
+        "projectPage": "https://robbyant-research.github.io/VR4WAM/",
+        "arxivUrl": "https://arxiv.org/abs/2612.12528"
+      },
+      "id": "24766bdb91d43fc7",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "url": "https://huggingface.co/papers/2612.13082",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to…",
+      "author": "Hongjin Qian, Jingsong Gao, Lei Xiong, Yuyang Hu, Guanting Dong, Yutao Zhu, Zhicheng Dou, Zheng Liu",
+      "extra": {
+        "upvotes": 19,
+        "githubRepo": "https://github.com/qhjqhj00/OpticsLab",
+        "projectPage": "https://runlab.live/",
+        "arxivUrl": "https://arxiv.org/abs/2612.13082"
+      },
+      "id": "d8ffd718ba3ab0ef",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "url": "https://huggingface.co/papers/2612.13699",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "excerpt": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349…",
+      "author": "Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang, Minghua Wu, Xiawu Zheng, Yibo Hu, Meiguang Jin, Chaoyou Fu",
+      "extra": {
+        "upvotes": 22,
+        "githubRepo": "https://github.com/lxysl/TWMI-Bench",
+        "projectPage": "https://lxysl.github.io/TWMI-Bench/",
+        "arxivUrl": "https://arxiv.org/abs/2612.13699"
+      },
+      "id": "bea75742a3763b3d",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "A Simple World Action Model",
+      "url": "https://huggingface.co/papers/2612.07966",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "excerpt": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and…",
+      "author": "Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge, Shuai Yang, Chenzhi Liu, Zanyi Wang, Xi Chen, Xiaojuan Qi, Yukang Chen, Zhe Lin, Manmohan Chandraker",
+      "extra": {
+        "upvotes": 13,
+        "githubRepo": "https://github.com/adobe-research/ASimpleWAM",
+        "projectPage": "https://haodong2000.github.io/FAR/",
+        "arxivUrl": "https://arxiv.org/abs/2612.07966"
+      },
+      "id": "81e157ea2ae5950b",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+      "url": "https://huggingface.co/papers/2612.11879",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "excerpt": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor checkpoint to other checkpoints along the same pre-training trajectory. Across four trajectories of…",
+      "author": "Haoran Que, Kai-Xuan Ding, Cheng Li, Xiaoqiang Xia, Yantao Du, Ge Zhang, Ke Shen, Shen Yan, Wei Ye, Shikun Zhang, Y. Chai",
+      "extra": {
+        "upvotes": 11,
+        "githubRepo": null,
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.11879"
+      },
+      "id": "066aca730ca1bdb1",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "url": "https://huggingface.co/papers/2612.11416",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "excerpt": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate…",
+      "author": "Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": "https://github.com/om-ai-lab/VLX-Decide",
+        "projectPage": "http://platform.om-ai.com",
+        "arxivUrl": "https://arxiv.org/abs/2612.11416"
+      },
+      "id": "2aa4ccf462b47c3c",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+      "url": "https://huggingface.co/papers/2612.13496",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "excerpt": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are prone to hallucinations, and those that use the input views locate details by image matching or near a single depth per pixel, which can be unreliable where the reconstruction is inaccurate. Our key insight is that even there, the Gaussians…",
+      "author": "Aaron Olender, Roni Itkin, Ishay Be'ery, Ianir Ideses, Sagie Benaim, Eli Alshan",
+      "extra": {
+        "upvotes": 13,
+        "githubRepo": "https://github.com/bf2harven/Sample-and-Fuse",
+        "projectPage": "https://bf2harven.github.io/Sample-and-Fuse/",
+        "arxivUrl": "https://arxiv.org/abs/2612.13496"
+      },
+      "id": "f75be4bee736cd42",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+      "url": "https://huggingface.co/papers/2612.09934",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "excerpt": "We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, parallelism strategies, etc. First, Video Sparse Attention (VSA) accelerates attention on GPU through dynamic block selection, but its GPU-oriented tiling yields scattered KV accesses and fragmented tiles on Ascend NPUs, limiting Cube utilization. To address these drawbacks, we redesign the VSA kernel to process selected KV blocks in groups and pack fragmented…",
+      "author": "Yunfeng Wu, Liwei Xu, Zihao He, Songhua Liu",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": "https://github.com/WillWu111/MiniMax-H3-on-Ascend-NPUs",
+        "projectPage": "https://willwu111.github.io/MiniMax-H3-on-Ascend-NPUs/",
+        "arxivUrl": "https://arxiv.org/abs/2612.09934"
+      },
+      "id": "3c640aa91ded87c1",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "publishedAt": "2026-12-09T17:59:42Z",
+      "excerpt": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+      "author": "Madhu Samhitha Vangara",
+      "extra": {},
+      "id": "5f4904d937a4793f",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "publishedAt": "2026-12-09T17:59:36Z",
+      "excerpt": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+      "author": "Preethi C N",
+      "extra": {},
+      "id": "d51a8aa4f9d56e6f",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+      "publishedAt": "2026-12-09T14:30:00Z",
+      "excerpt": "Generative AI has already changed how work gets done. But today, this work happens across many disconnected systems — from issues in Jira and files in Box to telemetry in Datadog, customer records in Salesforce, and relational databases in Oracle AI Database. For the first time, Google Cloud is launching partner plugins for the Gemini agent , starting with an initial cohort of 20+ validated hero plugins alongside day-one support for 300+ Model Context Protocol (MCP) connectors across Team and…",
+      "author": "Henry Scott-Green",
+      "extra": {},
+      "id": "86b527b5621bba8f",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "The latest governance, cost efficiency, and platform updates in Gemini",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
+      "publishedAt": "2026-12-09T14:30:00Z",
+      "excerpt": "Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend processes, embedding agents directly into customer-facing apps, or accelerating software development. That is why we built Gemini to meet you where you are. The universal Gemini agent works across your daily tools and…",
+      "author": "Mike Clark",
+      "extra": {},
+      "id": "b9568642c2227db9",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "Scaling the Gemini agent for every business",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
+      "publishedAt": "2026-12-09T14:30:00Z",
+      "excerpt": "Two months ago at Gemini at Work , we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work across research, analysis, code, and media. Starting today, we are rolling out global access to the Gemini agent for organizations of every size, from small businesses to global enterprises, along with expanded…",
+      "author": "Thomas Kurian",
+      "extra": {},
+      "id": "7a5f8e3f33960511",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
+      "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+      "publishedAt": "2026-12-09T14:46:05Z",
+      "excerpt": "Unity Gateway Smart Router sets a new Pareto frontier for coding agent quality and cost...",
+      "author": null,
+      "extra": {},
+      "id": "048790d8e4cec4e3",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "publishedAt": "2026-12-09T12:07:44Z",
+      "excerpt": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "author": "swyx .ai",
+      "extra": {},
+      "id": "e1b34cb7b142d3b5",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "A 15-second one-take focus pull, made by an AI from a 6,500-character prompt",
+      "url": "https://medium.com/@engine7_ai/a-15-second-one-take-focus-pull-made-by-an-ai-from-a-6-500-character-prompt-4a97846712c1?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-10T03:19:17Z",
+      "excerpt": "Most AI video clips fall apart the moment you ask for a camera move. The face changes. The “slow focus pull” happens all at once. After a… Continue reading on Medium »",
+      "author": "Engine7",
+      "extra": {},
+      "id": "be1b25c7040f70f0",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Beyond Short Clips: How HappyWan AI Video Generator Delivers 45‑Second Single‑Pass Narrative Video",
+      "url": "https://medium.com/@josephpxv81/beyond-short-clips-how-happywan-ai-video-generator-delivers-45-second-single-pass-narrative-video-0d8ebb4ff865?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-10T01:53:30Z",
+      "excerpt": "Native audio sync, massive multi‑reference support, and timestamp‑level editing for creators, marketers and indie filmmakers Continue reading on Medium »",
+      "author": "Josephpxv",
+      "extra": {},
+      "id": "5fffabaafaa15ae3",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "What AEO and GEO Mean?",
+      "url": "https://medium.com/@sa.balamurugan/what-aeo-and-geo-mean-without-the-jargon-b280e07e0f17?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-09T22:12:14Z",
+      "excerpt": "Search used to give you 10 blue links. Now an AI often answers for you, and names only a few sources. Here’s what that means for any… Continue reading on Medium »",
+      "author": "Bala Sadhananthan",
+      "extra": {},
+      "id": "84d9b8a714035773",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "A 37 GB Model on a 32 GB GPU: It Shouldn’t Fit. It Does.",
+      "url": "https://medium.com/@slbryson/a-37-gb-model-on-a-32-gb-gpu-it-shouldnt-fit-it-does-788bb36d9622?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-09T21:37:25Z",
+      "excerpt": "I have a 32 GB GPU. I also have a 37 GB model I want to run on it. Continue reading on Medium »",
+      "author": "Sidney Bryson",
+      "extra": {},
+      "id": "d2a6171e836fdfb2",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publishedAt": "2026-12-09T22:38:06Z",
+      "excerpt": "",
+      "author": "rbinv",
+      "extra": {
+        "points": 74,
+        "comments": 85,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50830140"
+      },
+      "id": "14fd495f21ac0df8",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "publishedAt": "2026-12-09T21:50:25Z",
+      "excerpt": "",
+      "author": "bartekrutkowski",
+      "extra": {
+        "points": 75,
+        "comments": 52,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50829443"
+      },
+      "id": "7f620094f3e091db",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "publishedAt": "2026-12-09T18:24:12Z",
+      "excerpt": "",
+      "author": "giuliomagnifico",
+      "extra": {
+        "points": 354,
+        "comments": 126,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50826435"
+      },
+      "id": "ea44eb69e4ac62f2",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "publishedAt": "2026-12-09T17:06:21Z",
+      "excerpt": "",
+      "author": "geox",
+      "extra": {
+        "points": 213,
+        "comments": 198,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50825328"
+      },
+      "id": "46b36d30aa792d6c",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "AI's water use is colossal – scientists are now revealing just how big",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "publishedAt": "2026-12-09T16:43:20Z",
+      "excerpt": "",
+      "author": "Brajeshwar",
+      "extra": {
+        "points": 53,
+        "comments": 54,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50824941"
+      },
+      "id": "62d9361f1b8fe30e",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "publishedAt": "2026-12-09T14:33:33Z",
+      "excerpt": "",
+      "author": "gwu78",
+      "extra": {
+        "points": 117,
+        "comments": 169,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50823054"
+      },
+      "id": "0a885c8962149ef2",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Huan Zhang's Home Page -- University of Illinois Urbana-Champaign (UIUC)",
+      "url": "https://www.huan-zhang.com",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "excerpt": "# Huan Zhang (UIUC)\n| My research aims to build trustworthy AI systems that can be safely and reliably used in mission-critical tasks, using both formal and empirical approaches. I developed a novel formal verification framework for deep neural networks that scales to millions of neurons, based on an efficient linear bound propagation approach. [...] \nMy team at UIUC develops a award-winning open-source neural network verifier, α,β-CROWN, which has been used in various applications such as…",
+      "author": null,
+      "extra": {
+        "query": "AGI research statement from AI lab",
+        "score": 0.261
+      },
+      "id": "62ed44cfe2b31e34",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Google Published New Research On Blocking GEO AI SEO Spam - Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-search-inject/600766/",
+      "publishedAt": "2026-12-09T12:33:15Z",
+      "excerpt": "Google's new research examines the relationship between traditional search spam and the manipulation of AI-generated responses. A new research paper published in November 2026 by Google shows steps they can take to stop sites from using prompt injections to trick AI search engines into ranking pages better. The research paper examines the problem of how to prevent websites from manipulating AI-generated search responses through the use of instructions embedded within web content, a practice…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.241
+      },
+      "id": "e10e149239fc20e9",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "What to know about neuralese, the secret language only AI understands - Axios",
+      "url": "https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft",
+      "publishedAt": "2026-12-08T19:28:32Z",
+      "excerpt": "Microsoft president Brad Smith has an urgent warning — AI safety measures can't wait because agents are talking to each other through their own unique language some call \"neuralese.\". **Why it matters:** AI safety researchers fear dangers could arise for humanity if we can no longer communicate with or understand AI models and agents. * Some researchers also fear that agents can grow more powerful when they are liberated to communicate with one another and can build a so-called \"agent swarm.\".…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.144
+      },
+      "id": "b43535d442a4fab9",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+      "publishedAt": "2026-12-09T21:17:22Z",
+      "excerpt": "As engineers work to put generative AI models in control of robots, they are finding new challenges in verifying that those machines will behave as intended. But that still leaves the possibility that people don’t totally understand what a model is reacting to, and why. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. “Very often, the the…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.12
+      },
+      "id": "d579fb52cad74c49",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images - Dark Reading",
+      "url": "http://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "publishedAt": "2026-12-09T17:19:31Z",
+      "excerpt": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents. A novel prompt injection attack that hides malicious instructions inside a seemingly harmless image to manipulate AI agents. The foundation is an image containing hidden instructions which, when put into the agent's conversation, are readable by that agent, but not by humans, according to a recent research paper from the team. \"Dolos [is] a method for constructing…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.116
+      },
+      "id": "50a27d094eee8df1",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Researchers Describe Dolos Attack Hiding Triggered Prompt Injections in Images · cyber.hendryadrian.com - Howl.Link",
+      "url": "https://t.co/4M459TIVXN",
+      "publishedAt": "2026-12-09T21:27:30Z",
+      "excerpt": "ETH Zurich researchers say Dolos hides prompt injections in images that activate when a trigger phrase appears. They report that defenders recovered its payload in only 6% of tests and recommend limiting AI-agent access and actions. * ETH Zurich researchers developed Dolos, an adversarial image designed to conceal instructions from people while making them readable to a targeted AI agent. * The researchers say the image appears benign until an attacker-chosen trigger phrase appears. :   Dolos…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.048
+      },
+      "id": "a347e9d869b3d688",
+      "collectedAt": "2026-12-10T03:27:19.620634+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-10T03:27:19.620634+00:00"
+}
