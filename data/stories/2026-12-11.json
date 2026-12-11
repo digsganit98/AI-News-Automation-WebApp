@@ -459,7 +459,331 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "amazon-bedrock-agentcore-adds-continuous-insight-4fa88c",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "Amazon Bedrock AgentCore adds continuous insights for tracking agent failures",
+      "summary": "A new capability in Amazon Bedrock AgentCore tracks recurring agent failures over time. It groups these failures into named insights with stable IDs to help teams identify persistent problems.",
+      "whyItMatters": "This feature helps development teams debug autonomous agents by systematically tracking whether prompt or model changes successfully resolve failures.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-sagemaker-ai-integrates-with-aws-glue-dat-0eef75",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "Amazon SageMaker AI integrates with AWS Glue Data Catalog and AWS Context",
+      "summary": "Amazon SageMaker AI now connects with AWS Glue Data Catalog and AWS Context. This allows teams to discover and govern models, feature groups, and datasets using existing catalog and lineage tools.",
+      "whyItMatters": "Integrating model management directly with enterprise data catalogs simplifies governance and reusability for machine learning workloads.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-neptune-releases-neptunememory-for-ai-age-e71e3a",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "Amazon Neptune releases NeptuneMemory for AI agents",
+      "summary": "NeptuneMemory is an open-source, graph-based persistent memory system that gives AI agents long-term context across sessions and projects. It stores knowledge in a shared context graph on Amazon Neptune Analytics.",
+      "whyItMatters": "Persistent memory systems help agents retain decisions and conventions across workflows, reducing repeated errors.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-ses-introduces-autonomous-replies-for-ai-ef656e",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "Amazon SES introduces Autonomous Replies for AI-powered email conversations",
+      "summary": "Amazon Simple Email Service has launched Autonomous Replies to turn email communications into two-way conversations powered by business AI agents. The capability can handle tasks like order confirmations and appointment reminders.",
+      "whyItMatters": "Businesses can automate email interactions at scale by connecting standard messaging services directly to custom AI agents.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "zaya1-5-8b-diffusion-achieves-61-1-percent-on-sw-715e59",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "ZAYA1.5-8B-Diffusion achieves 61.1 percent on SWE-bench Verified with faster decoding",
+      "summary": "An open-source language model called ZAYA1.5-8B-Diffusion uses a self-speculative diffusion method to decode text faster than standard autoregressive models. Released under the Apache 2.0 license, it achieves 61.1 percent on SWE-bench Verified.",
+      "whyItMatters": "Combining high benchmark performance on coding tasks with faster decoding speeds makes open-source models more practical for agentic development.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "deepseek-considers-initial-public-offering-with-cb467c",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "DeepSeek considers initial public offering with 250 billion dollar valuation",
+      "summary": "Sources indicate that DeepSeek is weighing an initial public offering with a valuation of 250 billion dollars. A potential filing could be expected by early February.",
+      "whyItMatters": "This valuation milestone highlights the massive capital and market interest surrounding leading AI foundation model developers.",
+      "category": "Business & Funding",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "swiftmem-offers-a-lightweight-memory-system-for-0231bb",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "SwiftMem offers a lightweight memory system for LLM agents",
+      "summary": "Researchers introduced SwiftMem, a memory system designed to help AI agents manage long-term information more efficiently. The tool reduces the extra data processing required for agents to retrieve and use memories.",
+      "whyItMatters": "Efficient memory management reduces computational overhead and latency for autonomous agents operating over extended periods.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.15525"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "searchevo-improves-search-agents-through-self-im-6049d9",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "SearchEvo improves search agents through self-improvement",
+      "summary": "A new framework called SearchEvo allows search agents to improve their performance by refining their internal processes rather than modifying core model weights. Tests demonstrated increased accuracy and reduced search costs.",
+      "whyItMatters": "Process-based self-improvement offers a cost-effective way to enhance agent reliability without expensive retraining cycles.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.15230"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.15230",
+        "code": null,
+        "model": null,
+        "demo": "https://searchevo-ai.github.io/?theme=ink-v-dusk&lang=en"
+      }
+    },
+    {
+      "id": "new-study-explores-latent-knowledge-in-large-ai-23d917",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "New study explores latent knowledge in large AI models",
+      "summary": "A recent study investigates latent knowledge, which is information that AI models have learned but do not always express reliably. The research examines how models access this hidden information and how it influences outputs.",
+      "whyItMatters": "Understanding latent knowledge improves interpretability and helps ensure models surface accurate internal information when queried.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.17246"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.17246",
+        "code": "https://github.com/muzishen/Awesome-Latent-Knowledge",
+        "model": null,
+        "demo": "https://latentknowledge.org/"
+      }
+    },
+    {
+      "id": "search-engine-bench-evaluates-coding-agents-on-b-ed8630",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "Search-Engine Bench evaluates coding agents on building search engines",
+      "summary": "Researchers introduced Search-Engine Bench to test whether AI coding agents can autonomously build and optimize search engines. The test suite assesses agents in realistic software development scenarios.",
+      "whyItMatters": "Complex domain benchmarks help measure the true capabilities of coding agents on end-to-end system creation.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.16984"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.16984",
+        "code": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+        "model": null,
+        "demo": "https://search-engine-bench.github.io"
+      }
+    },
+    {
+      "id": "joyai-retail-vl-brings-multimodal-models-to-onli-d339d7",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "JoyAI-Retail-VL brings multimodal models to online retail",
+      "summary": "A new family of AI models called JoyAI-Retail-VL has been designed for e-commerce tasks like visual search and shopping assistance. The models balance efficiency with strong performance in retail environments.",
+      "whyItMatters": "Domain-specific multimodal models enable more accurate visual search and product discovery tools for large-scale online platforms.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Retail",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.16321"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.16321",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "eigenform-releases-habitat-for-local-research-on-6acfe2",
+      "createdAt": "2026-12-11T11:08:42.330284+00:00",
+      "headline": "Eigenform releases Habitat for local research on self-modifying AI",
+      "summary": "Eigenform has released Habitat, a downloadable platform that lets AI agents experiment with their own internal processes like steering vectors and fine-tuning selection. The environment runs on consumer-grade NVIDIA GPUs.",
+      "whyItMatters": "Local research environments make it easier for scientists to explore continuous self-improvement and agent autonomy without heavy cloud infrastructure.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.kitsapsun.com/press-release/story/835551/singapore-ai-researchers-release-local-laboratory-for-self-modifying-artificial-intelligence/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-10T18:54:54.244015+00:00"
+  "updatedAt": "2026-12-11T11:08:58.459059+00:00"
 }
