@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-12",
+  "runs": [
+    {
+      "runAt": "2026-12-12T06:00:03.491019+00:00",
+      "newItems": 35,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1459,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.494991Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.525701Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 937,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.526003Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.526241Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 99,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.526372Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.526496Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.526611Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.526722Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.526827Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.526947Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 27,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527061Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527106Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527139Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527299Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527331Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527437Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 4,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527538Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527635Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527734Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.527955Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-12T06:00:03.528072Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.528175Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.528816Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.528969Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-12T06:00:03.529091Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.529205Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.529315Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.529434Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 29,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.529547Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 13,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.529703Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-12T06:00:03.530189Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.530332Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.530464Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 16,
+          "error": null,
+          "checkedAt": "2026-12-12T06:00:03.530503Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "author": null,
+      "extra": {},
+      "id": "a0beaac744c1327e",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "author": null,
+      "extra": {},
+      "id": "e9e709dd7903baff",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "publishedAt": "2026-12-11T14:59:34Z",
+      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "author": null,
+      "extra": {},
+      "id": "dd771960aa9cfc89",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "51f2b3cffcab07e4",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "347d71f1c41d10e8",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "nvidia-developer",
+      "sourceName": "NVIDIA Developer (generative AI)",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "publishedAt": "2026-12-11T22:35:56Z",
+      "excerpt": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+      "author": "Ruchika Kharwar",
+      "extra": {},
+      "id": "611cdd5f0a05a50b",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "url": "https://huggingface.co/papers/2612.17345",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "excerpt": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed…",
+      "author": "Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu, Yi-Ruei Liu, Wei-Lun Chao, Yu-Lun Liu",
+      "extra": {
+        "upvotes": 14,
+        "githubRepo": "https://github.com/Sytwu/VITRO",
+        "projectPage": "https://sytwu.github.io/VITRO/",
+        "arxivUrl": "https://arxiv.org/abs/2612.17345"
+      },
+      "id": "d82503c0f8ceda45",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "url": "https://huggingface.co/papers/2612.15683",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "excerpt": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the…",
+      "author": "Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal, Jiefeng Li, Jingrui Yu, Aleksandr Efitorov, Xinghao Zhu, Huihua Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen",
+      "extra": {
+        "upvotes": 13,
+        "githubRepo": null,
+        "projectPage": "https://nvidia-isaac.github.io/FORM-HOI/",
+        "arxivUrl": "https://arxiv.org/abs/2612.15683"
+      },
+      "id": "8bb0ed783e21a0b5",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 633,
+        "trendingScore": 380,
+        "task": "image-to-image"
+      },
+      "id": "e67566669ad0c39f",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "publishedAt": "2026-12-11T18:54:00Z",
+      "excerpt": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. Use GPT-6.3 Astra for demanding projects that…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "debdc3ad23511ee8",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "publishedAt": "2026-12-11T16:12:47Z",
+      "excerpt": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+      "author": "Dani Mitchell",
+      "extra": {},
+      "id": "4763bfe7d1fae129",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "How Traackr built AI-native creator marketing on Databricks",
+      "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+      "publishedAt": "2026-12-11T21:00:00Z",
+      "excerpt": "Creator marketing has become one of the most data-intensive channels a brand runs...",
+      "author": null,
+      "extra": {},
+      "id": "3d0c0b8b000014d6",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "snowflake",
+      "sourceName": "Snowflake",
+      "title": "Cut Enterprise AI Agent Costs Without Moving Data | Snowflake",
+      "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/lower-ai-agent-costs-snowflake-aible",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "excerpt": "In an Aible lab test conducted in Snowflake, an Aible MVA agent ran the same analytics task at a fraction of an autonomous agent’s cost, and the raw data stayed in Snowflake.",
+      "author": "Sreedhar Rao, Arijit Sengupta",
+      "extra": {},
+      "id": "597d0efdfc50c090",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "publishedAt": "2026-12-12T04:30:34Z",
+      "excerpt": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "author": "swyx .ai",
+      "extra": {},
+      "id": "b4ac807f8d771cff",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "publishedAt": "2026-12-12T01:57:00Z",
+      "excerpt": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "author": "swyx .ai",
+      "extra": {},
+      "id": "5355003ce5c8d59d",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "interconnects",
+      "sourceName": "Interconnects",
+      "title": "Advice for new people in ML",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "publishedAt": "2026-12-11T14:29:50Z",
+      "excerpt": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+      "author": "Nathan Lambert",
+      "extra": {},
+      "id": "992686ace016415b",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "bens-bites",
+      "sourceName": "Ben's Bites",
+      "title": "AI debates debunked",
+      "url": "https://www.bensbites.com/p/ai-debates-debunked",
+      "publishedAt": "2026-12-11T14:02:23Z",
+      "excerpt": "Be prepared for the questions around the holidays",
+      "author": "Ben Tossell",
+      "extra": {},
+      "id": "31a581957dde3148",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Building SentioSynth: Turning Multimodal Emotion Recognition into AI-Generated Music",
+      "url": "https://medium.com/@apurva421002/building-sentiosynth-turning-multimodal-emotion-recognition-into-ai-generated-music-fc12cf7978f8?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-12T05:58:16Z",
+      "excerpt": "From an earlier research project to a new implementation using pretrained models and neural music generation Continue reading on Medium »",
+      "author": "Apurva",
+      "extra": {},
+      "id": "08e09b4bb20e8ee9",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "When One Shard Slows Everything Down: The Hot Shard Problem in RAG",
+      "url": "https://medium.com/@TheCraftedDev/when-one-shard-slows-everything-down-the-hot-shard-problem-in-rag-2419db9c0dd8?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-12T05:31:27Z",
+      "excerpt": "2-minute read · GenAI Engineering · System Design Continue reading on Medium »",
+      "author": "TheCraftedDev",
+      "extra": {},
+      "id": "07fccbab88be3726",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "“Fix the Sales Report” Is a Prompt. What Did You Want the AI to Do?",
+      "url": "https://medium.com/@manas.jain/fix-the-sales-report-is-a-prompt-what-did-you-want-the-ai-to-do-e6e4b5f351dc?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-12T05:28:46Z",
+      "excerpt": "Agentic AI, Demystified · Day 4 | Prompt Engineering Continue reading on Medium »",
+      "author": "Manas Jain",
+      "extra": {},
+      "id": "c44ff85675e7d6f5",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Non-Generative AI Judgment and Three-Party Implementation of the PE-AIO Diagnostic System —…",
+      "url": "https://medium.com/@eitoatsuta/non-generative-ai-judgment-and-three-party-implementation-of-the-pe-aio-diagnostic-system-ec740c87a905?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-12T04:47:25Z",
+      "excerpt": "This article is Episode 1 of the PE-AIO technical series. It records the technical architecture and implementation process of the “PE-AIO… Continue reading on Medium »",
+      "author": "Eito Atsuta",
+      "extra": {},
+      "id": "9fef2b9026e876ae",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Prompt Engineering Is Just Project Management With Better Marketing.",
+      "url": "https://medium.com/@manav_agarwal/prompt-engineering-is-just-project-management-with-better-marketing-3037dcb2a9b3?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-12T04:01:01Z",
+      "excerpt": "Creating a good AI prompt has always been part of project management. People just gave it a new name. Continue reading on Medium »",
+      "author": "Manav Agarwal",
+      "extra": {},
+      "id": "53913e7c9c45a6d9",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "publishedAt": "2026-12-11T21:12:51Z",
+      "excerpt": "",
+      "author": "waximabbax",
+      "extra": {
+        "points": 353,
+        "comments": 150,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50859326"
+      },
+      "id": "8176e92ea46f9b60",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "publishedAt": "2026-12-11T17:12:56Z",
+      "excerpt": "",
+      "author": "mrkn1",
+      "extra": {
+        "points": 195,
+        "comments": 39,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855968"
+      },
+      "id": "33cb3a08de18d79d",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "publishedAt": "2026-12-11T17:03:34Z",
+      "excerpt": "",
+      "author": "mooreds",
+      "extra": {
+        "points": 57,
+        "comments": 51,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50855832"
+      },
+      "id": "bd53a3c1b9ae02fb",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "publishedAt": "2026-12-11T12:28:05Z",
+      "excerpt": "",
+      "author": "theorchid",
+      "extra": {
+        "points": 1920,
+        "comments": 924,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50852005"
+      },
+      "id": "c1f06581091989c2",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "publishedAt": "2026-12-11T08:57:01Z",
+      "excerpt": "",
+      "author": "RachelF",
+      "extra": {
+        "points": 942,
+        "comments": 182,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50850418"
+      },
+      "id": "9a4edaca56c90c9e",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "OpenAI Releases GPT-6.3 Astra After Backlash - Gizmodo",
+      "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+      "publishedAt": "2026-12-11T21:59:01Z",
+      "excerpt": "OpenAI released a new AI model on Friday, which the company is hoping will repair some of the reputational damage inflicted by its predecessor. The new model, called GPT-6.3 Astra, is described by OpenAI with all the highfalutin flourishes that have become typical of new releases from frontier labs. “GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work,” the startup wrote in its announcement. Though it wasn’t mentioned by name, this was almost certainly meant…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.489
+      },
+      "id": "feaea96094308ac4",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "publishedAt": "2026-12-11T19:00:01Z",
+      "excerpt": "OpenAI on Friday announced its latest artificial intelligence model, GPT-6.3 Astra, after the previous version released last month was met with disappointment from users. The company said the new model excels at coding, professional work and visual design, and that it's a better, more approachable collaborator — one of the main gripes that users shared about working with GPT-6.2 Astra. The launch of GPT-6.3 Astra comes as OpenAI is gearing up for a high-stakes IPO that's widely expected to…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.48
+      },
+      "id": "1df67bcd67c3034a",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html",
+      "publishedAt": "2026-12-11T21:22:37Z",
+      "excerpt": "2. Best 0% APR Cards. # OpenAI launches GPT-6.3 Astra following criticisms of prior AI model. OpenAI (OPAI.PVT) debuted its latest flagship model on Friday: GPT-6.3 Astra. \"GPT-6.3 Astra sets a new frontier across coding, visual design, and professional work,\" the company said in a blog post. OpenAI has also increased the model's usage limits by 3x versus GPT-6.2 for Plus, Pro, and Business users. The company claims GPT-6.3 beats out Anthropic's (ANT) Opus 5.5 and Google's (GOOG, GOOGL) Gemini…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.458
+      },
+      "id": "2c8c01c939bff134",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "OpenAI launches new flagship model GPT-6.3 Astra - Fortune",
+      "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "excerpt": "# OpenAI launches a new flagship model, GPT-6.3 Astra: ‘Clearly, there was stuff people didn’t like about 6.2,’ CEO Sam Altman says. OpenAI released its new flagship model today, GPT-6.3 Astra, which, CEO Sam Altman told reporters, represents a concerted shift into more general purpose models, and addresses some negative feedback from last month’s release, GPT-6.2, which fell flat with early testers and failed to accelerate revenue. GPT-6.3’s launch comes notably soon after GPT-6.2, as several…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.409
+      },
+      "id": "da3bc3191f03c4ea",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 - Gizmodo",
+      "url": "https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851",
+      "publishedAt": "2026-12-11T18:30:19Z",
+      "excerpt": "The startup—which recently became the first frontier AI lab to become a publicly traded company—has been experimenting with a powerful, unreleased model cryptically referred to only as “Model 7.” In its latest risk assessment report, it says Model 7’s ability to potentially deceive human monitors has led it to believe the risk of an AI-triggered disaster is now “low.” Which doesn’t sound so bad, until you realize that it had been deemed “very low” in Anthropic’s previous risk report back in…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.358
+      },
+      "id": "cf382873824dfd0d",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Tata Consultancy Services Unveils TCS Payer Competitive Intelligence - - HIT Consultant",
+      "url": "https://hitconsultant.net/2026/12/11/tcs-unveils-payer-competitive-intelligence-agentic-ai-aws-reinvent-2026/",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "excerpt": "* Tata Consultancy Services (TCS) unveiled TCS Payer Competitive Intelligence, an agentic AI capability demonstrator built with AWS, at AWS re:Invent 2026 in Las Vegas. * Built with auto-scaling for AEP demand spikes, continuous market-signal ingestion, HIPAA-ready enterprise security, and a multi-agent coordination model, outputs include source citations, confidence scores, cross-agent validation, analyst review, and audit trails. #### **Source Citations, Cross-Agent Validation, and Audit…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.656
+      },
+      "id": "c123f97681d287d8",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Insurers put AI agents to work with humans still in charge - Digital Journal",
+      "url": "https://www.digitaljournal.com/article/insurers-put-ai-agents-to-work-with-humans-still-in-charge/",
+      "publishedAt": "2026-12-10T19:23:11Z",
+      "excerpt": "Insurers are relying on employees to keep AI agents in check, and they’re concerned about how effective that oversight will be as automation expands. According to a global report released Dec. 10 by insurance think tank the Geneva Association, six in 10 insurers surveyed worldwide have already deployed AI agents or are expanding their use, but most adopters still limit how much those systems can do without a human in the process. Among insurers with AI agents in production, 80% rank recurring…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.571
+      },
+      "id": "04538fe007d9a79c",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "2026: The year shopping agents were everywhere – or were they? - Chain Store Age",
+      "url": "https://chainstoreage.com/2026-year-shopping-agents-were-everywhere-or-were-they",
+      "publishedAt": "2026-12-11T13:30:00Z",
+      "excerpt": "# 2026: The year shopping agents were everywhere – or were they? Artificial intelligence shopping agents were the hottest retail technology topic of 2026, but measuring their impact isn’t that simple. In my 2025 year-end Retail Insights column, I called 2025 “The Year Agentic AI broke in retail.” In the 12 months since, agentic AI has spread through every part of the retail enterprise, but agents that automate part or all of the consumer shopping process have been of particularly industry…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.469
+      },
+      "id": "d151b8f317b9dcea",
+      "collectedAt": "2026-12-12T06:00:03.491019+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-12T06:00:03.491019+00:00"
+}
