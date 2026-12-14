@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-14",
+  "runs": [
+    {
+      "runAt": "2026-12-14T05:49:03.745426+00:00",
+      "newItems": 28,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1459,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.749340Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.778443Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 937,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.778801Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779011Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 99,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779122Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779224Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779317Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779406Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779505Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779598Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 22,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779686Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779728Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779756Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779910Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.779939Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.780036Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.780127Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.780214Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.780300Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.780536Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-14T05:49:03.780641Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.780732Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.781388Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.781482Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-14T05:49:03.781593Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.781685Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.781772Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.781860Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 29,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.781943Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 9,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.782076Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-14T05:49:03.782545Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.782668Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.782776Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 17,
+          "error": null,
+          "checkedAt": "2026-12-14T05:49:03.782806Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "url": "https://huggingface.co/papers/2612.17072",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "excerpt": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and…",
+      "author": "Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang, Xiyu Zhu, Tianle Jin, Chengdong Xu, Zihan Wang, Zeding Li, Junjian Chi, Qisen Ma, Wenke Xia, Zhi Wang, Wen Ye, Yixiang Chen, Jiabing Yang, Yuan Xu, Yuze Zhu, Yide Guan, Wenxuan Song, Qiwei Li, Jun Guo, Pinxin Liu, Yingdong Hu, Dong An, Keji He, Chenyang Si, Shiyu Huang, Zhibo Pang, Sizhe An, Shanghang Zhang, Hanwu Liu, Yan Huang, Liang Wang, Tao Kong, Baoqiu Cui, Tieniu Tan",
+      "extra": {
+        "upvotes": 12,
+        "githubRepo": null,
+        "projectPage": "https://robot-opensauce.github.io/",
+        "arxivUrl": "https://arxiv.org/abs/2612.17072"
+      },
+      "id": "d0aba22eec9f4278",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+      "url": "https://huggingface.co/papers/2612.10413",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "excerpt": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared…",
+      "author": "Daeun Lee, Minkyun Seo, Tiago Novello, Elisabetta Fedele, Jaesik Park, Francis Engelmann",
+      "extra": {
+        "upvotes": 18,
+        "githubRepo": null,
+        "projectPage": "https://da-eun07.github.io/superart",
+        "arxivUrl": "https://arxiv.org/abs/2612.10413"
+      },
+      "id": "0e06994adc4aedda",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "url": "https://huggingface.co/papers/2612.17541",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "excerpt": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The…",
+      "author": "Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee",
+      "extra": {
+        "upvotes": 17,
+        "githubRepo": "https://github.com/worv-ai/collaparte",
+        "projectPage": "https://worv-ai.github.io/collaparte/",
+        "arxivUrl": "https://arxiv.org/abs/2612.17541"
+      },
+      "id": "555207afb3c1465b",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "url": "https://huggingface.co/papers/2612.18985",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "excerpt": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena…",
+      "author": "Weiyang Jin, Haoyu Wu, Songchun Zhang, Jun-hao Zhuang, Yaowei Li, Zihan Su, Yuming Li, Haoran Li, Xinyu Lian, Xiaoxiao Ma, Sihan Xu, Shuai Liu, Haoyang Huang, Zeyue Xue, Nan Duan, Xihui Liu",
+      "extra": {
+        "upvotes": 17,
+        "githubRepo": "https://github.com/WayneJin0918/Echo-RoboWorld",
+        "projectPage": "https://waynejin0918.github.io/echo-roboworld-page/",
+        "arxivUrl": "https://arxiv.org/abs/2612.18985"
+      },
+      "id": "45d1369b7d70a6b2",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "url": "https://huggingface.co/papers/2612.18627",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "excerpt": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware,…",
+      "author": "Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu Chen, Rui Ao, Kangyu Li, Minhang Huang, Chao Chen, Yuzhuo Miao, Jialin Zhang, Baodong Wu, Quanlu Zhang, Boxun Li, Wenbo Ding, Yu Wang, Feng Gao, Chao Yu",
+      "extra": {
+        "upvotes": 37,
+        "githubRepo": null,
+        "projectPage": "https://lento-1.github.io",
+        "arxivUrl": "https://arxiv.org/abs/2612.18627"
+      },
+      "id": "a9e5f10c064e3b21",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "url": "https://huggingface.co/papers/2612.15490",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "excerpt": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency…",
+      "author": "Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu Xu, Hohin Kwan, Zheng Ji, Songlin Yang, Anyi Rao",
+      "extra": {
+        "upvotes": 19,
+        "githubRepo": "https://github.com/YXY0807/StreamJIT",
+        "projectPage": "https://yxy0807.github.io/StreamJIT/",
+        "arxivUrl": "https://arxiv.org/abs/2612.15490"
+      },
+      "id": "df11dd00bf2a2d8b",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+      "url": "https://arxiv.org/abs/2612.17348",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "excerpt": "arXiv:2612.17348v1 Announce Type: new \nAbstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first of ten candidates; GPQA Diamond has been reported to fix its answer the same way (Xu et al., 2026). If the answer never moves, the benchmark cannot distinguish a model that reads…",
+      "author": "Janghoon Lee (Redrob)",
+      "extra": {},
+      "id": "51ff62f5e12c7222",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "excerpt": "arXiv:2612.17405v1 Announce Type: new \nAbstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code,…",
+      "author": "Niv Vaknin, Daniel Yellin",
+      "extra": {},
+      "id": "6606d79d3b6dd5b7",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "excerpt": "arXiv:2612.17422v1 Announce Type: new \nAbstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively,…",
+      "author": "Qingchuan Zhu, Shuyue Tong, Pengju Ren",
+      "extra": {},
+      "id": "2c88f3ef65dbaa6c",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "excerpt": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance…",
+      "author": "Dongqing Li, Geoff K. Nicholls, Songqi Li, Jeong Lee, Zheqiao Cheng, You Luo, Quyu Kong",
+      "extra": {},
+      "id": "b7a1a4f3c33bb9e2",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "excerpt": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for…",
+      "author": "Chao Gao, Chaohui Guo",
+      "extra": {},
+      "id": "1b6036d42a266491",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "When Should Agents Build Reusable Tools?",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "excerpt": "arXiv:2612.17463v1 Announce Type: new \nAbstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncertain task recurrence and stochastic tool quality. We formulate this as cost-sensitive capability acquisition and develop Demand-Sensitive…",
+      "author": "Jianyu Xu, Bryan Wilder, Aarti Singh",
+      "extra": {},
+      "id": "07ed850738224f58",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Reasoning and learning about injected concepts in language models",
+      "url": "https://arxiv.org/abs/2612.17471",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "excerpt": "arXiv:2612.17471v1 Announce Type: new \nAbstract: Language models can, on occasion, correctly answer questions about \"injected concepts\", i.e., steering vectors added to their activations. This capability, however, remains fragile across models and prompts, leaving open how far it generalizes. To investigate this, we test whether in-context examples help models (i) report properties of the injections and (ii) condition their responses on the identification of specific injected concepts. First,…",
+      "author": "Samarth Bhargav (Carnegie Mellon University), Mirko Bronzi (LawZero), Damiano Fornasiere (LawZero)",
+      "extra": {},
+      "id": "d85332f82c81a5d1",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Language Models Demand New Computer Science",
+      "url": "https://arxiv.org/abs/2612.17472",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "excerpt": "arXiv:2612.17472v1 Announce Type: new \nAbstract: The emergence of large language models (LMs) as versatile problem-solving systems marks a paradigm shift comparable to the advent of digital computers. Traditional computer science provides theoretical foundations for understanding computational processes through complexity theory, algorithms, and formal methods, this position paper argues that language models require their own distinct theoretical framework, termed as Computer Science of…",
+      "author": "Chang Yang, Xinrun Wang, Shuxin Li, Qinggang Zhang, Huachi Zhou, Zhuoyi Lin, Bo Li, Xiao Huang",
+      "extra": {},
+      "id": "6b5d008a1d6a3437",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "LoRA Explained: How Low-Rank Fine-Tuning Works and When It Beats Prompting",
+      "url": "https://medium.com/@techsayan01/lora-explained-how-low-rank-fine-tuning-works-and-when-it-beats-prompting-1dccc857e5d0?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-14T03:59:25Z",
+      "excerpt": "The four moving parts of LoRA, a small script you can run to see each one, what the papers actually measured, and a decision rule for… Continue reading on Medium »",
+      "author": "Sayan Biswas",
+      "extra": {},
+      "id": "23439a1f7f5ed60a",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "6 Things HVAC Contractors Should Know About AI Search Recommendations in 2027",
+      "url": "https://medium.com/@seo_27715/6-things-hvac-contractors-should-know-about-ai-search-recommendations-in-2027-a13c13fdb73f?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-14T02:16:01Z",
+      "excerpt": "The way homeowners discover heating and cooling businesses is changing with AI-powered search. Platforms and search features such as… Continue reading on Medium »",
+      "author": "RankMeTop",
+      "extra": {},
+      "id": "3029735481bf217d",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Nereo Review: One Photo, Every Camera Angle With MAGI-2, Compared With LibTV and Higgsfield",
+      "url": "https://medium.com/@hwnuist/nereo-review-one-photo-every-camera-angle-with-magi-2-compared-with-libtv-and-higgsfield-f58759d268cb?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-14T02:13:56Z",
+      "excerpt": "One AI portrait became a multi-angle video with MAGI-2 on Nereo. Models, prices, and how Nereo compares with LibTV and Higgsfield. Continue reading on Medium »",
+      "author": "Hwnuist",
+      "extra": {},
+      "id": "ebacacf673ccef9e",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Are You Explaining the Same Thing to AI Every Single Time?",
+      "url": "https://medium.com/@webfitmoon/are-you-explaining-the-same-thing-to-ai-every-single-time-f9cfbf3a8271?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-14T00:49:43Z",
+      "excerpt": "You write an email, put together a plan, and research a topic. Continue reading on Medium »",
+      "author": "한상문",
+      "extra": {},
+      "id": "f50b57ffc827dbc0",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "What a Voice Bot Taught Me About Architecting AI Agents",
+      "url": "https://blog.gopenai.com/what-a-voice-bot-taught-me-about-architecting-ai-agents-87b8bb92390a?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-13T20:11:01Z",
+      "excerpt": "Lessons from taking a multi-agent voice bot from a demo to real phone calls at a large US health insurer. Continue reading on GoPenAI »",
+      "author": "Meghashyam Thiruveedula - MS",
+      "extra": {},
+      "id": "4b76f034bd75db44",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "publishedAt": "2026-12-14T01:37:28Z",
+      "excerpt": "",
+      "author": "randycupertino",
+      "extra": {
+        "points": 284,
+        "comments": 311,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50883914"
+      },
+      "id": "aa1b61e8b5e62ce3",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "publishedAt": "2026-12-13T19:06:06Z",
+      "excerpt": "",
+      "author": "theanonymousone",
+      "extra": {
+        "points": 395,
+        "comments": 252,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50879862"
+      },
+      "id": "fca28a214c1b09c6",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "publishedAt": "2026-12-13T18:47:49Z",
+      "excerpt": "",
+      "author": "Anon84",
+      "extra": {
+        "points": 96,
+        "comments": 61,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50879674"
+      },
+      "id": "146a1428f8039ee8",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "excerpt": "",
+      "author": "xnx",
+      "extra": {
+        "points": 518,
+        "comments": 177,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50869724"
+      },
+      "id": "ed455fa4563c1beb",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Join iTnews in Melbourne for the Cloud Covered Roadshow - iTnews",
+      "url": "https://www.itnews.com.au/feature/join-itnews-in-melbourne-for-the-cloud-covered-roadshow-631092",
+      "publishedAt": "2026-12-14T03:12:00Z",
+      "excerpt": "# Join iTnews in Melbourne for the Cloud Covered Roadshow. Data sovereignty is becoming a bigger consideration, with organisations looking beyond data residency to understand who owns, operates and controls the infrastructure supporting their critical workloads. As critical business and government services become increasingly dependent on a handful of cloud providers, the consequences of outages and service disruptions are becoming harder to ignore. These are the issues that will be explored…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.349
+      },
+      "id": "fbe10a7230c02f20",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Ecommerce’s Bot Traffic Dilemma - Practical Ecommerce",
+      "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
+      "publishedAt": "2026-12-13T13:59:16Z",
+      "excerpt": "# Ecommerce’s Bot Traffic Dilemma. Ecommerce merchants may soon try to attract the same automated website traffic that fraud prevention systems have historically blocked. * **Content.** Marketers are optimizing for generative AI platforms and deploying product intent clusters to help AI systems associate products with shoppers’ needs. * **Product data.** Ecommerce platforms, including Shopify, are providing tools that let merchants distribute structured product data to AI shopping services,…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.242
+      },
+      "id": "c6e9c6e6321726c3",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Agentic AI Systems - Nature",
+      "url": "https://www.nature.com/collections/gaejiiicah/participating-journals",
+      "publishedAt": "2026-12-13T00:00:00Z",
+      "excerpt": "# Agentic AI Systems. Agentic systems mark a shift from models that merely respond to prompts toward systems that act: they perceive, decide, plan, remember, and adapt over time. In current times, AI systems move from controlled benchmarks into open-ended, real-world environments, in the fields of robotics, but also systems build with Large Language models to enable reasoning and planning. With this cross-journal Collection, the editors at *Nature Communications* and *Communications AI &…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.227
+      },
+      "id": "e0e2b420762af834",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Turning Skilled Workers’ Intuition into Data and AI Decisions into Real-World Control…Johnathan KIM, CEO of Sentient Systems - 벤처스퀘어",
+      "url": "https://www.venturesquare.net/en/1136799/",
+      "publishedAt": "2026-12-13T22:58:23Z",
+      "excerpt": "# Turning Skilled Workers’ Intuition into Data and AI Decisions into Real-World Control…Johnathan KIM, CEO of Sentient Systems. * Multimodal AI-powered venue safety monitoring analyzes audience distribution and also supports event planning. * Combining skilled workers’ experience with process data to pursue autonomous control of manufacturing equipment. It analyzes temperature and gas concentrations to identify equipment abnormalities and determines suitable operating conditions for processes…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.192
+      },
+      "id": "deb982a2bc08b934",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "2026 in Review: The Year That Cybersecurity Went Autonomous - GovTech",
+      "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/2026-in-review-the-year-that-cybersecurity-went-autonomous",
+      "publishedAt": "2026-12-13T10:10:00Z",
+      "excerpt": "# 2026 in Review: The Year That Cybersecurity Went Autonomous. ## How AI-driven exploits, deepfake scams and agentic tools reshaped defense in the past year, from government networks to everyday targets. Every year in early December, I like to look back at the top cyber stories of the year and try to connect the dots to create a year in review. I look for one main headline that the year will be remembered for when looking back years from now. In 2026, AI moved from a tool that assisted human…",
+      "author": null,
+      "extra": {
+        "query": "agentic AI enterprise use case deployed",
+        "score": 0.171
+      },
+      "id": "55d839bdf41c4467",
+      "collectedAt": "2026-12-14T05:49:03.745426+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-14T05:49:03.745426+00:00"
+}

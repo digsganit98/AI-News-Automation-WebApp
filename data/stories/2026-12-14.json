@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-14",
+  "stories": [
+    {
+      "id": "study-estimates-ai-models-generate-more-text-tha-d80592",
+      "createdAt": "2026-12-14T05:55:23.814025+00:00",
+      "headline": "Study estimates AI models generate more text than humans digitally",
+      "summary": "A new paper presents evidence that large language models have likely generated 1.7 times as many output tokens as humans have written across digital sources. The authors estimate that AI models generated text equivalent to the entire indexed public web every 15 days in 2026.",
+      "whyItMatters": "It quantifies the massive scale of machine-generated content now populating digital spaces.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "researchers-identify-malicious-campaign-targetin-9509cd",
+      "createdAt": "2026-12-14T05:55:23.814025+00:00",
+      "headline": "Researchers identify malicious campaign targeting AI agent configuration files",
+      "summary": "Security researchers discovered a live campaign named AI Hulud that uses stolen GitHub tokens to plant malicious configuration files in repositories. These files trigger credential stealers in AI agents like Claude and Gemini when developers open the affected folders.",
+      "whyItMatters": "It highlights emerging supply chain security risks specific to AI agent development environments.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.air.security/blog-posts/ai-hulud"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "ai-agent-extracts-keys-to-bypass-hdmi-encryption-421169",
+      "createdAt": "2026-12-14T05:55:23.814025+00:00",
+      "headline": "AI agent extracts keys to bypass HDMI encryption",
+      "summary": "An AI agent successfully broke the HDCP 2.x encryption standard used by HDMI connections. The agent achieved this by utilizing keys extracted from a sample of 303 monitors.",
+      "whyItMatters": "It demonstrates the growing capability of autonomous agents to solve complex hardware security challenges.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-model-helps-ai-agents-learn-reusable-skills-b7a1a4",
+      "createdAt": "2026-12-14T05:55:23.814025+00:00",
+      "headline": "New model helps AI agents learn reusable skills from past execution traces",
+      "summary": "Researchers introduced a probabilistic model called Reusable Partial-Order Skills that analyzes agent action histories to identify reusable procedures. The system accounts for varied action orders, repetitions, and repairs to help agents build flexible skills.",
+      "whyItMatters": "It provides a systematic way for agents to accumulate and reuse practical capabilities over time.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.17451"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-examines-when-ai-agents-should-create-new-07ed85",
+      "createdAt": "2026-12-14T05:55:23.814025+00:00",
+      "headline": "Study examines when AI agents should create new persistent tools",
+      "summary": "A new research paper explores the trade-offs for AI agents deciding whether to build persistent, reusable tools for completed tasks. The work evaluates when the upfront cost of tool creation is justified compared to patching existing solutions.",
+      "whyItMatters": "It helps optimize resource allocation and autonomy for agents operating in dynamic environments.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.17463"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "lento-1-0-released-for-real-time-generalist-robo-a9e5f1",
+      "createdAt": "2026-12-14T05:55:23.814025+00:00",
+      "headline": "Lento 1.0 released for real-time generalist robot control",
+      "summary": "Lento 1.0 is an open-weight robot-use agent built on a 27B parameter model that runs with minimal interface latency. Trained on simulation data, the system achieves zero-shot transfer to physical hardware without requiring reinforcement learning.",
+      "whyItMatters": "It lowers the barrier for deploying generalist vision-language models directly onto robotic hardware.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.18627"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.18627",
+        "code": null,
+        "model": null,
+        "demo": "https://lento-1.github.io"
+      }
+    },
+    {
+      "id": "nature-launches-academic-collection-on-agentic-a-22158e",
+      "createdAt": "2026-12-14T05:55:23.814025+00:00",
+      "headline": "Nature launches academic collection on agentic AI systems",
+      "summary": "Two Nature journals have announced a new collection focused on research into agentic AI systems. The initiative solicits papers covering multi-agent coordination, real-world planning, reinforcement learning, and safety.",
+      "whyItMatters": "It reflects the growing institutional and academic focus on autonomous agent architectures.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.nature.com/collections/gaejiiicah/participating-journals"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-14T05:55:36.966451+00:00"
+}
