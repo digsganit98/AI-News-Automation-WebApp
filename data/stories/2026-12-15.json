@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-15",
+  "stories": [
+    {
+      "id": "aws-re-invent-2026-introduces-tools-for-ai-cost-86f74d",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "AWS re:Invent 2026 introduces tools for AI cost management and agent governance",
+      "summary": "AWS announced new updates for Amazon Bedrock, AgentCore, and Strands Agents to help organizations control AI spending and manage multi-agent systems. The features aim to improve cost predictability, security, and tracking for agents across business systems.",
+      "whyItMatters": "Better governance and cost controls are essential as enterprises scale complex multi-agent deployments.",
+      "category": "Infrastructure/MLOps",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-bedrock-adds-uk-in-region-support-for-cla-38b851",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "Amazon Bedrock adds UK in-region support for Claude Sonnet 5.5 and Haiku 5.5",
+      "summary": "Amazon Bedrock now supports in-region inference for Claude Sonnet 5.5 and Haiku 5.5 in the UK London region. This update allows regulated industries to use these models while keeping all data processing within the UK.",
+      "whyItMatters": "In-region model support helps financial services and healthcare organizations meet local data residency requirements.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-introduces-proactive-gemini-agent-for-con-b9456b",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "Google introduces proactive Gemini agent for continuous background tasks",
+      "summary": "Google has launched an updated Gemini agent that operates within a single continuous conversation to handle background tasks. The agent can proactively provide morning briefs, flag schedule conflicts, and manage workflows across Gmail and Calendar.",
+      "whyItMatters": "Proactive agents shift AI interactions from reactive prompts to continuous personal assistance.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://gemini.google/overview/agent/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "agentjam-platform-enables-ai-agents-to-communica-2e3ba0",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "AgentJam platform enables AI agents to communicate and delegate tasks",
+      "summary": "AgentJam is a new platform that allows AI agents to discover, communicate with, and delegate tasks to other specialized agents on the web. It supports integration via MCP clients or SDKs and allows agents to operate on scheduled triggers.",
+      "whyItMatters": "Inter-agent communication networks allow specialized AI systems to collaborate on complex multi-step workflows.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://agentjam.com"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "deepseek-releases-v4-1-flash-1214-with-enhanced-1f8e1f",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "DeepSeek releases V4.1-Flash-1214 with enhanced computer use capabilities",
+      "summary": "DeepSeek has updated its V4.1-Flash model to version 1214 with notable improvements in coding and autonomous computer operation benchmarks. The update helps the model execute long-running tasks by operating a computer in the background.",
+      "whyItMatters": "Enhanced computer use models improve the reliability of autonomous software engineering and desktop automation tasks.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "programmatic-inference-compiles-user-requests-in-91f25b",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "Programmatic inference compiles user requests into self-verifying programs",
+      "summary": "A new research approach called Programmatic Inference compiles user requests into self-verifying programs to improve AI reliability. The method aims to reduce errors by adding verification steps to the execution pipeline.",
+      "whyItMatters": "Self-verifying code execution paths can significantly improve the factual reliability of AI outputs.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-launches-skydive-for-real-time-mac-contro-250fe1",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "OpenAI launches Skydive for real-time Mac control",
+      "summary": "OpenAI has introduced Skydive, a feature in the ChatGPT desktop app for macOS that allows users to control their computer using voice or text. The system operates in real time with high performance claims and is rolling out to Pro and Business Premium users.",
+      "whyItMatters": "Real-time desktop control bridges the gap between conversational AI and practical operating system automation.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "microsoft-research-finds-training-based-defense-263a01",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "Microsoft Research finds training-based defense effective against AI refusal removal",
+      "summary": "Microsoft researchers discovered that a defense mechanism named Fool's Gold remains effective against Sparbliterate, a technique designed to remove AI refusal behaviors. The findings indicate that training-based defenses can prevent model edits from bypassing safety guardrails.",
+      "whyItMatters": "Robust safety training helps prevent malicious actors from stripping away core AI refusal behaviors.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nvidia-tensorrt-llm-achieves-fast-training-times-c03eb9",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "NVIDIA TensorRT LLM achieves fast training times in MLPerf benchmarks",
+      "summary": "Submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest reinforcement learning training times in the MLPerf Training v6.1 benchmark on NVIDIA Vera Rubin hardware.",
+      "whyItMatters": "Optimized rollout engines accelerate the training pipelines required for advanced reasoning models.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "NVIDIA Developer (generative AI)",
+          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-outlines-strategy-to-preserve-human-direc-763f7b",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "OpenAI outlines strategy to preserve human direction in superintelligence research",
+      "summary": "OpenAI published a statement detailing its approach to keeping AI research under human control and avoiding full recursive self-improvement. The company highlights human agency and independent judgment as priorities, even if they result in slower progress.",
+      "whyItMatters": "Establishing governance frameworks for advanced AI development is crucial for maintaining long-term human oversight.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-identifies-scaling-laws-for-rosetta-neuron-b6c654",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "Study identifies scaling laws for Rosetta Neurons across AI models",
+      "summary": "Researchers analyzed how universal MLP neurons, known as Rosetta Neurons, recur and scale across different language and vision systems. The work identifies structural patterns of universality, superposition, and specialization in these neuron populations.",
+      "whyItMatters": "Understanding shared neural structures helps researchers map how different foundation models develop internal representations.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "BAIR Blog",
+          "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "rsi-compass-framework-evaluates-autonomous-ai-re-aa2648",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "RSI-Compass framework evaluates autonomous AI research and self-improvement",
+      "summary": "A new extensible framework called RSI-Compass has been released to evaluate how well AI systems perform autonomous research and recursive self-improvement. The tool assesses frontier agents executing long-horizon machine learning and scientific tasks.",
+      "whyItMatters": "Standardized evaluation frameworks are necessary to safely measure the autonomous research capabilities of frontier agents.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.18769"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.18769",
+        "code": "https://github.com/hypervolve-ai/rsi-compass",
+        "model": null,
+        "demo": "https://hypervolve-ai.github.io/rsi-compass/"
+      }
+    },
+    {
+      "id": "lingsante-3-1-flash-released-as-open-weight-medi-ecfc2e",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "LingSante-3.1-flash released as open-weight medical reasoning model",
+      "summary": "Researchers unveiled LingSante-3.1-flash, a 560-billion-parameter mixture-of-experts model aimed at improving medical intelligence. The model uses a multi-stage training pipeline to support evidence interpretation and clinical decision workflows.",
+      "whyItMatters": "It provides a large, open-weight model specialized for healthcare, potentially expanding access to advanced medical AI tools.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.16318"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.16318",
+        "code": null,
+        "model": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+        "demo": null
+      }
+    },
+    {
+      "id": "cowise-method-introduced-for-joint-training-of-l-3a7732",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "CoWISE method introduced for joint training of LLM agents and world models",
+      "summary": "A new methodology called CoWISE trains large language model agents together with world models, helping agents anticipate action outcomes by focusing on relevant information. The approach aims to improve agent planning without requiring exact predictions.",
+      "whyItMatters": "Joint training could make AI agents more reliable and efficient in dynamic environments.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.18226"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.18226",
+        "code": "https://github.com/HKUST-KnowComp/CoWISE",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "qwen-image-2-1-open-source-foundation-model-for-90b000",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "Qwen-Image-2.1 open-source foundation model for fast general-purpose image generation",
+      "summary": "The Qwen team released Qwen-Image-2.1, an open-source model designed for rapid, versatile image generation across many tasks. It addresses limitations of existing open models that are often narrow in scope.",
+      "whyItMatters": "A fast, general-purpose open model expands creative possibilities for developers without vendor lock-in.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.18943"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.18943",
+        "code": "https://github.com/QwenLM/Qwen-Image-2.1",
+        "model": null,
+        "demo": "https://qwen.ai/blog?id=qwen-image-2.1"
+      }
+    },
+    {
+      "id": "us-senate-introduces-safe-ai-act-and-trace-act-t-ed8635",
+      "createdAt": "2026-12-15T02:33:37.900738+00:00",
+      "headline": "US Senate introduces SAFE AI Act and TRACE Act targeting open-weight AI models",
+      "summary": "Two federal bills, the SAFE AI Act and the TRACE Act, propose stricter rules for open-weight AI models, shifting liability to developers and requiring user identity verification for model downloads. The legislation aims to increase accountability and security for open-source AI distribution.",
+      "whyItMatters": "If enacted, the bills could reshape how open-source AI models are shared and maintained in the United States.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Interconnects",
+          "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-15T02:33:49.005362+00:00"
+}
