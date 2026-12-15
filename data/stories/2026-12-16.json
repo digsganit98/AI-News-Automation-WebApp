@@ -1,0 +1,924 @@
+{
+  "date": "2026-12-16",
+  "stories": [
+    {
+      "id": "amazon-bedrock-guardrails-adds-new-controls-for-b475d7",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Amazon Bedrock Guardrails adds new controls for AI agent policies",
+      "summary": "Amazon has expanded Bedrock Guardrails to support four new effects that allow developers to redact sensitive information or interrupt model outputs. These controls can be defined in natural language and enforced at runtime to ensure AI agents adhere to specific safety and content policies.",
+      "whyItMatters": "This update provides developers with runtime tools to enforce safety and compliance policies for AI agents.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-sagemaker-ai-introduces-online-monitoring-5d87fe",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Amazon SageMaker AI introduces online monitoring for generative AI models",
+      "summary": "Amazon SageMaker AI now offers a feature that continuously scores live model responses against quality standards without requiring ground-truth labels. This tool helps teams detect performance regressions and compare different model variants in real time.",
+      "whyItMatters": "Continuous online monitoring helps engineering teams track generative AI model performance and quality in production.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-agents-cli-supports-multiple-ai-agent-fra-8c7950",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Google Agents CLI supports multiple AI agent frameworks",
+      "summary": "Google has updated its Agents CLI to support various AI agent frameworks, including LangGraph and the Claude Agent SDK, through a new extensions catalog. This allows engineering teams to use a single command-line tool for scaffolding, evaluating, and deploying agents built with different technologies.",
+      "whyItMatters": "A unified command-line tool simplifies the development and deployment of multi-framework AI agents.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "GCP",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Google Cloud AI Blog",
+          "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-finance-develops-multi-agent-workflow-for-ac07c9",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Amazon Finance develops multi-agent workflow for bank account management",
+      "summary": "Amazon Finance Technology built a human-in-the-loop system using Amazon Bedrock AgentCore to manage corporate bank accounts. The architecture uses five specialized agents coordinated by an event-driven reconciliation loop to handle account lifecycle tasks.",
+      "whyItMatters": "This deployment demonstrates how multi-agent architectures can automate complex financial operations with human oversight.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "databricks-introduces-automated-issue-detection-f420e1",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Databricks introduces automated issue detection for self-improving agents",
+      "summary": "Databricks has released a feature powered by MLflow that automates the detection of failures in AI agents. This tool helps developers identify issues so that agents can learn from mistakes and improve their performance over time.",
+      "whyItMatters": "Automated failure detection is a critical step for building reliable, self-improving AI agents.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Databricks",
+          "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-bedrock-adds-claude-haiku-5-5-support-in-dd85f3",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Amazon Bedrock adds Claude Haiku 5.5 support in India",
+      "summary": "Amazon Bedrock now supports Claude Haiku 5.5 through geographic cross-Region inference in the Mumbai and Hyderabad regions. This ensures that inference requests are processed within India, which is beneficial for customers in regulated industries.",
+      "whyItMatters": "In-region inference support helps regulated customers in India comply with local data residency requirements.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "harnesskg-uses-hypergraph-memory-for-llm-context-714dc2",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "HarnessKG uses hypergraph memory for LLM context engineering",
+      "summary": "A new approach called HarnessKG uses hypergraph memory to improve how large language models manage and retrieve context. The technique targets better context engineering for complex tasks.",
+      "whyItMatters": "Improved memory structures help large language models handle context more effectively during execution.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://arxiv.org/abs/2612.19018"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-releases-paper-on-beal-s-conjecture-c287a3",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "OpenAI releases paper on Beal's Conjecture",
+      "summary": "OpenAI has released a paper claiming a solution to Beal's Conjecture, a long-standing problem in number theory. The work showcases advanced mathematical reasoning capabilities.",
+      "whyItMatters": "Applying AI systems to complex open problems in mathematics demonstrates progress in formal reasoning.",
+      "category": "Research",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "browser-in-the-agent-api-launched-for-web-naviga-09d7cf",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Browser in the Agent API launched for web navigation tasks",
+      "summary": "A new API allows AI agents to interact directly with web browsers, enabling them to perform tasks that require navigating websites and web applications.",
+      "whyItMatters": "Native browser access expands the functional capabilities of autonomous AI agents across web applications.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nubank-to-provide-model-context-protocol-server-2d99a3",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Nubank to provide Model Context Protocol server for AI agents in Brazil",
+      "summary": "Nubank is launching a Model Context Protocol server that allows AI agents to connect to the bank to check balances and initiate payments, with user approval required for each transaction.",
+      "whyItMatters": "This integration provides a secure banking interface for AI agents using open protocols.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://nu-mcp.nubank.com.br/?lang=en"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-deepmind-introduces-lyria-4-for-collabora-c89a30",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Google DeepMind introduces Lyria 4 for collaborative music generation",
+      "summary": "Lyria 4 is a new music model that plans a song structure before generating audio, allowing users to edit specific sections or instruments without restarting the process. It is now available in Google Flow Music, the Gemini API, and the Gemini app for eligible subscribers.",
+      "whyItMatters": "Structured music generation gives creators fine-grained control over individual sections and instruments.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nvidia-and-kumo-labs-release-tabular-language-pr-0eed3d",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "NVIDIA and Kumo-Labs release tabular language prediction model",
+      "summary": "NVIDIA has introduced a model that enables large language models to perform in-context learning on tabular data. The method improves how models process structured numerical and categorical information.",
+      "whyItMatters": "Enhancing in-context learning for tabular data bridges a gap between text models and structured business databases.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-uses-ai-model-to-evaluate-nginx-vulnerabi-4474ad",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "OpenAI uses AI model to evaluate NGINX vulnerability",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to evaluate an NGINX HTTP/2 vulnerability. The analysis showed that certain security flaws might be more reliably exploitable than previously understood.",
+      "whyItMatters": "This demonstrates how advanced AI systems can assist security researchers in uncovering practical exploit paths in complex production software.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-deepmind-highlights-gemini-4-for-scientif-c08226",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Google DeepMind highlights Gemini 4 for scientific research",
+      "summary": "Google DeepMind showcased how scientists are using Gemini 4 to accelerate their research workflows. The model helps streamline complex analysis tasks across various scientific domains.",
+      "whyItMatters": "It illustrates the practical utility of frontier multimodal models in speeding up day-to-day scientific discovery.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nvidia-releases-nemotron-3-5-decision-for-ai-age-4d495a",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "NVIDIA releases Nemotron 3.5 Decision for AI agent judgment",
+      "summary": "NVIDIA introduced Nemotron 3.5 Decision, a model built to help AI agents make fast and accurate decisions regarding tool usage and action safety. It aims to improve reliability in automated agent workflows.",
+      "whyItMatters": "Better decision-making models are essential for making autonomous AI agents safer and more effective in real-world applications.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "NVIDIA",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "NVIDIA Developer (generative AI)",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-deepmind-releases-gemini-decision-2-via-a-ff2380",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Google DeepMind releases Gemini Decision 2 via API",
+      "summary": "Google DeepMind launched Gemini Decision 2, a model that returns probability scores for fixed questions in a single step. The API provides faster latency and better accuracy for long-context and multimodal tasks.",
+      "whyItMatters": "Single-step probability scoring streamlines complex evaluation workflows and reduces latency for developers building advanced applications.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "meesho-builds-automated-code-review-system-using-b99873",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Meesho builds automated code review system using OpenAI models",
+      "summary": "Meesho developed an automated code review workflow using GPT-6.1 Sol and the Codex SDK. The system checks code for proven bugs and flags high-risk changes for human developers to review.",
+      "whyItMatters": "Automating routine checks on pull requests helps engineering teams scale code quality control while keeping human oversight on critical changes.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "Retail",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-reports-enterprise-ai-use-more-than-doubl-6276ec",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "OpenAI reports enterprise AI use more than doubled in 2026",
+      "summary": "OpenAI data shows that enterprise adoption of AI more than doubled over the past year as autonomous agents spread across industries. This growth has widened the capability gap between leading organizations and industry laggards.",
+      "whyItMatters": "It highlights the rapid commercial acceleration of agentic AI deployments and the growing competitive divide in enterprise technology.",
+      "category": "Business & Funding",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-challenges-standard-methods-for-measuring-8b5513",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Study challenges standard methods for measuring LLM benchmark redundancy",
+      "summary": "Researchers analyzed 4,497 models to show that standard correlation methods fail to capture how top-performing language models depend on each other. The team proposes copula-based modeling to better map performance relationships.",
+      "whyItMatters": "Improving how we measure benchmark redundancy leads to more rigorous evaluations of large language models.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.19047"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19047",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-paper-separates-cultural-bias-from-numerical-b7e79d",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "New paper separates cultural bias from numerical errors in LLM math reasoning",
+      "summary": "A recent study investigates whether lower math scores in language models stem from cultural bias or basic numerical fragility. The research isolates these factors to understand how mathematical reasoning generalizes across contexts.",
+      "whyItMatters": "Disentangling cultural context from numerical ability helps developers build fairer and more robust math-solving models.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.19048"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19048",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "cloudgym-framework-evaluates-ai-agents-managing-96b0f9",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "CloudGym framework evaluates AI agents managing shared cloud infrastructure",
+      "summary": "Researchers introduced CloudGym to test whether AI agents can effectively manage shared cloud infrastructure. The framework specifically evaluates how agents coordinate with other participants in a multi-agent environment.",
+      "whyItMatters": "Managing shared cloud systems requires robust multi-agent coordination, making specialized evaluation environments vital for infrastructure automation.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.19067"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19067",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-examines-scaling-properties-of-small-arabi-80b033",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Study examines scaling properties of small Arabic language models",
+      "summary": "A new paper investigates which aspects of language generation improve as small Arabic language models are scaled up. The findings indicate that surface form and lexical diversity plateau early, while entity persistence continues to improve.",
+      "whyItMatters": "Understanding the scaling limits of regional language models helps optimize future training budgets and architecture designs.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.19103"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19103",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "large-language-models-evaluated-on-punjabi-liter-182584",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Large language models evaluated on Punjabi literature and culture exams",
+      "summary": "Researchers tested five large language models using UGC-NET examination questions focused on Punjabi literature and culture. The results demonstrate current gaps in benchmark coverage for specific literary domains.",
+      "whyItMatters": "Evaluating models on localized cultural and literary tests highlights the need for broader representation in standard benchmarks.",
+      "category": "Research",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Education",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.19185"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19185",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "proposed-architecture-helps-ai-agents-learn-from-e5525d",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Proposed architecture helps AI agents learn from production errors",
+      "summary": "Researchers proposed the Reflect-Abstract-Integrate architecture to allow AI agents to improve by learning from their own production mistakes. This approach lets agents adapt without requiring direct parameter updates.",
+      "whyItMatters": "Enabling agents to learn from operational failures without retraining improves their reliability and adaptability in real-world deployments.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.19200"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19200",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "manifest-raises-60-million-to-expand-harbor-agen-ec5a26",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Manifest raises $60 million to expand Harbor agent evaluation platform",
+      "summary": "Manifest, the company behind the Harbor evaluation framework, has secured a $60 million seed round and opened its Harbor Hub platform to the public. The tool provides isolated testing environments for AI agents, which recently handled over 600 trillion tokens per week.",
+      "whyItMatters": "Substantial funding and public availability for standardized testing frameworks will help developers safely scale complex AI agent deployments.",
+      "category": "Business & Funding",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/harbor/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "hugging-face-releases-diffusers-js-for-browser-b-1c1029",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Hugging Face releases Diffusers.js for browser-based media generation",
+      "summary": "Hugging Face has launched Diffusers.js, a JavaScript library that allows users to generate and edit images, videos, and music directly in their web browser. The tool runs diffusion models locally using device GPU power without requiring external servers or API keys.",
+      "whyItMatters": "Running state-of-the-art generative media models locally in the browser lowers the barrier to entry and improves user privacy.",
+      "category": "Framework/Tooling",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/diffusersjs"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "hugging-face-open-sources-phonon-text-to-speech-a91499",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Hugging Face open-sources Phonon text-to-speech models",
+      "summary": "Hugging Face has introduced Phonon, a collection of three open-source Text-to-Speech models ranging in size from 12 MB to 22 MB. These ultra-lightweight models are built for efficient, resource-constrained audio generation.",
+      "whyItMatters": "Extremely compact open-source speech models make natural voice synthesis feasible on low-power and edge devices.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/phonon-small"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "track-action-model-adapts-3d-point-tracking-for-04de41",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Track Action Model adapts 3D point tracking for robotic manipulation",
+      "summary": "Researchers have developed the Track Action Model, which repurposes a pretrained video-diffusion 3D point tracker into a robot policy. The system takes a single RGB-D observation and an instruction to forecast scene motion and execute physical actions.",
+      "whyItMatters": "Leveraging existing video-tracking models for physical robotics simplifies how machines learn to interact with dynamic environments.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.22942"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22942",
+        "code": "https://github.com/cvlab-kaist/TAM",
+        "model": null,
+        "demo": "https://cvlab-kaist.github.io/TAM"
+      }
+    },
+    {
+      "id": "livespace-enables-real-time-spatial-reasoning-fo-6d67ac",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "LiveSpace enables real-time spatial reasoning for streaming video",
+      "summary": "LiveSpace is a new system designed to help wearable assistants and robots answer spatial questions from continuous video streams. It uses online memory to handle queries about objects that are no longer visible, removing the need to process entire historical observation sequences.",
+      "whyItMatters": "Efficient spatial memory management is crucial for real-time robotic and wearable assistants operating in dynamic environments.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.18693"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.18693",
+        "code": "https://github.com/YoungbeomYoo/LiveSpace",
+        "model": null,
+        "demo": "https://youngbeomyoo.github.io/LiveSpace/"
+      }
+    },
+    {
+      "id": "artrl-dynamically-adapts-task-difficulty-for-rei-55d92d",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "ArtRL dynamically adapts task difficulty for reinforcement learning agents",
+      "summary": "ArtRL is a new reinforcement learning method that adaptively rewrites tasks online to maintain effective learning signals. The technique prevents performance plateaus by keeping tasks challenging as the underlying language model policy improves.",
+      "whyItMatters": "Automated task adjustment addresses performance plateaus in agentic reinforcement learning, leading to more efficient training.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.21970"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.21970",
+        "code": "https://github.com/facebookresearch/ArtRL",
+        "model": null,
+        "demo": "https://artrl.ai/"
+      }
+    },
+    {
+      "id": "hidream-video-models-target-physical-and-causal-3f4189",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "HiDream video models target physical and causal intelligence",
+      "summary": "A new research report introduces the HiDream-O1-Video and HiDream-A1 models, which focus on improving physical dynamics and causal consistency in video generation. The project aims to make generated visual worlds more realistic and interactive.",
+      "whyItMatters": "Improving physical and causal understanding is a key hurdle for making generative video models useful in interactive simulations.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.22396"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22396",
+        "code": "https://github.com/HiDream-ai/API-World",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-benchmark-measures-empathy-accuracy-in-multi-fb4b2a",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "New benchmark measures empathy accuracy in multimodal LLMs",
+      "summary": "Researchers have introduced a privacy-preserving benchmark to evaluate how accurately multimodal models understand human emotions. The evaluation separates the model's ability to generate supportive text from its actual perception of physiological emotional states.",
+      "whyItMatters": "Rigorous benchmarking of emotional understanding helps ensure multimodal AI assistants respond to human users with genuine accuracy.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.19234"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19234",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "examchecker-system-supports-university-math-entr-a9e79d",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "EXAMCHECKER system supports university math entrance exam reviews",
+      "summary": "Developers have created EXAMCHECKER, an LLM-based system designed to assist reviewers with mathematics entrance examination problems. The tool divides the evaluation workflow into structured stages and logs inputs and outputs to maximize scoring accuracy.",
+      "whyItMatters": "Structured AI workflows can help educational institutions handle complex examination reviews more reliably.",
+      "category": "Industry Use Case",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Education",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.19215"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19215",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-finds-second-language-proficiency-affects-e5dce7",
+      "createdAt": "2026-12-15T23:48:02.228344+00:00",
+      "headline": "Study Finds Second-Language Proficiency Affects Brain Alignment with Large Language Models",
+      "summary": "Researchers used fMRI data from native Japanese speakers listening to English and discovered that alignment between brain activity and large language models varies with second-language proficiency. The strongest alignment appeared in intermediate layers of GPT-2 for participants with intermediate proficiency.",
+      "whyItMatters": "The findings suggest language skill influences how closely human neural patterns match AI model representations, informing both neuroscience and AI development.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.nature.com/articles/s42003-026-11645-3"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-15T23:48:27.787020+00:00"
+}
