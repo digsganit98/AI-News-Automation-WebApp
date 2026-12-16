@@ -918,7 +918,574 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "tool-speeds-up-llm-based-text-compression-for-ag-467051",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Tool speeds up LLM-based text compression for agent logs",
+      "summary": "Researchers developed a tool called ilogs that co-optimizes a small language model and a compression engine for faster lossless text compression. The system achieves a 26x speedup and better compression ratios than existing baselines, helping manage the growing size of AI agent logs.",
+      "whyItMatters": "It significantly improves text compression efficiency to handle large volumes of AI agent log data.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-tests-language-model-capabilities-in-disco-1cdae8",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Study tests language model capabilities in discovering physics laws",
+      "summary": "Scientists from the Flatiron Institute and New York University used simulated universes to test whether large language models can discover unlearned physics rules. The study found that even top models struggled to identify hidden details like extra dimensions, highlighting current limits in scientific discovery.",
+      "whyItMatters": "It highlights the current limitations of large language models when performing creative scientific discovery tasks.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "multi-agent-framework-improves-audibility-in-ai-66353d",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Multi-agent framework improves audibility in AI-driven mechanical design",
+      "summary": "A proposed multi-agent framework uses large language models for long-cycle mechanical design tasks. The system ensures retrieved knowledge acts as a computational prerequisite to enhance reliability.",
+      "whyItMatters": "It introduces a structured approach to make complex mechanical design processes driven by AI more auditable and reliable.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.22966"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22966",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "skillrefiner-improves-ai-agent-procedural-knowle-37e370",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "SkillRefiner improves AI agent procedural knowledge using historical data",
+      "summary": "A new method called SkillRefiner refines procedural knowledge for AI agents by analyzing past performance traces. This avoids the high costs and impracticality of generating new rollouts in non-replayable environments.",
+      "whyItMatters": "It provides a cost-effective way to improve agent skills using existing execution history instead of costly new rollouts.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.22969"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22969",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "method-separates-task-completion-from-interface-e9119f",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Method separates task completion from interface control in computer-use agents",
+      "summary": "Researchers developed a technique to distinguish between an agent's problem-solving capabilities and its ability to manage a visual interface. This helps identify whether computer-use agent failures stem from logical reasoning or interaction issues.",
+      "whyItMatters": "It isolates root causes of agent failures to distinguish between interface interaction errors and core reasoning mistakes.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.22981"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22981",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-questions-link-between-chain-of-thought-re-6f063d",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Study questions link between chain-of-thought reasoning and monitorability",
+      "summary": "A new study challenges the assumption that models using chain-of-thought reasoning on difficult tasks are easier to monitor. The findings suggest that increasing task difficulty does not guarantee monitors can detect undesirable actions.",
+      "whyItMatters": "It cautions against assuming that step-by-step reasoning makes complex model outputs inherently safer or easier to supervise.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.22997"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22997",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "modeling-approach-focuses-on-bounded-decisions-f-cc4377",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Modeling approach focuses on bounded decisions for multimodal medical reasoning",
+      "summary": "Researchers explored a multimodal medical reasoning approach focused on bounded decisions, such as picking from predefined diagnostic options. The method aims to improve efficiency by avoiding the generation of arbitrary text for structured clinical questions.",
+      "whyItMatters": "It optimizes medical reasoning models for structured diagnostic tasks by limiting outputs to defined clinical choices.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.23041"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.23041",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "transformer-models-predict-patient-health-scores-03a33a",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Transformer models predict patient health scores from free-text narratives",
+      "summary": "A proof-of-concept study demonstrates that transformer models can predict patient-reported outcome measure scores from free-text narratives. The approach captures individual health experiences through natural language as an alternative to standardized questionnaires.",
+      "whyItMatters": "It offers a flexible way to estimate patient-reported outcome scores directly from unstructured clinical notes.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.23052"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.23052",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "frozen-decision-model-solves-constraint-problems-57e427",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Frozen decision model solves constraint problems without generating text",
+      "summary": "Researchers tested a frozen 4B parameter decision model that solves multi-step constraint problems without generating text. The model pairs with a symbolic controller to return calibrated distributions over predefined options.",
+      "whyItMatters": "It demonstrates efficient constraint problem solving using non-generative decision models combined with symbolic controllers.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.23085"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.23085",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "pace-reduces-reinforcement-learning-costs-for-ai-13db0d",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "PACE reduces reinforcement learning costs for AI agents using historical execution feedback",
+      "summary": "A curriculum method called PACE uses execution feedback to improve reinforcement learning for large language model agents. It lowers costs by reusing partial rollouts from historical contexts rather than regenerating entire task prefixes.",
+      "whyItMatters": "It reduces the computational cost of training language model agents via reinforcement learning by recycling historical rollouts.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.23090"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.23090",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "deutsche-telekom-launches-real-time-ai-translati-bab42a",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Deutsche Telekom launches real-time AI translation for phone calls using OpenAI models",
+      "summary": "Deutsche Telekom integrated OpenAI models into its network to deliver live translation during phone calls. The service allows users to communicate in their native language without a separate app.",
+      "whyItMatters": "It brings network-level, real-time generative AI translation directly into standard telecommunication services.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "ai-science-navigator-identifies-research-opportu-de9ed5",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "AI Science Navigator identifies research opportunities in scientific literature",
+      "summary": "Researchers developed a tool called AI Science Navigator to scan scientific literature and pinpoint gaps where artificial intelligence can advance knowledge. The system evaluates thousands of questions to find areas for further scientific understanding.",
+      "whyItMatters": "It helps researchers automate the discovery of unexplored research questions within large bodies of scientific literature.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.23625"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.23625",
+        "code": "https://github.com/Jeryi-Sun/ai-science-navigator",
+        "model": null,
+        "demo": "https://aisciencenavigator.top/"
+      }
+    },
+    {
+      "id": "survey-explores-hierarchical-policy-learning-for-cc28a6",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Survey explores hierarchical policy learning for dexterous robot hands",
+      "summary": "A new research paper reviews methods for multi-fingered robot hands to reuse manipulation strategies and tools designed for humans. The study highlights current progress and future directions in general-purpose robotic hands.",
+      "whyItMatters": "It outlines key pathways for making robotic manipulation more adaptable across diverse real-world tasks.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.24999"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.24999",
+        "code": null,
+        "model": null,
+        "demo": "https://sage-physicalai.github.io/dexmanip_survey.github.io/"
+      }
+    },
+    {
+      "id": "edge-expert-vla-improves-efficiency-of-multi-vie-7f286e",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Edge-Expert VLA improves efficiency of multi-view vision-language-action models",
+      "summary": "Researchers introduced Edge-Expert VLA to help robotic manipulation models process multiple camera views more efficiently. The technique reduces the computational cost of handling visual inputs from various angles.",
+      "whyItMatters": "It lowers the computational overhead required for robots to process complex visual data in real time.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.15996"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.15996",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "360-jepa-adapts-visual-encoders-to-panoramic-geo-8fe77c",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "360-JEPA adapts visual encoders to panoramic geometry using latent prediction",
+      "summary": "A new method named 360-JEPA enables standard visual encoders to understand 360-degree panoramic images without altering their underlying architecture. The approach uses latent prediction to improve geometric and semantic performance on spherical images.",
+      "whyItMatters": "It allows existing vision models to process panoramic imagery effectively without requiring specialized architectures.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.22573"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22573",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "jit-world-generates-dynamic-virtual-environments-cfa5f4",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "JiT-World generates dynamic virtual environments as users explore",
+      "summary": "Researchers developed an agentic world model that builds new regions of a virtual environment in real time as users move through it. This just-in-time generation approach allows virtual spaces to evolve without being fully pre-authored.",
+      "whyItMatters": "It demonstrates how agentic world models can dynamically construct interactive environments on demand.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.22951"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22951",
+        "code": "https://github.com/TencentARC/JiT-World",
+        "model": null,
+        "demo": "https://volcverse.github.io/JiT-World/"
+      }
+    },
+    {
+      "id": "touchatlas-dataset-provides-32-000-trajectories-4008a3",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "TouchAtlas dataset provides 32,000 trajectories for contact-rich robotic tasks",
+      "summary": "Researchers released TouchAtlas, a large-scale dataset containing over 32,000 multimodal trajectories for robotic manipulation. The data captures diverse physical strategies to help robots learn contact-heavy object interactions.",
+      "whyItMatters": "It supplies the large-scale touch data needed to train robots for complex physical handling tasks.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.13532"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.13532",
+        "code": "https://github.com/bl9cksheep/touch-in-the-loop-code",
+        "model": null,
+        "demo": "https://bl9cksheep.github.io/touch-in-the-loop/"
+      }
+    },
+    {
+      "id": "sage-evolve-framework-enables-continuous-self-im-652e30",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "Sage Evolve framework enables continuous self-improvement for AI models",
+      "summary": "An open-source framework called Sage Evolve uses dynamic observation to find capability gaps in AI models during post-training. The system targets overfitting by continually surfacing new challenges instead of relying on static benchmarks.",
+      "whyItMatters": "It provides a systematic way for models to improve post-training without depending on fixed benchmark sets.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.24800"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.24800",
+        "code": "https://github.com/InternLM/Sage-Evolve",
+        "model": null,
+        "demo": "https://sage-evolve.github.io/"
+      }
+    },
+    {
+      "id": "av-duplexbench-evaluates-ai-assistants-in-contin-c21225",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "AV-DuplexBench evaluates AI assistants in continuous audio-visual conversations",
+      "summary": "Researchers introduced AV-DuplexBench to test how AI systems manage continuous audio and visual inputs during two-way conversations. The benchmark assesses an assistant's ability to adapt its behavior based on combined audio and visual cues.",
+      "whyItMatters": "It establishes a standardized way to measure the performance of multimodal conversational assistants.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.11004"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11004",
+        "code": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+        "model": null,
+        "demo": "https://seerray-lab.github.io/AV-DuplexBench/"
+      }
+    },
+    {
+      "id": "innovatorvl-v2-released-as-a-9-billion-parameter-80b37d",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "InnovatorVL-v2 released as a 9-billion parameter multimodal model",
+      "summary": "A 9-billion parameter multimodal model called InnovatorVL-v2 has been introduced, built on the Qwen3.5-9B-Base architecture. It applies specialized training to improve general capabilities, scientific understanding, and spatial reasoning.",
+      "whyItMatters": "It offers an open-weight option for scientific and industrial multimodal tasks that outperforms its base architecture.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.21257"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.21257",
+        "code": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+        "model": null,
+        "demo": "https://turturturturtur.github.io/innovatorVLv2/"
+      }
+    },
+    {
+      "id": "swe-quant-benchmark-tests-coding-agents-on-quant-f3517b",
+      "createdAt": "2026-12-16T12:00:38.162693+00:00",
+      "headline": "SWE-Quant benchmark tests coding agents on quantitative finance problems",
+      "summary": "A new benchmark named SWE-Quant evaluates autonomous coding agents on real-world quantitative finance tasks. The evaluation focuses on finding silent code errors that run without crashing but yield incorrect financial results.",
+      "whyItMatters": "It addresses the specific challenge of catching logic errors in financial code rather than basic syntax crashes.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.21946"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.21946",
+        "code": null,
+        "model": null,
+        "demo": "https://swe-quant.github.io"
+      }
     }
   ],
-  "updatedAt": "2026-12-15T23:48:27.787020+00:00"
+  "updatedAt": "2026-12-16T12:01:05.115391+00:00"
 }
