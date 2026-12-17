@@ -440,7 +440,547 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "rsigraph-planner-helps-large-language-models-han-19ec5b",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "RSIGraph planner helps large language models handle complex graph algorithms",
+      "summary": "Researchers introduced RSIGraph, a planner designed to help large language models process complex graph algorithmic tasks. The system is built to maintain performance as the size and structural complexity of the graphs increase.",
+      "whyItMatters": "It improves the ability of language models to reason over complex graph data structures.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.25152"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25152",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-evaluates-calibration-performance-of-agent-266c64",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "Study evaluates calibration performance of agentic large language models in clinical prediction",
+      "summary": "A new study examines whether predicted probabilities from agentic large language models properly align with actual clinical outcomes. The research focuses on calibration rather than standard discrimination performance.",
+      "whyItMatters": "Proper calibration is critical for safely deploying predictive AI models in clinical environments.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.25160"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25160",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "gradedescent-tool-studies-how-math-ability-impac-e61736",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "GradeDescent tool studies how math ability impacts LLM educational task performance",
+      "summary": "Researchers introduced GradeDescent to analyze the direct relationship between a large language model's mathematical capability and its performance on educational tasks. The work helps clarify how foundational math skills affect downstream educational outcomes.",
+      "whyItMatters": "It offers insight into the specific capabilities required for language models to excel in educational applications.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Education",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.25177"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25177",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-rubric-generation-agent-evaluates-machine-le-79a1e8",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "New rubric-generation agent evaluates machine learning paper reproduction progress",
+      "summary": "A self-improving agent has been developed to generate detailed, task-specific evaluation criteria for machine learning paper reproduction. The system builds on PaperBench to credit meaningful intermediate progress during long scientific workflows.",
+      "whyItMatters": "It automates and structures the evaluation of complex scientific research workflows.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.25198"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25198",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "aide-agent-automates-inverse-structural-design-f-caa4b0",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "AIDE agent automates inverse structural design for stretchable electronics",
+      "summary": "Researchers developed AIDE, an agentic AI system for the inverse structural design of stretchable electronics. The tool addresses the challenge of balancing device stretchability with electrical performance for biological tissue integration.",
+      "whyItMatters": "It accelerates the design process for specialized hardware intended for medical and wearable applications.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.25217"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25217",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "template-guided-agent-automates-closed-loop-tcad-3f9736",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "Template-guided agent automates closed-loop TCAD device optimization",
+      "summary": "A new general-purpose agent automates technology computer-aided design workflows by using template guidance. The system overcomes common hurdles related to complex scripting syntax and debugging during device optimization.",
+      "whyItMatters": "It simplifies hardware design workflows by reducing manual scripting and debugging effort.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.25247"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25247",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "trident-method-improves-evidence-accountability-931a5c",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "TRIDENT method improves evidence accountability in token-efficient RAG",
+      "summary": "Researchers proposed TRIDENT to enhance evidence accountability in retrieval-augmented generation systems. The approach evaluates verifiers against the full population of retrieved text rather than a restricted shortlist of passages.",
+      "whyItMatters": "It increases the reliability and verifiability of information retrieved by language model systems.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.25259"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25259",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "frames-framework-treats-prompt-cache-as-a-distin-878737",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "Frames framework treats prompt cache as a distinct category of agent context",
+      "summary": "A new paper proposes treating the prompt cache as a separate category of agent context distinct from memory and skills. This framework aims to better govern the flow of information entering the prompt for language agents.",
+      "whyItMatters": "It provides a structured approach for managing context and caching in agentic workflows.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.25352"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25352",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "lorikeet-multimodal-model-handles-panoramic-phot-461732",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "Lorikeet multimodal model handles panoramic photography and editing in a single pipeline",
+      "summary": "Researchers introduced Lorikeet, a multimodal model designed to manage panoramic photography, perception, and editing within one pipeline. This eliminates the need for separate stitching steps and downstream specialist models for wide-angle images.",
+      "whyItMatters": "It streamlines processing pipelines for panoramic image creation and manipulation.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.26249"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.26249",
+        "code": "https://github.com/iuiuJaon/Lorikeet",
+        "model": null,
+        "demo": "https://oceanwzy.github.io/Lorikeet/"
+      }
+    },
+    {
+      "id": "boxbox-method-enables-ai-agents-to-self-improve-7e8121",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "BOXBOX method enables AI agents to self-improve during long tasks",
+      "summary": "A new method called BOXBOX allows AI agents to recursively refine their performance harnesses while executing long-running software optimization tasks. The system uses ongoing feedback to update tools and guidance, achieving better speedups than static baselines.",
+      "whyItMatters": "It helps AI agents improve their own efficiency during extended computational tasks.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2611.09218"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2611.09218",
+        "code": null,
+        "model": null,
+        "demo": "https://johan-27b.github.io/boxbox-website/#perfrace"
+      }
+    },
+    {
+      "id": "pixverse-omni-generates-90-second-2k-videos-from-57fa64",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "PixVerse-Omni generates 90-second 2K videos from multiple reference inputs",
+      "summary": "PixVerse-Omni is a video model capable of natively generating 90-second videos at 2K resolution using a single backbone. It supports generation and editing tasks from text, image, and audio references without routing to separate models.",
+      "whyItMatters": "It advances long-form, high-resolution multimodal video generation within a unified architecture.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.25958"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25958",
+        "code": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+        "model": null,
+        "demo": "https://pixverse.ai/en/blog/pixverse-omni-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generation/"
+      }
+    },
+    {
+      "id": "new-vector-quantization-method-learns-codebooks-0f479f",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "New vector quantization method learns codebooks without auxiliary losses",
+      "summary": "Researchers proposed a vector quantization technique for autoregressive image generators that learns every code without relying on auxiliary losses. The method solves the limitation where standard nearest-code assignment blocks gradients from reaching the codebook.",
+      "whyItMatters": "It simplifies the training of discrete codebooks in generative vision models.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.21769"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.21769",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-investigates-planner-communication-with-ro-3ef6ee",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "Study investigates planner communication with robotic action models",
+      "summary": "An empirical study investigated what information a vision-language planner should provide to a vision-language-action model in robotic systems. The research aims to clarify how text cues and context conditioning affect the execution of instructions by robotic agents.",
+      "whyItMatters": "This research helps improve the reliability and clarity of communication between high-level planners and robotic execution models.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.23105"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.23105",
+        "code": "https://github.com/choiszt/context-for-vla",
+        "model": null,
+        "demo": "https://choiszt.github.io/context-for-vla/"
+      }
+    },
+    {
+      "id": "streamduo-enhances-streaming-video-understanding-e18d50",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "StreamDuo enhances streaming video understanding via self-distillation",
+      "summary": "StreamDuo is a method for streaming video understanding that uses complementary on-policy self-distillation to answer queries over unbounded video streams. The approach operates under a fixed memory budget, offering an alternative to methods that rely heavily on compressing and retrieving historical information.",
+      "whyItMatters": "It enables continuous video analysis within predictable hardware limits without requiring massive historical data retrieval.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.26075"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.26075",
+        "code": "https://github.com/PolyU-VCLab/StreamDuo",
+        "model": null,
+        "demo": "https://polyu-vclab.github.io/StreamDuo-page/"
+      }
+    },
+    {
+      "id": "cosmos-latent-policy-uses-video-model-latents-fo-15d0c1",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "Cosmos-Latent-Policy uses video model latents for robotic control",
+      "summary": "Cosmos-Latent-Policy leverages the latent states of video world models to learn action policies for robotic control. This approach reduces training costs and speeds up inference by avoiding the need for iterative future synthesis with large video generators.",
+      "whyItMatters": "By bypassing heavy video generation steps, this method makes training robotic control policies faster and more cost-effective.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.23913"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.23913",
+        "code": null,
+        "model": null,
+        "demo": "https://zyshan0929.github.io/Cosmos-Latent-Policy"
+      }
+    },
+    {
+      "id": "auraworld-agent-harness-builds-and-refines-code-a6bdc5",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "AuraWorld agent harness builds and refines code-driven worlds",
+      "summary": "AuraWorld is an agent harness that allows coding agents to create, observe, and revise executable world programs. The system guides video diffusion models toward realistic observations by having the agent iteratively improve the world's code and visual fidelity.",
+      "whyItMatters": "It demonstrates how coding agents can actively shape and improve simulated environments for better visual and functional realism.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.26709"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.26709",
+        "code": "https://github.com/NoizAI/AuraWorld",
+        "model": null,
+        "demo": "https://auraworld-project.github.io/"
+      }
+    },
+    {
+      "id": "new-benchmark-measures-ai-assistant-awareness-of-72262e",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "New benchmark measures AI assistant awareness of user focus",
+      "summary": "A new paper introduces a benchmark to test if AI models can predict which part of their response a user is currently paying attention to. The study finds that current large language models struggle with this task, often scoring below 46% accuracy, which creates friction in multi-turn conversations.",
+      "whyItMatters": "Highlighting this blind spot points toward better design for conversational interfaces where context tracking is essential.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.11568"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.11568",
+        "code": "https://github.com/Linxi000/attention-misalignment",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "videofoundry-automates-video-data-collection-and-852911",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "VideoFoundry automates video data collection and labeling",
+      "summary": "A new tool called VideoFoundry uses an agentic pipeline to automatically gather and annotate large-scale video datasets. This approach aims to reduce the high cost and labor required to manually create training data for video-based AI models.",
+      "whyItMatters": "Automated dataset generation can significantly lower the barrier to training advanced video understanding models.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.26190"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.26190",
+        "code": "https://github.com/mlvlab/VideoFoundry",
+        "model": null,
+        "demo": "https://mlv.kaist.ac.kr/VideoFoundry/"
+      }
+    },
+    {
+      "id": "toy-challenge-benchmark-tests-ai-agents-on-basic-e7565d",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "Toy Challenge benchmark tests AI agents on basic physical actions",
+      "summary": "Researchers introduced the Toy Challenge to evaluate how well AI agents perform simple physical interactions that humans learn in early childhood. The benchmark highlights that while AI excels at complex reasoning, it still struggles significantly with basic manipulation tasks.",
+      "whyItMatters": "It establishes a clear metric for physical reasoning gaps in current artificial intelligence architectures.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.26079"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.26079",
+        "code": "https://github.com/bijiaxihh/Toy-Challenge",
+        "model": null,
+        "demo": "https://arkevo.ai/blog/how-well-have-visual-agents-mastered-basic-action-abilities/"
+      }
+    },
+    {
+      "id": "embodied-safeworld-framework-evaluates-human-saf-09d1b0",
+      "createdAt": "2026-12-17T10:22:45.167809+00:00",
+      "headline": "Embodied-SafeWorld framework evaluates human safety in embodied AI",
+      "summary": "A new evaluation framework called Embodied-SafeWorld assesses the safety of AI systems that interact with the physical world. Unlike previous tests that focused on machine constraints, this benchmark prioritizes the safety of humans sharing the environment with these AI agents.",
+      "whyItMatters": "Shifting safety evaluations toward human well-being is critical as physical AI systems enter shared spaces.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.21936"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.21936",
+        "code": null,
+        "model": null,
+        "demo": "https://safeai-lab-x.github.io/embodied-safeworld"
+      }
     }
   ],
-  "updatedAt": "2026-12-17T01:55:10.895776+00:00"
+  "updatedAt": "2026-12-17T10:23:14.696833+00:00"
 }
