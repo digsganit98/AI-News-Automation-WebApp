@@ -980,7 +980,250 @@
         "model": null,
         "demo": "https://safeai-lab-x.github.io/embodied-safeworld"
       }
+    },
+    {
+      "id": "amazon-sagemaker-ai-optimizer-helps-customize-an-66789c",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "Amazon SageMaker AI optimizer helps customize and host models",
+      "summary": "Amazon SageMaker AI optimizer is a new agent-guided tool that allows users to describe tasks and quality goals to test off-the-shelf models and run experiments. Users approve each step of the process that incurs costs.",
+      "whyItMatters": "It simplifies model customization by using an agentic approach while keeping users in control of expenses.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "mistral-ai-releases-mistral-5-flash-and-nano-mod-4f2821",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "Mistral AI releases Mistral 5 Flash and Nano models",
+      "summary": "Mistral AI added the mistral-5-0-flash and mistral-5-0-nano models to its API offerings. The Flash model includes a one million token context window and supports image input and tool use.",
+      "whyItMatters": "This release expands options for developers needing large context windows and multimodal capabilities.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nvidia-auto-ontology-helps-ai-agents-understand-c837f7",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "NVIDIA Auto-Ontology helps AI agents understand business definitions",
+      "summary": "NVIDIA introduced Auto-Ontology to let AI agents use specific business definitions and data mappings for more accurate answers. This helps prevent errors caused by misinterpreting metrics like revenue or customer counts.",
+      "whyItMatters": "It improves the reliability of enterprise AI agents by aligning them with standardized business data definitions.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "NVIDIA Developer (generative AI)",
+          "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-tools-help-developers-control-and-trace-long-69cca6",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "New tools help developers control and trace long-running simulation agents",
+      "summary": "NVIDIA demonstrated how to use OpenShell and NeMo Relay to manage, secure, and trace AI agents that run for extended periods in simulations. These capabilities help verify complex tasks such as building simulated warehouse layouts.",
+      "whyItMatters": "It provides necessary governance and visibility for complex, multi-step agentic workflows.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "NVIDIA Developer (generative AI)",
+          "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "torch-tensorrt-rtx-speeds-up-image-generation-on-843f80",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "Torch-TensorRT-RTX speeds up image generation on RTX GPUs",
+      "summary": "NVIDIA showcased Torch-TensorRT-RTX to reduce image generation time with diffusion models on RTX graphics cards. The method increases generation speed up to 3.3 times over standard PyTorch setups while lowering memory usage.",
+      "whyItMatters": "It accelerates local generative workflows for developers using consumer-grade hardware.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "NVIDIA Developer (generative AI)",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "smolswarm-explores-collaborative-learning-throug-824bc9",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "SmolSwarm explores collaborative learning through self-distillation",
+      "summary": "Hugging Face published a research paper on SmolSwarm, a method that uses self-distillation to help AI models learn how to collaborate effectively. The approach investigates multi-model coordination.",
+      "whyItMatters": "It contributes to research on improving teamwork and communication between different AI models.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/smolswarm"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "servicenow-releases-apriel-agent-preview-for-ent-70025e",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "ServiceNow releases Apriel Agent Preview for enterprise use",
+      "summary": "ServiceNow introduced Apriel Agent Preview, an open-weight AI agent fine-tuned for enterprise tasks. The model aims to improve performance on business applications while retaining general capabilities.",
+      "whyItMatters": "It gives organizations an open-weight option specifically tailored for workplace automation.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.25636"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25636",
+        "code": null,
+        "model": null,
+        "demo": "https://huggingface.co/spaces/ServiceNow-AI/apriel-agent-preview"
+      }
+    },
+    {
+      "id": "study-finds-llm-reasoning-is-fragile-to-specific-659ba3",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "Study finds LLM reasoning is fragile to specific errors in chain-of-thought",
+      "summary": "Researchers evaluated 13 large language models on math tasks when reasoning steps contained specific errors. The study found that while larger models are generally more robust, they remain vulnerable to mistakes like unit conversion errors.",
+      "whyItMatters": "It highlights persistent logic vulnerabilities in large language models during multi-step reasoning.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.nature.com/articles/s41598-026-79404-2"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": "https://doi.org/10.5281/zenodo.21845395",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "four-us-states-sue-major-ai-companies-over-safet-0e2382",
+      "createdAt": "2026-12-17T18:05:46.395624+00:00",
+      "headline": "Four US states sue major AI companies over safety concerns",
+      "summary": "Kentucky, Rhode Island, New Hampshire, and New Mexico filed a lawsuit against OpenAI, Anthropic, Meta, Google, and SpaceX. The states claim these companies release AI models too quickly without sufficient safety measures.",
+      "whyItMatters": "It represents a notable regulatory challenge from state governments regarding the safety pace of commercial AI development.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Public sector",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://news.bloomberglaw.com/business-and-practice/states-sue-ai-companies-over-extinction-level-model-impacts"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-17T10:23:14.696833+00:00"
+  "updatedAt": "2026-12-17T18:05:57.493649+00:00"
 }
