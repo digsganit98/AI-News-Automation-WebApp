@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-18",
+  "runs": [
+    {
+      "runAt": "2026-12-17T22:21:47.206700+00:00",
+      "newItems": 25,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1474,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.210357Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.241837Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 944,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.242175Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.242407Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.242527Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.242661Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.242764Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.242854Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.242938Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243024Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 17,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243109Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243152Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243182Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243336Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243364Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243458Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243546Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243646Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.243727Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.244074Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-17T22:21:47.244246Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.244928Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.245055Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.245151Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-17T22:21:47.245239Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.245319Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.245406Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.245488Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 29,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.245572Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 21,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.245723Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-17T22:21:47.246226Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.246377Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.246492Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 14,
+          "error": null,
+          "checkedAt": "2026-12-17T22:21:47.246522Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "826ff95d406e8277",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "mistral",
+      "sourceName": "Mistral AI",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "publishedAt": "2026-12-17T12:00:06Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "329aa057841bfb64",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "nvidia-developer",
+      "sourceName": "NVIDIA Developer (generative AI)",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "publishedAt": "2026-12-17T18:00:00Z",
+      "excerpt": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+      "author": "Lavinia Ghita",
+      "extra": {},
+      "id": "bb6f3f5d47770d45",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "url": "https://huggingface.co/papers/2612.27215",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "excerpt": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for…",
+      "author": "Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat",
+      "extra": {
+        "upvotes": 14,
+        "githubRepo": "https://github.com/NVlabs/fastgen",
+        "projectPage": "https://research.nvidia.com/labs/genair/causal-pdd/",
+        "arxivUrl": "https://arxiv.org/abs/2612.27215"
+      },
+      "id": "2038417edbecc9b3",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 663,
+        "trendingScore": 633,
+        "task": null
+      },
+      "id": "5133a256bb64f199",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+      "publishedAt": "2026-12-17T18:00:00Z",
+      "excerpt": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and conversational insights in the Connect UI, extending the existing voice experience to chat contacts. Each trace shows which AI agents handled a conversation, their reasoning, the tools they invoked, and any errors. For…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "8fad7e2a2009b67d",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "excerpt": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arlet). While Turkish (Burcu) and Catalan (Arlet) exist in Neural engine, Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane) are net new languages to Amazon Polly. The other five new voices are in…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "ffbfd7045eded8a0",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "excerpt": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. This rule group is built from Amazon threat intelligence, including MadPot . AWS updates these IP addresses as threat activity changes and helps protect customers from AI powered attacks. Threat actors use AOFs to…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "ddf94e168aed3da1",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "publishedAt": "2026-12-17T21:02:54Z",
+      "excerpt": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+      "author": "Alberto Alonso",
+      "extra": {},
+      "id": "f17cd330eb807852",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "publishedAt": "2026-12-17T18:31:34Z",
+      "excerpt": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "author": "Sangmin Song",
+      "extra": {},
+      "id": "f9d7feb4f49c7cd4",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "publishedAt": "2026-12-17T18:12:48Z",
+      "excerpt": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
+      "author": "Michael Griffiths",
+      "extra": {},
+      "id": "513b8a967fa29782",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "AI for investment research, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+      "publishedAt": "2026-12-17T18:10:00Z",
+      "excerpt": "Earnings just printed. The head of research wants to know which holdings moved furthest...",
+      "author": null,
+      "extra": {},
+      "id": "9071429769f017a2",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "ComfyUI 1-Click Installer With Sage Attention on Windows: Install, Launch and Update",
+      "url": "https://medium.com/@furkangozukara/comfyui-1-click-installer-with-sage-attention-on-windows-install-launch-and-update-416501bb7deb?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-17T22:15:45Z",
+      "excerpt": "Install ComfyUI on Windows with the 1-click installer: Sage Attention, Triton, xFormers and Flash Attention on Torch 2.13 and CUDA 13, plu Continue reading on Medium »",
+      "author": "Furkan Gözükara - PhD Computer Engineer, SECourses",
+      "extra": {},
+      "id": "b8ada16d94868b30",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Your 100-Example Eval Set Can’t Tell 85% From 90%",
+      "url": "https://medium.com/@mnitin3/your-100-example-eval-set-cant-tell-85-from-90-f9e860dd5d4d?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-17T19:10:34Z",
+      "excerpt": "Before you swap models, pay for a bigger test. Here is the math, the simulations, and the money. Continue reading on Medium »",
+      "author": "Nitin Agarwal",
+      "extra": {},
+      "id": "3cc708ad2dcbd571",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "NemoChonk Nano 95B A7B Uncensored: Mistral 5 Nano without refusals, open weights and live on our…",
+      "url": "https://medium.com/@info_20028/nemochonk-nano-95b-a7b-uncensored-mistral-5-nano-without-refusals-open-weights-and-live-on-our-629cd198b034?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-17T18:35:43Z",
+      "excerpt": "Mistral released Mistral 5 Nano Preview today, December 17, as NemoChonk Nano 95B A7B: a mixture of experts with 95.2 billion parameters… Continue reading on Medium »",
+      "author": "OpenUncensored Team",
+      "extra": {},
+      "id": "48033f6db4a0ab61",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "How AI Understands Images, Videos and Audio: A Beginner’s Guide to Multimodal Embeddings",
+      "url": "https://medium.com/@azamjm1993/how-ai-understands-images-videos-and-audio-a-beginners-guide-to-multimodal-embeddings-921e09575438?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-17T18:03:27Z",
+      "excerpt": "How AI turns pictures, sounds and videos into numerical representations — and learns to connect different types of information. Continue reading on Medium »",
+      "author": "Azam Jainullabudin Mohamed",
+      "extra": {},
+      "id": "8891e47c4b4150e7",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "How Hindsight shaped my incident timeline design",
+      "url": "https://medium.com/@meghanaguthi0303/how-hindsight-shaped-my-incident-timeline-design-3fa547de4483?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-17T17:51:56Z",
+      "excerpt": "Beyond Alerts: Building an AI Incident Response Agent That Learns From Previous Failures Continue reading on Medium »",
+      "author": "Meghana Guthi",
+      "extra": {},
+      "id": "dc0f616d628c3280",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "publishedAt": "2026-12-17T21:33:07Z",
+      "excerpt": "",
+      "author": "coryalthoff",
+      "extra": {
+        "points": 61,
+        "comments": 47,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50943084"
+      },
+      "id": "1501d4588131e70c",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "publishedAt": "2026-12-17T17:56:25Z",
+      "excerpt": "",
+      "author": "Yolopix",
+      "extra": {
+        "points": 80,
+        "comments": 10,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50939643"
+      },
+      "id": "e621cbb3e635ef59",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "publishedAt": "2026-12-17T13:40:46Z",
+      "excerpt": "",
+      "author": "tosh",
+      "extra": {
+        "points": 90,
+        "comments": 234,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50935626"
+      },
+      "id": "4838cb784b65f50a",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "ai-explained",
+      "sourceName": "AI Explained",
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "publishedAt": "2026-12-17T18:39:07Z",
+      "excerpt": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027 is set to be … discombobulating…\n\n80k Hours: https://www.youtube.com/@eightythousandhours\n\nExclusive Patreon Vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:44 - how good is GPT-6.3…",
+      "author": "AI Explained",
+      "extra": {},
+      "id": "dce34fed742653ee",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models - TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "publishedAt": "2026-12-17T18:29:37Z",
+      "excerpt": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week. “The level of intelligence you get is unprecedented for the size of the models.”. The release comes just four months after the launch of its latest flagship model Mistral Flash 4, and could put Mistral ahead of Chinese competitors with two models that are…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.399
+      },
+      "id": "460b149b75d27da1",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure - www.csoonline.com",
+      "url": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "excerpt": "## The new AI model can generate patches as well as uncover zero days, but slow testing cycles and third-party vendor delays still leave security teams playing catch-up, analysts say. Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 hours. Five security researchers and research groups tested the model ahead of its release, Google said in a blog post, adding that…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.338
+      },
+      "id": "a75d6a647a268d3a",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Neuralix develops 10-billion-parameter AI model for Army - Financial Express",
+      "url": "https://www.financialexpress.com/life/technology/neuralix-develops-10-billion-parameter-ai-model-for-army/4413260/",
+      "publishedAt": "2026-12-17T13:21:45Z",
+      "excerpt": "# Neuralix develops 10-billion-parameter AI model for Army. ## Neuralix builds PRATHAM, a 10-billion-parameter AI model for the Indian Army; read how it supports secure defence applications. Indian deep-tech company Neuralix AI has developed a 10-billion-parameter artificial intelligence (AI) model for the Indian Army in a push towards indigenous AI capabilities for defence, under the government’s Innovations for Defence Excellence (iDEX) programme. “The first model is essentially a…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.246
+      },
+      "id": "d125c46eb99da3c3",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Yaak says smaller AI model matched Nvidia model reproduction in driving benchmark - Robotics & Automation News",
+      "url": "https://roboticsandautomationnews.com/2026/12/16/yaak-smaller-ai-model-matched-nvidia-model-reproduction-driving-benchmark/108819/",
+      "publishedAt": "2026-12-16T23:25:02Z",
+      "excerpt": "# Yaak says smaller AI model matched Nvidia model reproduction in driving benchmark. **Berlin-based physical AI company Yaak says its rmind model scored 73.2 in a closed-loop AlpaSim driving test, compared with 71.5 for Yaak’s reproduction of Nvidia’s Alpamayo 2 Edge in the same setup. The comparison took place in AlpaSim, Nvidia’s open-source simulator for self-driving models, using 441 driving scenes released for Nvidia’s 2026 end-to-end driving challenge. The 71.5 score cited in the release…",
+      "author": null,
+      "extra": {
+        "query": "AI lab official blog announces new model",
+        "score": 0.205
+      },
+      "id": "7ba42cb23bd744ae",
+      "collectedAt": "2026-12-17T22:21:47.206700+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-17T22:21:47.206700+00:00"
+}

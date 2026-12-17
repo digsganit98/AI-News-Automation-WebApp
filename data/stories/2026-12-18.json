@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-18",
+  "stories": [
+    {
+      "id": "gs-caltex-uses-ai-agents-to-speed-up-machine-lea-e66bf2",
+      "createdAt": "2026-12-17T22:28:10.185966+00:00",
+      "headline": "GS Caltex uses AI agents to speed up machine learning deployment",
+      "summary": "GS Caltex and GS Neotek implemented a standardized pipeline and an AI agent built on Claude Code to manage machine learning models. This approach reduced the time required to onboard new models from one week to a median of 4.3 hours.",
+      "whyItMatters": "Standardized pipelines and AI agents can dramatically accelerate internal machine learning operations.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-connect-adds-visibility-into-ai-agent-int-87f51f",
+      "createdAt": "2026-12-17T22:28:10.185966+00:00",
+      "headline": "Amazon Connect adds visibility into AI agent interactions",
+      "summary": "Amazon Connect now provides managers with access to AI agent traces and flow logs for self-service chat. These tools help teams review agent behavior, diagnose issues, and improve customer experience alongside existing transcripts.",
+      "whyItMatters": "Enhanced visibility tools help customer service teams monitor and debug AI agent interactions more effectively.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "amazon-polly-expands-generative-engine-with-new-9c3d86",
+      "createdAt": "2026-12-17T22:28:10.185966+00:00",
+      "headline": "Amazon Polly expands generative engine with new languages and voices",
+      "summary": "Amazon Polly has made six new languages and eleven new voices generally available on its generative engine. The additions include Slovak, Galician, Hungarian, Basque, Turkish, and Catalan.",
+      "whyItMatters": "Expanding language support broadens the accessibility of natural-sounding text-to-speech applications globally.",
+      "category": "Infrastructure/MLOps",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "causal-parallel-decoding-distillation-improves-f-203841",
+      "createdAt": "2026-12-17T22:28:10.185966+00:00",
+      "headline": "Causal parallel decoding distillation improves few-step video generation",
+      "summary": "Researchers have introduced a technique called Causal Parallel Decoding Distillation to address visual drift in autoregressive video generation. This approach aims to enable low-latency streaming by generating video frames more efficiently over long durations.",
+      "whyItMatters": "Reducing visual drift in video generation helps enable efficient real-time streaming applications.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.27215"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.27215",
+        "code": "https://github.com/NVlabs/fastgen",
+        "model": null,
+        "demo": "https://research.nvidia.com/labs/genair/causal-pdd/"
+      }
+    },
+    {
+      "id": "google-launches-gemini-titanium-for-cybersecurit-82254c",
+      "createdAt": "2026-12-17T22:28:10.185966+00:00",
+      "headline": "Google launches Gemini Titanium for cybersecurity vulnerability detection",
+      "summary": "Google has introduced Gemini Titanium, an AI model designed to identify complex software vulnerabilities and generate patches. The model helped researchers uncover over 100 zero-day vulnerabilities within 48 hours and is available to approved operators and researchers.",
+      "whyItMatters": "Specialized security models can dramatically accelerate vulnerability discovery and software patching.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "yaak-s-rmind-model-matches-nvidia-benchmark-in-d-db25e6",
+      "createdAt": "2026-12-17T22:28:10.185966+00:00",
+      "headline": "Yaak's rmind model matches Nvidia benchmark in driving test",
+      "summary": "Berlin-based physical AI company Yaak announced that its rmind model achieved a score of 73.2 in a closed-loop AlpaSim driving test. This result surpassed the score of Yaak's reproduction of Nvidia's Alpamayo 2 Edge model in the same setup.",
+      "whyItMatters": "Competitive benchmarks in physical AI drive progress toward more robust autonomous driving systems.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://roboticsandautomationnews.com/2026/12/16/yaak-smaller-ai-model-matched-nvidia-model-reproduction-driving-benchmark/108819/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-17T22:28:22.500691+00:00"
+}
