@@ -1,0 +1,731 @@
+{
+  "date": "2026-12-19",
+  "runs": [
+    {
+      "runAt": "2026-12-18T19:55:35.720015+00:00",
+      "newItems": 33,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1477,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.723833Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.752806Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753093Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753323Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753441Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753544Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753637Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753724Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753810Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753900Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 20,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.753992Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754033Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754062Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754223Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754253Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754374Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754468Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754553Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754637Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.754853Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-18T19:55:35.754947Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.755031Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.755748Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.755845Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-18T19:55:35.755933Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.756018Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.756099Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.756180Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 29,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.756262Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.756415Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-18T19:55:35.756870Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.756989Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.757097Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 14,
+          "error": null,
+          "checkedAt": "2026-12-18T19:55:35.757127Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "author": null,
+      "extra": {},
+      "id": "d7e1ba763c15f50e",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "author": null,
+      "extra": {},
+      "id": "3aeade938fbaf241",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "author": null,
+      "extra": {},
+      "id": "73dd2a7b8870ab58",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "2bce7c1a02278a90",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "nvidia-developer",
+      "sourceName": "NVIDIA Developer (generative AI)",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "publishedAt": "2026-12-18T17:00:00Z",
+      "excerpt": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+      "author": "Alec Flowers",
+      "extra": {},
+      "id": "d956c71f85e932c7",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "excerpt": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the…",
+      "author": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, Yanlin Li, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou",
+      "extra": {
+        "upvotes": 65,
+        "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
+        "projectPage": "https://www.cardinal-agi.com/benchmark/arc-agi-3d",
+        "arxivUrl": "https://arxiv.org/abs/2612.28817"
+      },
+      "id": "331b4363070dbce3",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+      "url": "https://huggingface.co/papers/2612.29142",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "excerpt": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety-critical decisions such as path planning and obstacle avoidance. For instance, combining a surrounding object's position, its expected movement and road layout helps an agent plan a feasible path.…",
+      "author": "Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu, Srikanth Krishnamurthy, Amit Roy-Chowdhury",
+      "extra": {
+        "upvotes": 13,
+        "githubRepo": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
+        "projectPage": "https://ucr-vision-and-learning-group.github.io/EMCoP/",
+        "arxivUrl": "https://arxiv.org/abs/2612.29142"
+      },
+      "id": "d9f159d8e133145e",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "url": "https://huggingface.co/papers/2612.27713",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "excerpt": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS)…",
+      "author": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": null,
+        "projectPage": "https://github.com/NVIDIA-NeMo/labs-molt",
+        "arxivUrl": "https://arxiv.org/abs/2612.27713"
+      },
+      "id": "2d8626e9896437cf",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 469,
+        "trendingScore": 368,
+        "task": "text-generation"
+      },
+      "id": "24a0c81e34152afa",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "publishedAt": "2026-12-18T19:10:24Z",
+      "excerpt": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "author": "Alex Thewsey",
+      "extra": {},
+      "id": "e8a3a402c6ac52f2",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "publishedAt": "2026-12-18T18:44:55Z",
+      "excerpt": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "author": "Mona Mona",
+      "extra": {},
+      "id": "f297deb1ca68aec8",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-18T18:17:12Z",
+      "excerpt": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
+      "author": "Eric Peña",
+      "extra": {},
+      "id": "892b550766625b01",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00Z",
+      "excerpt": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and Gemini 3.1 Flash TTS. AI agents, ADK, MCP, and A2A:…",
+      "author": "Andrea Morange",
+      "extra": {},
+      "id": "d45fb2306d7b8de8",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "publishedAt": "2026-12-18T17:00:00Z",
+      "excerpt": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML , its semantic modeling language, answers stay grounded in consistent metric definitions while enforcing your existing row-level access controls. Figure 1 - Ground…",
+      "author": "Snigdha Jha",
+      "extra": {},
+      "id": "d4c47885a812af05",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "google-cloud-ai",
+      "sourceName": "Google Cloud AI Blog",
+      "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+      "publishedAt": "2026-12-18T16:30:00Z",
+      "excerpt": "Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and supervised fine-tuning (SFT) in open-source MaxText , with reinforcement learning now underway across the open-source TPU stack. This U.S.-based 72.6B-parameter (4.1B active) hybrid…",
+      "author": "Gagik Amirkhanyan",
+      "extra": {},
+      "id": "f397a16b6d772b2d",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+      "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+      "publishedAt": "2026-12-18T03:17:27Z",
+      "excerpt": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+      "author": null,
+      "extra": {},
+      "id": "fe5e8c3e34256960",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "snowflake",
+      "sourceName": "Snowflake",
+      "title": "AI Data Security: Prevention and Recovery Controls",
+      "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-data-security-prevention-recovery-controls",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "excerpt": "Learn how Snowflake strengthens AI data security with Data Movement Policies, Multi-Party Approval and immutable backups that resist admin compromise.",
+      "author": "Sid Ramadoss, Prasoon Shukla",
+      "extra": {},
+      "id": "c1be6263a684890a",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "publishedAt": "2026-12-18T17:59:00Z",
+      "excerpt": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "author": "Richard MacManus",
+      "extra": {},
+      "id": "b060433a3bc04a57",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "publishedAt": "2026-12-18T15:00:00Z",
+      "excerpt": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "author": "Latent.Space",
+      "extra": {},
+      "id": "8fff96b7d4825e00",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "LangGraph in Production: Building Stateful, Reliable, and Scalable AI Workflows",
+      "url": "https://medium.com/@mohammadkasim_57228/langgraph-in-production-building-stateful-reliable-and-scalable-ai-workflows-d2c9387d60af?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-18T18:49:21Z",
+      "excerpt": "From simple LLM calls to durable agent systems with state management, human-in-the-loop, parallel execution, and production-grade… Continue reading on Medium »",
+      "author": "Mohammad Kasim",
+      "extra": {},
+      "id": "39f8d1298dbe292b",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Building Full-Stack Android Apps with Google AI Studio and Firebase — What Happens After the First…",
+      "url": "https://medium.com/@official_jatingupta/building-full-stack-android-apps-with-google-ai-studio-and-firebase-what-happens-after-the-first-8ac2aaf2f6da?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-18T16:36:02Z",
+      "excerpt": "What a missing line in a cloud lab notebook can teach us about Firestore sync, access control and Gemini summaries. Continue reading on Medium »",
+      "author": "Jatin Gupta",
+      "extra": {},
+      "id": "dc534eeb42977f1c",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "One product photo, three 5 second ads: Volcano Launch, Truck Ad and Fridge Grab",
+      "url": "https://medium.com/@pixeldojo/one-product-photo-three-5-second-ads-volcano-launch-truck-ad-and-fridge-grab-f60ba713c82b?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-18T15:13:54Z",
+      "excerpt": "One product photo. One button. A 5 second ad with sound, and no prompt to write. On December 6, 2026, Pixel Dojo added 24 one-photo video… Continue reading on Medium »",
+      "author": "PixelDojo",
+      "extra": {},
+      "id": "12eec0b87dc4f223",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "AKOOL vs ImagineArt for Product Video: Same Brief, Same Evaluation",
+      "url": "https://akool.medium.com/akool-vs-imagineart-for-product-video-same-brief-same-evaluation-cd038cc10c5d?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-18T13:36:14Z",
+      "excerpt": "One product image, three camera movements, and a practical framework for evaluating AI-generated product videos. Continue reading on Medium »",
+      "author": "AKOOL",
+      "extra": {},
+      "id": "282fcde1fc88036f",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "title": "Investing in the public benefit",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "66d5720ec836838d",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publishedAt": "2026-12-18T16:33:12Z",
+      "excerpt": "",
+      "author": "_hmj",
+      "extra": {
+        "points": 397,
+        "comments": 344,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50953587"
+      },
+      "id": "fb9ba942e81c1ff6",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "publishedAt": "2026-12-18T16:15:01Z",
+      "excerpt": "",
+      "author": "guybedo",
+      "extra": {
+        "points": 369,
+        "comments": 256,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50953345"
+      },
+      "id": "5a77f8cdd42ca010",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "publishedAt": "2026-12-18T09:50:47Z",
+      "excerpt": "",
+      "author": "robtherobber",
+      "extra": {
+        "points": 63,
+        "comments": 35,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50949205"
+      },
+      "id": "e9aa80ce53e90afd",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia | Technology News - The Indian Express",
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463",
+      "publishedAt": "2026-12-18T10:26:55Z",
+      "excerpt": "French artificial intelligence (AI) startup Mistral AI on Thursday, December 17, announced two new AI models, Mistral 5 Nano and Mistral 5 Flash. The models are developed in partnership with Nvidia and claim to deliver advanced AI capabilities with fewer computing resources and cost less to operate. [...] Mistral 5 Nano and Flash are part of Mistral’s new Mistral 5 family, which is being released as open-weight previews. This essentially means developers and businesses can download their model…",
+      "author": null,
+      "extra": {
+        "query": "Coimbatore artificial intelligence startup news",
+        "score": 0.071
+      },
+      "id": "015239a4dea8d2be",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "PTC leader highlights the potential of AI in making CAD more customisable - The Manufacturer",
+      "url": "https://www.themanufacturer.com/articles/ptc-leader-highlights-the-potential-of-ai-in-making-cad-more-customisable/",
+      "publishedAt": "2026-12-17T15:35:40Z",
+      "excerpt": "Darren Henry, Senior Vice President at PTC, feels that Onshape’s FeatureScript MCP (Model Context Protocol) Server now gives organisations the chance to create custom reusable CAD features tailored to their products, processes and workflows, without needing programming expertise. > Text to CAD is a ‘growing area of interest’ among CAD software users, ‘but it’s a bit of a novelty, not heavily used in production. It’s the programming language used to build Onshape’s standard CAD features, and it…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.387
+      },
+      "id": "2222594632e84114",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Workforce analytics software: how to build a peer index - Revelio Labs",
+      "url": "https://www.reveliolabs.com/blog/workforce-analytics-software-peer-index",
+      "publishedAt": "2026-12-17T19:37:18Z",
+      "excerpt": "Workforce analytics software is very good at producing numbers. Across all US employers, Revelio Labs data shows software engineer attrition of 25.8% over the 12 months to September 2026, so 24% looks healthy. Now line it up against eight companies that recruit the same engineers you do. It is a short list of companies you really compete with for talent, measured the same way you measure yourself. Below, we build one from scratch with live Revelio Labs data for eight anonymized enterprise…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.193
+      },
+      "id": "f2de1f93e7b454da",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia - The Next Web",
+      "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+      "publishedAt": "2026-12-17T18:52:07Z",
+      "excerpt": "French AI company Mistral released two new models today, Mistral 5 Nano and Mistral 5 Flash, as open-weight previews developed with Nvidia. The pair opens the company’s fifth model generation and is built to match far larger rivals at a fraction of the running cost. While Flash is the larger of the two at 422 billion parameters (24 billion active), while both accept text and images and handle a context window of one million tokens. Mistral said Flash matches the latest open models from China’s…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.044
+      },
+      "id": "ff2388e66dc93e84",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Inkling Interaction edges Gemini 4 Live on speech index, 86.9 to 86.6 - The Next Web",
+      "url": "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai",
+      "publishedAt": "2026-12-18T16:51:07Z",
+      "excerpt": "Thinking Machines Lab has opened a free US preview of Inkling Interaction, an AI model that listens, watches live video and talks while it runs tools and agents in the background. People in the US aged 18 or over can try it in a web playground, and developers can join a waitlist for the API. It follows what the user says, shows and does, and decides from context when to speak up and when to stay quiet. When a request needs a search or something built, the model splits off a separate branch of…",
+      "author": null,
+      "extra": {
+        "query": "MCP server OR model context protocol new release",
+        "score": 0.02
+      },
+      "id": "180797da05bbe2bf",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Overview of prompting strategies | Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies",
+      "publishedAt": "2026-12-17T19:00:00Z",
+      "excerpt": "Large language models (LLM) are trained on vast amounts of text data to learn the patterns and relationships between units of language. When given some text (the prompt), language models can predict what is likely to come next, like a sophisticated autocompletion tool. Therefore, when designing prompts, consider the different factors that can influence what a model predicts comes next. [...] \n# Components of a prompt\nReasoning stepsTell the model to explain its reasoning. This can sometimes…",
+      "author": null,
+      "extra": {
+        "query": "new prompting OR reasoning technique for LLMs paper",
+        "score": 0.446
+      },
+      "id": "67b0638b67aebebc",
+      "collectedAt": "2026-12-18T19:55:35.720015+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-18T19:55:35.720015+00:00"
+}
