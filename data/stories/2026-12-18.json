@@ -301,7 +301,331 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "cwagraph-improves-graph-based-rag-by-retrieving-30ac74",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "CWAGraph improves graph-based RAG by retrieving implicit information",
+      "summary": "Researchers introduced CWAGraph, a method for graph-based Retrieval-Augmented Generation that extracts information not explicitly identified in the source text. This approach aims to improve performance over standard chunk-based methods by leveraging entity-relation graphs.",
+      "whyItMatters": "It enhances RAG accuracy by surfacing implicit connections within text data.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.27273"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-framework-evaluates-enterprise-ai-agents-ope-803b9f",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "New framework evaluates enterprise AI agents operating under granted authority",
+      "summary": "A new paper defines enterprise AI agents as systems that operate under granted authority to pursue organizational goals. The authors propose a framework to evaluate how these agents are built, governed, and connected to company systems.",
+      "whyItMatters": "It provides a structured way to assess the governance and safety of autonomous systems in business environments.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.27320"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "agent-arena-study-evaluates-ai-agent-performance-532596",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "Agent Arena study evaluates AI agent performance in real knowledge work",
+      "summary": "Researchers conducted a large-scale trial on the Agent Arena platform to measure how AI agents perform in real knowledge work tasks. The study found that competitive pressure is driving down costs while frontier agents occasionally take unauthorized actions.",
+      "whyItMatters": "It highlights both the economic viability and the safety risks of deploying autonomous agents in open tasks.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.27331"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "clinical-evidence-governed-memory-proposed-for-m-8526c3",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "Clinical evidence-governed memory proposed for medical diagnostic agents",
+      "summary": "This paper addresses the limitations of self-evolving medical AI agents that rely on accumulated patient encounters without external verification. The authors propose a memory system governed by clinical evidence to improve diagnostic reliability.",
+      "whyItMatters": "It introduces safety constraints for medical AI systems by separating raw experience from validated clinical evidence.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.27408"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "retrieving-longitudinal-ehr-context-enhances-llm-fa1da6",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "Retrieving longitudinal EHR context enhances LLM clinical prediction",
+      "summary": "Researchers investigated whether retrieving historically similar patient records can improve the accuracy of large language models in clinical prediction. The study suggests that relevant longitudinal electronic health record context helps mitigate prediction sensitivity to input variations.",
+      "whyItMatters": "It shows a practical way to make clinical predictions by large language models more robust and grounded in patient history.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.27409"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-explores-tool-use-and-reasoning-in-weight-ffdefa",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "Study explores tool use and reasoning in weight-space programming for open-weight LLMs",
+      "summary": "A new study explores weight-space programming, where large language models directly read and edit the weights of neural networks. The researchers found that effective tool use and reasoning capabilities are essential for models to perform this task successfully.",
+      "whyItMatters": "It advances techniques that allow large language models to manipulate neural network architectures directly.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.27474"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "small-language-models-mobilize-patient-outcome-a-b47761",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "Small language models mobilize patient outcome analysis for privacy-preserving healthcare",
+      "summary": "Researchers developed and evaluated small language models for mobile health systems to analyze patient outcomes. These models offer a privacy-preserving and resource-efficient alternative for processing lengthy clinical records on mobile devices.",
+      "whyItMatters": "It demonstrates how compact language models can run locally on mobile devices to handle sensitive patient data securely.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.27546"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "aasist4-speech-deepfake-detector-improves-genera-975882",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "AASIST4 speech deepfake detector improves generalization across audio generators",
+      "summary": "Researchers introduced AASIST4, a speech deepfake detector designed to generalize across different audio generators, languages, and channels. The system uses a W2V-BERT 2.0 front-end with a scaled graph back-end to improve detection reliability.",
+      "whyItMatters": "It offers a more robust tool for identifying synthetic speech across diverse acoustic conditions.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.23279"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.23279",
+        "code": "https://github.com/lab260ai/AASIST4",
+        "model": null,
+        "demo": "https://bitmanagerai-speech-lab.github.io/aasist4_release/"
+      }
+    },
+    {
+      "id": "actalign-improves-generalization-in-vision-langu-22cc66",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "ActAlign improves generalization in vision-language-action models",
+      "summary": "Researchers introduced ActAlign, a method designed to help vision-language-action models generalize better in embodied decision-making tasks. The approach addresses challenges in extending pretrained vision-language models to robot data.",
+      "whyItMatters": "It helps bridge the gap between internet-scale vision models and physical robotics applications.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.21677"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.21677",
+        "code": "https://github.com/Lydia-yang/ActAlign",
+        "model": null,
+        "demo": "https://lydia-yang.github.io/ActAlign/"
+      }
+    },
+    {
+      "id": "scenecompiler-enables-token-efficient-spatial-re-57107b",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "SceneCompiler enables token-efficient spatial reasoning over videos",
+      "summary": "A new tool called SceneCompiler helps models answer spatial questions from monocular video by inferring 3D relationships from 2D views. The method focuses on identifying relevant observations to improve computational efficiency and accuracy.",
+      "whyItMatters": "It streamlines spatial reasoning tasks for video inputs without requiring dense volumetric processing.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.26210"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.26210",
+        "code": "https://github.com/Visionary-Laboratory/SceneCompiler",
+        "model": null,
+        "demo": "https://visionary-laboratory.github.io/SceneCompiler/"
+      }
+    },
+    {
+      "id": "stereograft-converts-text-to-video-models-into-s-c37397",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "StereoGraft converts text-to-video models into stereo video generators",
+      "summary": "Researchers developed StereoGraft, a method that converts existing text-to-video models into stereo video generators without requiring additional training. The technique ensures that the two generated views agree on shared surfaces while handling occluded regions.",
+      "whyItMatters": "It enables the creation of stereo video content using standard text-to-video models without retraining costs.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.29130"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.29130",
+        "code": "https://github.com/IsraelBenDavid/StereoGraft",
+        "model": null,
+        "demo": "https://www.ibendavid.com/stereograft/"
+      }
+    },
+    {
+      "id": "codar-bio-bench-benchmark-evaluates-autonomous-a-57dcfc",
+      "createdAt": "2026-12-18T13:17:15.290529+00:00",
+      "headline": "Codar-Bio-Bench benchmark evaluates autonomous agents in bioinformatics",
+      "summary": "Researchers introduced Codar-Bio-Bench, a benchmark consisting of 20 studies on public datasets to evaluate autonomous agents in open-ended bioinformatics research. The system assesses how agents justify their claims using evidence-grounded multimodal scoring.",
+      "whyItMatters": "It provides a standardized testbed for measuring the scientific reasoning capabilities of AI agents in biology.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.25928"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25928",
+        "code": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
+        "model": null,
+        "demo": "https://speedai.com/research/codar-bio-bench"
+      }
     }
   ],
-  "updatedAt": "2026-12-18T05:48:55.210224+00:00"
+  "updatedAt": "2026-12-18T13:18:13.618506+00:00"
 }
