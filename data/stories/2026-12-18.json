@@ -162,7 +162,146 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "amazon-sagemaker-ai-flexible-training-plans-add-d6de08",
+      "createdAt": "2026-12-18T05:48:51.616062+00:00",
+      "headline": "Amazon SageMaker AI Flexible Training Plans add cross-account sharing and mixed workloads",
+      "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager to let organizations share reserved GPU capacity across different accounts. Additionally, users can associate these plans with multiple resource types simultaneously to run training jobs, clusters, endpoints, and studio apps on the same capacity.",
+      "whyItMatters": "This update helps teams optimize infrastructure costs and flexibility by sharing reserved GPU capacity and running varied workloads on the same resources.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/"
+        },
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "audiogram-benchmark-tests-large-language-models-a6d660",
+      "createdAt": "2026-12-18T05:48:51.616062+00:00",
+      "headline": "AudioGram benchmark tests large language models on acoustic modeling and speech decoding",
+      "summary": "Researchers introduced the AudioGram benchmark, containing 618 cases to test if large language models can interpret spectrograms and synthesize audio. The study found that while models demonstrate strong acoustic modeling skills, they frequently struggle to accurately recover the semantic content of speech and music.",
+      "whyItMatters": "AudioGram provides a structured way to evaluate and improve how audio-capable language models handle semantic speech understanding.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.22854"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.22854",
+        "code": "https://github.com/MM-Speech/AudioGram",
+        "model": null,
+        "demo": "https://david-pigeon.github.io/audiogram_proj_page"
+      }
+    },
+    {
+      "id": "roversi-workflow-helps-ai-agents-improve-configu-57ae10",
+      "createdAt": "2026-12-18T05:48:51.616062+00:00",
+      "headline": "RoVeRSI workflow helps AI agents improve configurations from noisy feedback",
+      "summary": "A new workflow named RoVeRSI enables AI agents to continuously refine their configurations using noisy feedback gathered from real-world interactions. By validating proposed changes against subsequent tasks, the system prevents error reinforcement and outperforms standard baselines on held-out data.",
+      "whyItMatters": "This technique offers a reliable way for deployed AI agents to learn from messy, real-world operational data without degrading in performance.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.25282"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25282",
+        "code": null,
+        "model": null,
+        "demo": "https://roversi-paper.github.io/"
+      }
+    },
+    {
+      "id": "mathes-multi-agent-framework-orchestrates-tools-c3b763",
+      "createdAt": "2026-12-18T05:48:51.616062+00:00",
+      "headline": "Mathes multi-agent framework orchestrates tools for 3D scene reconstruction from images",
+      "summary": "Mathes is a multi-agent framework that lets coding agents orchestrate specialized 3D tools to create editable scenes from a single input image. The system uses evolving strategies to learn from past reconstruction attempts, improving accuracy and consistency over standard coding harnesses.",
+      "whyItMatters": "It demonstrates how collaborative coding agents can reliably automate complex 3D asset generation workflows from minimal visual inputs.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.10899"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.10899",
+        "code": "https://github.com/adamcwan/mathes",
+        "model": null,
+        "demo": "https://adamcwan.github.io/mathes-page/"
+      }
+    },
+    {
+      "id": "anthropic-launches-claude-conjectures-project-fo-37ed20",
+      "createdAt": "2026-12-18T05:48:51.616062+00:00",
+      "headline": "Anthropic launches Claude Conjectures project for biological research",
+      "summary": "Anthropic has introduced Claude Conjectures, an initiative using AI agents to generate millions of research leads from genomic and protein data, which were then filtered down to 270 specific conjectures for scientific review. The project includes experimental evidence for four early examples, such as a potential 23rd genetically encoded amino acid found in soil bacteria.",
+      "whyItMatters": "This project highlights how large-scale agentic discovery can generate novel, testable biological hypotheses for wet-lab validation.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Anthropic",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-claude-conjectures/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-17T22:28:22.500691+00:00"
+  "updatedAt": "2026-12-18T05:48:55.210224+00:00"
 }
