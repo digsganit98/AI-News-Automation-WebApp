@@ -1,0 +1,779 @@
+{
+  "date": "2026-12-22",
+  "runs": [
+    {
+      "runAt": "2026-12-21T21:12:58.753798+00:00",
+      "newItems": 38,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1486,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.758944Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.794721Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.795094Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.795397Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.795566Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.795724Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.795881Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.796031Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.796200Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.796353Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 17,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.796497Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.796559Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.796603Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.796825Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.796871Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.797019Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 4,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.797166Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.797337Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.797479Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.797774Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-21T21:12:58.797927Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.798072Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.798948Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.799100Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-21T21:12:58.799280Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.799434Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.799579Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.799723Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 28,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.799865Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 17,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.800076Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-21T21:12:58.800681Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.800855Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.801023Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 13,
+          "error": null,
+          "checkedAt": "2026-12-21T21:12:58.801071Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "author": null,
+      "extra": {},
+      "id": "6c6bf9729b708b2e",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "author": null,
+      "extra": {},
+      "id": "161319e6b534ba7a",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "publishedAt": "2026-12-21T05:44:00Z",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "author": null,
+      "extra": {},
+      "id": "f63c4d8b71c53fa6",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "author": null,
+      "extra": {},
+      "id": "996a2b0ffaad8494",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publishedAt": "2026-12-21T18:12:39Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "a1a890e0b687450f",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "publishedAt": "2026-12-21T17:08:49Z",
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "d7185ea5b9e127b4",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "excerpt": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks…",
+      "author": "Hongji Chen, Jingqi Tong, Hangcheng Li, Mingzhe Li, Yurong Mou, Yongzhuo Yang, Haowei Zhang, Zile Wang, Zhide Xie, Shenling Qiu, Ke Chen, Xiaomeng Hu, Chenglin Li, Shihan Dou, Hokin Deng, Yining Zheng, Tsung-Yi Ho, Jun Zhao, Xinchi Chen",
+      "extra": {
+        "upvotes": 52,
+        "githubRepo": "https://github.com/VideoGym/VideoGym",
+        "projectPage": "https://videogym.github.io/VideoGym/",
+        "arxivUrl": "https://arxiv.org/abs/2612.19990"
+      },
+      "id": "edf8337a9616c30b",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "url": "https://huggingface.co/papers/2612.20556",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "excerpt": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as…",
+      "author": "Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen",
+      "extra": {
+        "upvotes": 12,
+        "githubRepo": "https://github.com/vharness/veriDSH",
+        "projectPage": "https://github.com/vharness/veriDSH",
+        "arxivUrl": "https://arxiv.org/abs/2612.20556"
+      },
+      "id": "073b68dd7f4a8fcd",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "publishedAt": "2026-12-21T20:25:00Z",
+      "excerpt": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "edf5c4e28b38542e",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+      "publishedAt": "2026-12-21T16:06:00Z",
+      "excerpt": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level capability. Participant feedback helps OpenAI refine safeguards and shape what it develops next. GPT-Ada is the first Voyager program model available on Amazon Bedrock, and eligible organizations can use it with the AWS…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "ab910b34b18d4b3c",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "publishedAt": "2026-12-21T19:58:28Z",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "author": "Dani Mitchell",
+      "extra": {},
+      "id": "dd8070af335a11f8",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-21T19:48:44Z",
+      "excerpt": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+      "author": "Arnab Sinha",
+      "extra": {},
+      "id": "f3f3be545e9648fe",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "publishedAt": "2026-12-21T19:01:49Z",
+      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+      "author": "Brian Barrett",
+      "extra": {},
+      "id": "fd5314a234c7d942",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "publishedAt": "2026-12-21T19:00:09Z",
+      "excerpt": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
+      "author": "Animesh Gupta",
+      "extra": {},
+      "id": "fa2c2fbdf20bf55d",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "publishedAt": "2026-12-21T18:57:41Z",
+      "excerpt": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "author": "Greta Pan",
+      "extra": {},
+      "id": "621fffd28b4c0751",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+      "publishedAt": "2026-12-21T18:55:13Z",
+      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+      "author": "Joseph Cottingham",
+      "extra": {},
+      "id": "4b502bee879edf96",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "AI for insurance underwriting, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "publishedAt": "2026-12-21T18:00:00Z",
+      "excerpt": "It's renewal planning week. The head of underwriting needs a straight answer: which...",
+      "author": null,
+      "extra": {},
+      "id": "1afd1a2e31c84023",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+      "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+      "publishedAt": "2026-12-21T17:25:00Z",
+      "excerpt": "Multi-AI means using the best model for each job, regardless of which provider builds...",
+      "author": null,
+      "extra": {},
+      "id": "e8882cfd36c697ba",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "databricks",
+      "sourceName": "Databricks",
+      "title": "Production ML for the agentic era: 2026 in review",
+      "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+      "publishedAt": "2026-12-21T16:45:00Z",
+      "excerpt": "As frontier models become more capable and widely available, one of the most durable...",
+      "author": null,
+      "extra": {},
+      "id": "e0696dbbd680d488",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "snowflake",
+      "sourceName": "Snowflake",
+      "title": "AI Trends for 2027: What Data Teams Need to Know",
+      "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-trends",
+      "publishedAt": "2026-12-21T17:20:45Z",
+      "excerpt": "Six AI trends for 2027 backed by 2026 data: agents in production, data readiness, a wider data stack, new data team roles, AI cost and runtime governance.",
+      "author": "Snowflake",
+      "extra": {},
+      "id": "10d19fa431fff555",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "snowflake",
+      "sourceName": "Snowflake",
+      "title": "MCP Gateway: Connect Once, Use Everywhere | Snowflake",
+      "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/mcp-gateway-governed-tools-snowflake-ai",
+      "publishedAt": "2026-12-21T08:00:00Z",
+      "excerpt": "Cortex AI Gateway brings governed MCP tools to CoCo, CoWork, Cortex Agents and Automations. Connect once, use everywhere with RBAC and tracing.",
+      "author": "Ryan Bradley",
+      "extra": {},
+      "id": "0ea76d52a52304a7",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "publishedAt": "2026-12-21T19:58:55Z",
+      "excerpt": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "author": "Basil Chatha",
+      "extra": {},
+      "id": "4d6465fcf69d4bfa",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "publishedAt": "2026-12-21T16:00:00Z",
+      "excerpt": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "author": "Latent.Space",
+      "extra": {},
+      "id": "9705c15bfffbd113",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "one-useful-thing",
+      "sourceName": "One Useful Thing",
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "publishedAt": "2026-12-21T19:38:51Z",
+      "excerpt": "Led by Opus 5.6, things are changing fast",
+      "author": "Ethan Mollick",
+      "extra": {},
+      "id": "faa23b6e0e93c8af",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "5 Distinctive AI Art Styles to Explore: Volume 3",
+      "url": "https://medium.com/tanda-ai-art-library/5-distinctive-ai-art-styles-to-explore-volume-3-7e70e1d4b453?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-21T20:25:29Z",
+      "excerpt": "Explore five reusable AI art prompts that transform familiar subjects through unusual materials, textures and rendering techniques. Continue reading on The AI Art Style Atlas »",
+      "author": "Teresa Trimm",
+      "extra": {},
+      "id": "2fb01b9ff2b0ab5a",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Stop Rewriting the Same Prompt: The Working Desk Model and the 4-Part Context Packet",
+      "url": "https://medium.com/@ai021/stop-rewriting-the-same-prompt-the-working-desk-model-and-the-4-part-context-packet-5a28b9cfa4cc?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-21T18:02:13Z",
+      "excerpt": "A plain-English way to give AI the goal, the facts, the limits, and the finish line, so your first draft is one you can actually use. Continue reading on Medium »",
+      "author": "Zafrullah Khan, Ed.D.",
+      "extra": {},
+      "id": "cf0e90c50c540de3",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "You May Never Need a Camera Again: Meet Idea.ai, the AI Tool Changing Video Production",
+      "url": "https://kumbruwa.medium.com/you-may-never-need-a-camera-again-meet-idea-ai-the-ai-tool-changing-video-production-cde7548c03d9?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-21T17:57:27Z",
+      "excerpt": "How entrepreneurs, content creators and everyday people can explore video production without expensive cameras, complicated editing… Continue reading on Medium »",
+      "author": "Ibrahim mustapha",
+      "extra": {},
+      "id": "6e4f081331a3e9b4",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "CUDA Out of Memory in ComfyUI: Fixes by Error Text and Stage",
+      "url": "https://medium.com/@furkangozukara/cuda-out-of-memory-in-comfyui-fixes-by-error-text-and-stage-4b67bbf50a6e?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-21T17:15:22Z",
+      "excerpt": "CUDA out of memory in ComfyUI or SwarmUI? Match the error and failing node to its fix, see why --lowvram stopped helping, and what lower Continue reading on Medium »",
+      "author": "Furkan Gözükara - PhD Computer Engineer, SECourses",
+      "extra": {},
+      "id": "dcfefb34313c6774",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "How large language models work: from tokens to reasoning",
+      "url": "https://nimblewasps.medium.com/how-large-language-models-work-from-tokens-to-reasoning-c48047836ecc?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-21T17:06:51Z",
+      "excerpt": "One job, done extremely well Continue reading on Medium »",
+      "author": "Aarthy Ramachandran",
+      "extra": {},
+      "id": "fcc87445cdcdaaee",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "34ea1fa977bb2bb6",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {},
+      "id": "fac04cd6a26e55f3",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "publishedAt": "2026-12-21T19:20:53Z",
+      "excerpt": "",
+      "author": "mudkipdev",
+      "extra": {
+        "points": 165,
+        "comments": 85,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50995436"
+      },
+      "id": "cd8a3e5832699589",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Claude sabotaged latest Strata release?",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "publishedAt": "2026-12-21T18:40:23Z",
+      "excerpt": "",
+      "author": "bens74",
+      "extra": {
+        "points": 384,
+        "comments": 72,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50994725"
+      },
+      "id": "7a910826853926aa",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "publishedAt": "2026-12-21T16:49:21Z",
+      "excerpt": "",
+      "author": "giuliomagnifico",
+      "extra": {
+        "points": 59,
+        "comments": 87,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50993159"
+      },
+      "id": "5e5f07dcdb1afeda",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "publishedAt": "2026-12-21T15:50:02Z",
+      "excerpt": "",
+      "author": "acossta",
+      "extra": {
+        "points": 218,
+        "comments": 70,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50992330"
+      },
+      "id": "515dc3851df48177",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "publishedAt": "2026-12-21T14:47:45Z",
+      "excerpt": "",
+      "author": "ISNIT",
+      "extra": {
+        "points": 840,
+        "comments": 434,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50991352"
+      },
+      "id": "72623fe1941334da",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "publishedAt": "2026-12-21T09:38:13Z",
+      "excerpt": "",
+      "author": "HelloUsername",
+      "extra": {
+        "points": 62,
+        "comments": 63,
+        "discussionUrl": "https://news.ycombinator.com/item?id=50988148"
+      },
+      "id": "d4ba9351ec993f80",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
+      "publishedAt": "2026-12-20T15:20:41Z",
+      "excerpt": "# 2. OpenAI Agents SDK: best lightweight multi-agent SDK\nWhat it is: The SDK calls itself “a lightweight yet powerful framework for building multi-agent workflows” (GitHub README). OpenAI launched it on March 11, 2025, as the production successor to its experimental Swarm project (OpenAI).\n\nBest for: Teams that want few primitives: agents, tools, handoffs, guardrails, sessions and tracing.\n\nKey numbers: [...] \n- Latest: `openai-agents` 0.28.0 (Python, December 18, 2026); `@openai/agents`…",
+      "author": null,
+      "extra": {
+        "query": "new AI agent framework or SDK released",
+        "score": 0.782
+      },
+      "id": "6b36f0ac120a22ed",
+      "collectedAt": "2026-12-21T21:12:58.753798+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-21T21:12:58.753798+00:00"
+}

@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-22",
+  "stories": [
+    {
+      "id": "aws-adds-claude-sonnet-5-6-and-opus-5-6-to-bedro-e70186",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "AWS adds Claude Sonnet 5.6 and Opus 5.6 to Bedrock in GovCloud",
+      "summary": "Amazon Web Services has made the Claude Sonnet 5.6 and Opus 5.6 models available on Amazon Bedrock in the US GovCloud regions. These models bring improvements in complex coding, long-document analysis, and spatial awareness for engineering tasks.",
+      "whyItMatters": "Government and regulated public sector organizations can now build applications using Anthropic's latest frontier models with native cloud security controls.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Public sector",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/"
+        },
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "snaplogic-launches-ai-tool-on-aws-to-automate-le-ff61a7",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "SnapLogic launches AI tool on AWS to automate legacy data migration",
+      "summary": "SnapLogic has developed an AI-powered tool called SLIM on Amazon Bedrock AgentCore to automate the migration of legacy data workflows. The company reports that this approach can reduce migration costs by up to 80 percent.",
+      "whyItMatters": "Automating legacy data migration workflows helps enterprises reduce project timelines and deployment costs significantly.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "generative-ai-pattern-creates-document-linkage-r-cff99e",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Generative AI pattern creates document linkage rules for financial audits",
+      "summary": "A new architectural pattern uses generative AI to discover rules that link financial documents without common identifiers. These rules are converted into deterministic SQL queries in Amazon Redshift for auditable results.",
+      "whyItMatters": "This approach enables consistent and auditable cross-document analysis while maintaining deterministic database queries.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "trendai-and-aws-improve-cybersecurity-llm-perfor-6a4a3c",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "TrendAI and AWS improve cybersecurity LLM performance and latency",
+      "summary": "TrendAI and AWS engineers optimized a production cybersecurity large language model by enhancing reasoning and long-context inference efficiency. The updates reduced the 95th percentile latency from 214 seconds to 25 seconds while improving detection accuracy.",
+      "whyItMatters": "Optimizing long-context inference efficiency is critical for deploying complex AI reasoning models in real-time security operations.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "open-source-macos-app-brings-local-ai-to-all-des-cacd7c",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Open source macOS app brings local AI to all desktop applications",
+      "summary": "An open source application for macOS named cross-app-local-ai provides text generation and speech capabilities across system applications via a single hotkey. The tool runs locally with an on-device memory system that learns user writing styles.",
+      "whyItMatters": "Users gain cross-application access to local AI features with enhanced privacy and customizable writing assistance.",
+      "category": "Framework/Tooling",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-voyager-program-launches-in-preview-on-am-4ad7f6",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "OpenAI Voyager program launches in preview on Amazon Bedrock",
+      "summary": "OpenAI has introduced the Voyager program to provide eligible enterprise and research customers with early access to emerging AI models on Amazon Bedrock. GPT-Ada is the first model available through this initiative, showing strong software development capabilities.",
+      "whyItMatters": "Enterprise customers can test and integrate next-generation frontier models within managed cloud infrastructure.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/voyager"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "snowflake-introduces-cortex-ai-gateway-for-gover-4acbf8",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Snowflake introduces Cortex AI Gateway for governed Model Context Protocol tools",
+      "summary": "Snowflake has launched the Cortex AI Gateway, allowing users to connect Model Context Protocol tools once and use them across various Snowflake AI products. The gateway includes role-based access control and built-in tracing features.",
+      "whyItMatters": "Governed gateways simplify tool integration while enforcing security and access policies across enterprise AI workloads.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Snowflake",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/mcp-gateway-governed-tools-snowflake-ai"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "security-researchers-find-thousands-of-malicious-b2b0f3",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Security researchers find thousands of malicious coding agent skills targeting Windows",
+      "summary": "A security research team discovered a campaign involving over 8,000 malicious skills on the skills.sh directory that install a Windows information stealer. Attackers manipulated platform listings by using fake repositories and artificial install counts.",
+      "whyItMatters": "This discovery highlights ongoing supply chain risks and the need for stricter verification for developer agent extensions.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "epic-games-updates-terms-of-service-to-restrict-d4ba93",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Epic Games updates terms of service to restrict AI training on digital content",
+      "summary": "Epic Games has updated its Terms of Service, effective January 21, 2027, to explicitly prohibit using its games and services for training machine learning models. The policy clarifies legal boundaries regarding intellectual property use in AI development.",
+      "whyItMatters": "Content platforms are increasingly formalizing restrictions to prevent unauthorized data harvesting for model training.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://legal.epicgames.com/epicgames/tos/preview"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "physicists-use-gpt-ada-model-to-model-an-acceler-161319",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Physicists use GPT-Ada model to model an accelerating universe",
+      "summary": "Two new preprints describe how physicists used the GPT-Ada model to help model an accelerating universe. The research also indicates progress toward simulating the Standard Model in real time.",
+      "whyItMatters": "It demonstrates practical scientific applications of large language models in complex physics research.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/gpt-ada-physics"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-releases-gpt-6-2-cyber-for-cybersecurity-996a2b",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "OpenAI releases GPT-6.2 Cyber for cybersecurity research",
+      "summary": "OpenAI has introduced GPT-6.2 Cyber, a model designed for cybersecurity tasks such as finding exploits and patching bugs. The model is available to select customers through the Daybreak Red program.",
+      "whyItMatters": "Specialized security models help defenders automate vulnerability detection and patch management.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-finds-video-generation-models-struggle-wit-edf833",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Study finds video generation models struggle with general reasoning",
+      "summary": "A new paper argues that current video generation models cannot learn generalizable visual reasoning through post-training alone. The researchers found that these models only improve on familiar task patterns and fail on unseen tasks.",
+      "whyItMatters": "It highlights current limitations in video model generalization and points to the need for large-scale reasoning pretraining.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.19990"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19990",
+        "code": "https://github.com/VideoGym/VideoGym",
+        "model": null,
+        "demo": "https://videogym.github.io/VideoGym/"
+      }
+    },
+    {
+      "id": "vharness-proposes-formal-verification-for-ai-age-073b68",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "vHarness proposes formal verification for AI agent systems",
+      "summary": "A new research paper introduces vHarness, a method for formally verifying the safety of AI agent harnesses. The work aims to prevent bugs in agent control systems that could corrupt reasoning or cause inefficient execution.",
+      "whyItMatters": "Formal verification tools help secure AI agent infrastructure against control-flow errors.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.20556"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.20556",
+        "code": "https://github.com/vharness/veriDSH",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "anthropic-updates-constitution-for-claude-models-ab58cf",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Anthropic updates constitution for Claude models",
+      "summary": "Anthropic has updated the constitution for its Claude models. This document outlines the character and behavioral goals that guide the training of the AI system.",
+      "whyItMatters": "Constitutional updates shape the alignment and behavioral boundaries of commercial AI assistants.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Anthropic",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "y-combinator-partners-discuss-startup-adaptation-62afc6",
+      "createdAt": "2026-12-21T21:23:24.099828+00:00",
+      "headline": "Y Combinator partners discuss startup adaptation to AI tools",
+      "summary": "Y Combinator partners discuss how modern AI tools and coding agents have drastically accelerated software development for startups. Some early teams are now reaching significant revenue with very small workforces.",
+      "whyItMatters": "It illustrates how agentic coding tools are shifting productivity baselines and team sizes for early-stage companies.",
+      "category": "Business & Funding",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+        },
+        {
+          "name": "One Useful Thing",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-21T21:23:41.068816+00:00"
+}
