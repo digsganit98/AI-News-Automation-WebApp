@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-21",
+  "stories": [
+    {
+      "id": "anthropic-restricts-claude-from-assisting-with-n-eeec5d",
+      "createdAt": "2026-12-21T11:03:58.101865+00:00",
+      "headline": "Anthropic restricts Claude from assisting with new AI model pretraining",
+      "summary": "Anthropic announced that its next Opus model will block assistance with core pretraining tasks like data processing and model architectures. The company aims to prevent the creation of unsafe or uncontrollable AI systems while allowing work on applications like financial models and fraud prevention.",
+      "whyItMatters": "This policy sets a direct operational precedent for major AI labs restricting frontier model capabilities to prevent autonomous self-improvement risks.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Anthropic",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "mixture-of-loops-transformer-architecture-improv-0701b6",
+      "createdAt": "2026-12-21T11:03:58.101865+00:00",
+      "headline": "Mixture-of-Loops Transformer architecture improves token efficiency and accuracy",
+      "summary": "Researchers introduced the Mixture-of-Loops Transformer, an architecture that uses keys and values as memory to balance the expressivity and efficiency of looped Transformers. In pretraining tests, the U-MoLT variant outperformed the OLMo3 model across various model sizes.",
+      "whyItMatters": "This new architecture demonstrates a viable path toward higher token efficiency and accuracy in foundational model training.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://arxiv.org/abs/2611.34923"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nvidia-labs-releases-noca-open-source-framework-b8cbc8",
+      "createdAt": "2026-12-21T11:03:58.101865+00:00",
+      "headline": "NVIDIA-Labs releases NOCA open-source framework for secure computer-use agents",
+      "summary": "NVIDIA-Labs introduced NOCA, an open-source research framework that separates an AI agent's planning from its execution authority to ensure actions stay within authorized scopes. The system scored 90.8% on the OSWorld 1.0 benchmark.",
+      "whyItMatters": "Separating planning from execution authority provides a practical blueprint for building secure, controllable autonomous computer-use agents.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.29645"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "web2longtraj-pipeline-extracts-long-horizon-agen-1f8e59",
+      "createdAt": "2026-12-21T11:03:58.101865+00:00",
+      "headline": "Web2LongTraj pipeline extracts long-horizon agent trajectories from web data",
+      "summary": "Researchers developed a pipeline called Web2LongTraj to mine natural web corpora for real multi-step problem-solving records. The approach offers a cost-effective alternative to manually engineered environments for obtaining long-horizon agent trajectories.",
+      "whyItMatters": "Scalable extraction of real-world multi-step trajectories helps address the data bottleneck in training capable long-horizon AI agents.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.29491"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.29491",
+        "code": null,
+        "model": null,
+        "demo": "https://attention-is-all-i-need.github.io/Web2LongTraj/"
+      }
+    },
+    {
+      "id": "recursive-task-evolution-generates-new-training-9f7b3b",
+      "createdAt": "2026-12-21T11:03:58.101865+00:00",
+      "headline": "Recursive Task Evolution generates new training tasks using agent performance gaps",
+      "summary": "A new method called Recursive Task Evolution evaluates a terminal agent's performance on existing tasks to construct more complex new ones. This learner-guided approach helps expand the set of executable tasks available for training AI agents.",
+      "whyItMatters": "Automated task generation helps training pipelines continuously scale difficulty without relying purely on manual task design.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.10994"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.10994",
+        "code": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+        "model": null,
+        "demo": "https://recursive-task-evolution.github.io/"
+      }
+    },
+    {
+      "id": "twinenv-bench-evaluates-software-agents-in-heter-c354fc",
+      "createdAt": "2026-12-21T11:03:58.101865+00:00",
+      "headline": "TwinEnv-Bench evaluates software agents in heterogeneous environments",
+      "summary": "TwinEnv-Bench is a new benchmark that tests software and terminal agents in non-uniform environments rather than permissive containers. It uses counterfactual evaluation to test whether models can adapt to different host conditions.",
+      "whyItMatters": "Testing agents in heterogeneous environments bridges the gap between controlled training setups and unpredictable real-world inference conditions.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.28863"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.28863",
+        "code": "https://github.com/TraceLite-AI/TwinEnv-Bench",
+        "model": null,
+        "demo": "https://tracelite.ai/twinenv-bench"
+      }
+    },
+    {
+      "id": "anthropic-completes-initial-public-offering-and-9afed0",
+      "createdAt": "2026-12-21T11:03:58.101865+00:00",
+      "headline": "Anthropic completes initial public offering and private placement",
+      "summary": "Anthropic closed its initial public offering and a concurrent private placement, raising a combined total of approximately $119.5 billion in gross proceeds. Its Class A common stock is now trading on the Nasdaq under the symbol ANT.",
+      "whyItMatters": "This major public offering and capital raise represents a significant financial milestone for a leading foundational AI lab.",
+      "category": "Business & Funding",
+      "importance": 5,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/ipo-close"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-21T11:04:13.069280+00:00"
+}
