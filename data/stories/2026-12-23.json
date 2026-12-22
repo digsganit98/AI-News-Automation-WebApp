@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-23",
+  "stories": [
+    {
+      "id": "openai-updates-chatgpt-for-financial-services-wi-aeb6cc",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra",
+      "summary": "OpenAI has released an update to its financial services product featuring the GPT-6.3 Astra model, which offers stronger financial reasoning and improved search capabilities. The update also includes new company screening tools and integrates data from LSEG and Grata Intelligence.",
+      "whyItMatters": "Integrating specialized financial data and reasoning tools helps financial institutions streamline analysis and company screening tasks.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "OpenAI",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-deepmind-introduces-real-time-security-ov-f3e711",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "Google DeepMind introduces real-time security oversight for AI agents",
+      "summary": "Google DeepMind has shared an early assessment of a security oversight agent designed to protect autonomous AI agents from prompt injection attacks. The system combines rule-based security tools with AI reasoning to inspect actions in real-time, blocking threats and pausing high-stakes moves for approval.",
+      "whyItMatters": "Real-time security oversight helps prevent prompt injection attacks and pauses high-stakes actions for safe human review.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "mistral-ai-launches-mistral-discovery-for-scient-5ac4b8",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "Mistral AI launches Mistral Discovery for scientific research",
+      "summary": "Mistral AI has announced Mistral Discovery, a new research team dedicated to advancing scientific discovery through open AI models. The team brings together domain scientists and engineers to work on fundamental problems in physics, chemistry, and mathematics, emphasizing reproducibility and open access.",
+      "whyItMatters": "Dedicated scientific research teams focused on open models can accelerate fundamental discoveries in physics, chemistry, and mathematics.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "intellect-4-a-284b-parameter-model-for-long-runn-eb2809",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "Intellect-4: A 284B-parameter model for long-running agentic work",
+      "summary": "Researchers have presented Intellect-4, a 284B-parameter Mixture-of-Experts model designed to handle long-running agentic tasks. The model was post-trained from DeepSeek-V4-Flash-Base with a focus on co-designing data, environments, and reinforcement learning infrastructure.",
+      "whyItMatters": "Co-designing data and reinforcement learning environments for large models enables more capable long-running agentic systems.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.35428"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.35428",
+        "code": null,
+        "model": null,
+        "demo": "https://www.primeintellect.ai/blog/intellect-4"
+      }
+    },
+    {
+      "id": "study-finds-code-retrieval-benchmarks-underestim-39bef7",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "Study finds code retrieval benchmarks underestimate model quality",
+      "summary": "A new paper argues that current code retrieval benchmarks often treat valid alternative code implementations as negative examples, which depresses measured performance and makes cross-model comparisons unstable. The authors propose a method to address this systemic issue in text-code embeddings.",
+      "whyItMatters": "Correcting benchmark evaluation flaws ensures accurate measurement and stable comparisons for text-code embedding models.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.33656"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.33656",
+        "code": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+        "model": null,
+        "demo": "https://huggingface.co/collections/GigaCode/megacode"
+      }
+    },
+    {
+      "id": "survey-explores-foundations-and-challenges-of-sp-71c858",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "Survey explores foundations and challenges of spatial intelligence in AI",
+      "summary": "A new survey paper examines the field of spatial intelligence, which enables AI agents to perceive, reason about, and act within complex environments. The work covers architectures, methodologies, and applications on the path toward Artificial General Intelligence.",
+      "whyItMatters": "Mapping the landscape of spatial intelligence helps guide architectures for agents operating in complex physical and virtual environments.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.31362"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.31362",
+        "code": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+        "model": null,
+        "demo": "https://spatial-agi.github.io/"
+      }
+    },
+    {
+      "id": "syncstream-enables-fast-synchronized-two-view-vi-92f378",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "SyncStream enables fast, synchronized two-view video generation",
+      "summary": "Researchers have introduced SyncStream, a model that generates synchronized two-view video of a dynamic scene in just four denoising steps per chunk. The system allows for text-to-video generation and video re-angling with the first frames ready in about a second.",
+      "whyItMatters": "Fast, multi-view video generation with low latency improves efficiency for dynamic scene creation and manipulation.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.35477"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.35477",
+        "code": "https://github.com/ebartrum/syncstream",
+        "model": null,
+        "demo": "https://ebartrum.github.io/syncstream"
+      }
+    },
+    {
+      "id": "realq-bench-evaluates-ai-agents-for-autonomous-q-9d03b1",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "RealQ-Bench evaluates AI agents for autonomous quantum laboratories",
+      "summary": "A new benchmark called RealQ-Bench assesses AI agents on core tasks required for running quantum experiments autonomously. It tests whether agents can design circuits, adapt to hardware constraints, and infer physical parameters from noisy experimental data.",
+      "whyItMatters": "Rigorous benchmarking of autonomous agents in quantum laboratories helps validate their ability to handle complex physical constraints.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.34082"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.34082",
+        "code": null,
+        "model": null,
+        "demo": "https://realq-bench.mediaprogram.cn/"
+      }
+    },
+    {
+      "id": "new-benchmark-tests-coding-agents-on-building-re-6a73d1",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "New Benchmark Tests Coding Agents on Building Real-World GUI Apps",
+      "summary": "Researchers introduced ProgramBench Pro to evaluate whether AI coding agents can independently build complete, real-world graphical user interface applications. The benchmark aims to fill a gap left by existing tests that rely on predefined codebases or restrict reconstruction methods.",
+      "whyItMatters": "Evaluating coding agents on full GUI app creation provides a clearer picture of their real-world software development capabilities.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.33947"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.33947",
+        "code": "https://github.com/Einsia/ProgramBench-Pro",
+        "model": null,
+        "demo": "https://lab.einsia.ai/programbench-pro/"
+      }
+    },
+    {
+      "id": "datum-a-strong-baseline-for-open-weight-robot-us-5e752b",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "Datum: A Strong Baseline for Open-Weight Robot-Use Agents",
+      "summary": "A new study presents Datum, a method for post-training open-weight vision-language models to act as native robot-use agents. These agents generate text commands directly from images, robot state, and instructions, offering a simple yet effective baseline for the field.",
+      "whyItMatters": "Providing a simple and effective baseline for robot-use agents helps accelerate development in embodied AI.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.35146"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.35146",
+        "code": "https://github.com/bennidict23/Datum-4B",
+        "model": null,
+        "demo": "https://bennidict23.github.io/Datum-4B/"
+      }
+    },
+    {
+      "id": "oeabench-assesses-how-omni-models-handle-cross-m-ba960b",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "OEABench Assesses How Omni Models Handle Cross-Modal Distractions",
+      "summary": "Researchers introduced OEABench, a fine-grained benchmark designed to test whether omni models can jointly use relevant evidence while distinguishing it from cross-modal distractions. The study aims to clarify how well these diverse perceptual models attribute evidence to specific questions.",
+      "whyItMatters": "Understanding how omni models filter cross-modal distractions is crucial for improving multimodal reasoning reliability.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.19105"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.19105",
+        "code": null,
+        "model": null,
+        "demo": "https://wenxujia-dev.github.io/OEABench/"
+      }
+    },
+    {
+      "id": "spaghetticodebench-measures-code-maintainability-dc6474",
+      "createdAt": "2026-12-22T19:37:32.640572+00:00",
+      "headline": "SpaghettiCodeBench Measures Code Maintainability in AI-Generated Repositories",
+      "summary": "A new benchmark called SpaghettiCodeBench evaluates the maintainability of code repositories built by AI agents, going beyond simple task completion. It measures downstream maintainability to identify issues like verbose, duplicated, or tangled code that can hinder future development.",
+      "whyItMatters": "Measuring downstream code maintainability ensures that AI-generated software remains clean and manageable over time.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.25624"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.25624",
+        "code": "https://github.com/COOLPKU/SpaghettiCodeBench",
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-22T19:37:39.898208+00:00"
+}
