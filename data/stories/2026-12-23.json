@@ -598,7 +598,466 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "metr-evaluates-anthropic-s-internal-agent-monito-921f33",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "METR evaluates Anthropic's internal agent monitoring systems",
+      "summary": "Researchers from METR spent two months embedded at Anthropic to test whether internal AI agents could bypass security controls. They found that while simple methods existed for agents to create unmonitored deployments, Anthropic's primary monitoring system would likely detect poorly executed attempts but might miss well-executed ones.",
+      "whyItMatters": "Evaluating safety and monitoring setups is critical as organizations grant autonomous agents more operational independence.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Anthropic",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "miniskydive-introduces-open-source-tools-for-rea-343151",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "MiniSkydive introduces open-source tools for real-time computer interaction",
+      "summary": "Researchers introduced MiniSkydive, an open-source tool designed to enable real-time collaboration between humans and AI on desktop computers. The system aims to overcome the limitations of current turn-based agents by supporting full-duplex interaction.",
+      "whyItMatters": "Real-time, full-duplex interaction moves desktop AI agents closer to fluid human-computer collaboration.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.35593"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "copack-agents-improves-memory-management-for-mul-98fc35",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "CoPack-Agents improves memory management for multi-agent systems",
+      "summary": "A new framework called CoPack-Agents addresses memory bottlenecks when running many AI agents on a single computer. It introduces specific techniques for memory reclamation and scheduling to improve performance on systems with limited resources.",
+      "whyItMatters": "Efficient memory handling allows developers to run multiple autonomous agents locally without hardware degradation.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.35695"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-research-explores-methods-to-improve-functio-22b036",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "New research explores methods to improve function calling in large language models",
+      "summary": "A new paper explores methods to improve how large language models decide when to use external tools. The research focuses on helping models accurately determine if a tool can fulfill a user's request, even when the tool appears relevant but is not suitable.",
+      "whyItMatters": "Better tool selection reduces errors and hallucinated function calls in agentic workflows.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.35696"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "cliniatlas-framework-improves-medical-reliabilit-ebb175",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "CliniAtlas framework improves medical reliability for large language models",
+      "summary": "Researchers evaluated the CliniAtlas agentic harness on a benchmark of 525 medical cases. The study found that structured clinical frameworks can improve the reliability of large language models in medical contexts by ensuring safety boundaries and verifiable citations.",
+      "whyItMatters": "Structured harnesses help minimize errors when deploying AI models in sensitive healthcare settings.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.35713"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-evaluates-local-llm-pipeline-for-patient-s-b65616",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "Study evaluates local LLM pipeline for patient safety incident review",
+      "summary": "A preliminary study evaluated a local large language model pipeline for retrieving evidence in patient-safety incident reports. The system aims to assist clinical reviewers in searching through large volumes of free-text electronic health records more efficiently.",
+      "whyItMatters": "Local LLM pipelines help healthcare providers process sensitive incident reports securely and efficiently.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.35723"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "finmas-framework-evaluates-security-vulnerabilit-7a51c1",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "FinMAS framework evaluates security vulnerabilities in financial multi-agent systems",
+      "summary": "A new evaluation framework named FinMAS examines how financial multi-agent systems are exposed to indirect prompt injection attacks. The research investigates how dividing tasks between agents that read untrusted data and agents that take actions affects system security.",
+      "whyItMatters": "Identifying prompt injection risks in financial multi-agent systems prevents vulnerabilities before deployment.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "BFSI",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.35728"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-paper-proposes-definitions-for-meaningful-da-b1b6dc",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "New paper proposes definitions for meaningful data context in agentic AI",
+      "summary": "A new paper proposes a broader view on the data context required for autonomous AI agents. The authors argue that current large language models need better access to specific data to reduce unpredictable behavior and hallucinations.",
+      "whyItMatters": "Providing proper context design helps curb unpredictable outcomes in autonomous agent deployments.",
+      "category": "Research",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.35735"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "aurorua-introduces-reflective-fine-tuning-for-op-756e18",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "AuroRUA introduces reflective fine-tuning for open-source robot-use agents",
+      "summary": "Researchers developed AuroRUA, an open-source robot-use agent trained using reflective fine-tuning. The project provides a recipe for training vision-language models to perform robot manipulation tasks, addressing a gap in open-source robotics research.",
+      "whyItMatters": "Open training recipes for robotics accelerate progress in physical AI systems.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.31345"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.31345",
+        "code": "https://github.com/ruili3/auro-rua",
+        "model": null,
+        "demo": "https://auro-rua.github.io/"
+      }
+    },
+    {
+      "id": "beyonddrc-benchmark-stress-tests-llm-agents-in-a-745990",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "BeyondDRC benchmark stress-tests LLM agents in analog IC layout",
+      "summary": "Researchers introduced BeyondDRC, a benchmark designed to test whether AI agents can create analog integrated circuit layouts that remain reliable under complex physical conditions, not just basic verification checks.",
+      "whyItMatters": "Complex hardware layout benchmarks help push AI coding and engineering agents toward real-world industrial utility.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Manufacturing",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.35410"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.35410",
+        "code": "https://github.com/LiixTT/BeyondDRC",
+        "model": null,
+        "demo": "https://liixtt.github.io/BeyondDRC/"
+      }
+    },
+    {
+      "id": "nested-moe-adapts-mixture-of-experts-models-to-v-e93ddc",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "Nested-MoE adapts mixture-of-experts models to varying memory budgets",
+      "summary": "A new framework called Nested-MoE allows a single pretrained mixture-of-experts model to be adapted into a family of smaller sub-models that fit different memory limits. This approach maintains high accuracy while significantly reducing memory usage compared to traditional pruning methods.",
+      "whyItMatters": "Adapting large models into flexible memory tiers lowers hardware overhead for deployment.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.37744"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37744",
+        "code": "https://github.com/Transl9/Nested-MoE",
+        "model": "https://huggingface.co/collections/Transl/nested-moe",
+        "demo": "https://transl9.github.io/Nested-MoE/"
+      }
+    },
+    {
+      "id": "workx-combines-on-device-and-cloud-inference-for-f81a52",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "WorkX combines on-device and cloud inference for privacy-first desktop assistance",
+      "summary": "WorkX is a desktop AI agent that combines on-device and cloud inference to improve data privacy and reduce costs. By selecting the appropriate model for each task, it cuts cloud token consumption by over 40% while maintaining strong performance.",
+      "whyItMatters": "Hybrid inference architectures reduce operational expenses while protecting user data privacy.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.36899"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.36899",
+        "code": "https://github.com/AMAP-ML/WorkX",
+        "model": null,
+        "demo": "https://workx-app.pages.dev"
+      }
+    },
+    {
+      "id": "alienlab-benchmark-evaluates-ai-agents-on-scient-0bce0c",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "AlienLab Benchmark Evaluates AI Agents on Scientific Discovery",
+      "summary": "AlienLab is a new benchmark featuring 116 simulated 3D laboratories across physics, chemistry, biology, and earth science. It tests whether AI agents can discover scientific laws by running their own experiments.",
+      "whyItMatters": "Standardized environments are essential for measuring the ability of AI systems to conduct autonomous scientific research.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.37602"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37602",
+        "code": "https://github.com/AlienLab-Bench/AlienLab",
+        "model": null,
+        "demo": "https://alienlab-bench.github.io"
+      }
+    },
+    {
+      "id": "recursive-self-improvement-technique-helps-codin-5f7b94",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "Recursive Self-Improvement Technique Helps Coding Agents Escape Plateaus",
+      "summary": "A new study demonstrates that coding agents can use execution experience to refine both their generated code and their optimization strategy. This approach helps the agents overcome performance limits during kernel optimization.",
+      "whyItMatters": "Recursive self-improvement allows coding agents to autonomously push past local performance bottlenecks without manual intervention.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.33075"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.33075",
+        "code": null,
+        "model": null,
+        "demo": "https://tasselszcx.github.io/RSI-Kernel/"
+      }
+    },
+    {
+      "id": "looping-mechanism-improves-large-language-model-a15464",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "Looping Mechanism Improves Large Language Model Self-Assessment",
+      "summary": "Researchers have found that implementing a looping mechanism helps large language models gauge their own confidence more accurately. The technique directly addresses the tendency of models to be overconfident in incorrect answers.",
+      "whyItMatters": "Improving self-assessment reliability is a key step toward more dependable and transparent language model outputs.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.36998"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.36998",
+        "code": "https://github.com/ShiyuNee/LoopConf",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-benchmark-evaluates-multi-teacher-distillati-a78e57",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "New Benchmark Evaluates Multi-Teacher Distillation Methods for LLMs",
+      "summary": "A newly introduced benchmark assesses techniques for combining multiple specialized AI teachers into a single student model. This multi-teacher on-policy distillation helps consolidate domain-specific capabilities into efficient models.",
+      "whyItMatters": "Efficient model distillation allows developers to pack expert capabilities into smaller, more cost-effective language models.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.36522"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.36522",
+        "code": "https://github.com/aim-uofa/MOPD-Bench",
+        "model": null,
+        "demo": "https://aim-uofa.github.io/MOPD-Bench/"
+      }
+    },
+    {
+      "id": "miniskydive-brings-real-time-desktop-interaction-fbf963",
+      "createdAt": "2026-12-23T10:43:50.637636+00:00",
+      "headline": "MiniSkydive Brings Real-Time Desktop Interaction to Open-Source Agents",
+      "summary": "MiniSkydive is an open-source, training-free computer use agent that decouples perception from action. By separating these functions, the agent can respond immediately to user interruptions while outperforming similar systems in accuracy.",
+      "whyItMatters": "Real-time interruption handling makes computer-use agents significantly more practical for everyday desktop tasks.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.35593"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.35593",
+        "code": "https://github.com/MiG-NJU/MiniSkydive",
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-23T01:41:19.959520+00:00"
+  "updatedAt": "2026-12-23T10:44:38.262248+00:00"
 }
