@@ -193,7 +193,169 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "amazon-bedrock-agentcore-adds-support-for-third-63d651",
+      "createdAt": "2026-12-24T01:44:28.762070+00:00",
+      "headline": "Amazon Bedrock AgentCore adds support for third-party guardrails",
+      "summary": "Amazon Bedrock AgentCore now allows users to apply security checks from external providers to agent prompts, model responses, and tool interactions. The system makes the final allow or deny decision outside of the agent's code.",
+      "whyItMatters": "External guardrail integration strengthens security controls for enterprise AI agents by decoupling validation logic from agent code.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "anthropic-claude-fable-5-2-and-mythos-5-2-availa-394981",
+      "createdAt": "2026-12-24T01:44:28.762070+00:00",
+      "headline": "Anthropic Claude Fable 5.2 and Mythos 5.2 available on Amazon Bedrock with EU inference",
+      "summary": "Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with geographic cross-Region inference limited to Europe. This allows customers with European data residency requirements to keep their inference within EU regions.",
+      "whyItMatters": "EU inference support helps organizations meet strict regional data residency and compliance regulations when using frontier models.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-finds-situational-context-improves-llm-dec-17b44d",
+      "createdAt": "2026-12-24T01:44:28.762070+00:00",
+      "headline": "Study finds situational context improves LLM decision quality more than prompting techniques",
+      "summary": "A new experiment involving three frontier large language models shows that adding specific details about a decision scenario improves recommendation quality more than using advanced prompting methods like chain-of-thought. The research indicates that providing the model with relevant background information is more effective than changing how the question is asked.",
+      "whyItMatters": "The findings help developers optimize LLM performance by prioritizing rich background data over complex prompt engineering strategies.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.36623"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.36623",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "rua-arena-benchmark-evaluates-robot-agent-self-l-e7fc47",
+      "createdAt": "2026-12-24T01:44:28.762070+00:00",
+      "headline": "RUA-Arena benchmark evaluates robot agent self-learning capabilities",
+      "summary": "Researchers introduced RUA-Arena, a new testing framework for robot-use agents that measures how well different software systems help robots learn from physical trial and error. The results show that self-improvement works well for powerful base models but has limited impact on weaker ones.",
+      "whyItMatters": "Standardized benchmarks for robot self-learning help isolate the factors that enable physical agents to improve autonomously.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.37516"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37516",
+        "code": "https://github.com/xwzhang221/RUA-Arena",
+        "model": null,
+        "demo": "https://xwzhang221.github.io/RUA-Arena/"
+      }
+    },
+    {
+      "id": "glm-5-4-trending-on-hugging-face-for-text-genera-8d83c6",
+      "createdAt": "2026-12-24T01:44:28.762070+00:00",
+      "headline": "GLM-5.4 trending on Hugging Face for text generation tasks",
+      "summary": "The zai-org/GLM-5.4 model is currently trending on Hugging Face, where users can access it for text generation and other tasks. The platform provides instructions for running the model using managed compute services or local libraries.",
+      "whyItMatters": "Monitoring trending open models highlights active community adoption and the availability of new weights for custom deployments.",
+      "category": "New Model Release",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Trending Models",
+          "url": "https://huggingface.co/zai-org/GLM-5.4"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": "https://huggingface.co/zai-org/GLM-5.4",
+        "demo": null
+      }
+    },
+    {
+      "id": "model-context-protocol-reaches-second-year-with-03425c",
+      "createdAt": "2026-12-24T01:44:28.762070+00:00",
+      "headline": "Model Context Protocol reaches second year with Swift and Ruby SDK milestones",
+      "summary": "The Model Context Protocol reached its second year with billions of downloads and new stable extensions. The Swift and Ruby SDKs attained Tier 1 status with full specification support and high conformance rates.",
+      "whyItMatters": "Broader SDK maturity expands the reach of contextual tooling across different programming ecosystems.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://releases.sh/modelcontextprotocol/mcp-blog"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-23T19:20:32.290600+00:00"
+  "updatedAt": "2026-12-24T01:44:38.833034+00:00"
 }
