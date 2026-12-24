@@ -355,7 +355,740 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "nvidia-releases-nemotron-dory-2-0-4b-open-model-de4fc5",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Nvidia Releases Nemotron Dory 2.0 4B Open Model",
+      "summary": "Nvidia has launched Nemotron Dory 2.0, a 4 billion parameter model designed for local deployment using tools like llama.cpp and vLLM. The compact model offers competitive performance relative to significantly larger systems.",
+      "whyItMatters": "Efficient small models make it easier for developers to run advanced capabilities locally without heavy cloud infrastructure.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "demo": null
+      }
+    },
+    {
+      "id": "new-benchmark-tests-ai-agents-on-live-production-bb9c75",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "New Benchmark Tests AI Agents on Live Production Systems",
+      "summary": "Researchers have introduced the Production Engineering Benchmark to evaluate AI agents on live production systems instead of frozen environments. This approach aims to test agents under authentic engineering work conditions.",
+      "whyItMatters": "Evaluating agents in live environments provides a more accurate measure of their reliability and readiness for real-world deployment.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.37838"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37838",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-maps-safety-evidence-across-llm-developmen-c78755",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Study Maps Safety Evidence Across LLM Development Stages",
+      "summary": "A new paper analyzes how behavioral safety evidence for large language models changes as models undergo fine-tuning, distillation, and deployment. The findings highlight the importance of continuous safety tracking throughout a model's entire lifecycle.",
+      "whyItMatters": "Tracking safety claims across all development stages ensures that models do not lose critical safeguards during post-training modifications.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.37840"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37840",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "researchers-evaluate-language-adherence-in-open-240cf8",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Researchers Evaluate Language Adherence in Open-Weight LLMs for Indic Languages",
+      "summary": "A study evaluated five open-weight large language models on their ability to follow instructions across six Indic languages. The assessment measured both task completion and overall linguistic quality.",
+      "whyItMatters": "Assessing multi-language performance helps identify capability gaps and guides improvements for under-represented languages in open-source AI.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.37846"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37846",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-research-exposes-reasoning-gaps-in-llms-on-n-a3735a",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "New Research Exposes Reasoning Gaps in LLMs on Naturalistic Problems",
+      "summary": "While large language models perform well on formal math benchmarks, a new study demonstrates they struggle with multi-constraint logic problems framed as natural language word problems. The research identifies specific reasoning gaps when logic is grounded in everyday text.",
+      "whyItMatters": "Understanding these reasoning gaps is essential for building AI systems that can reliably handle everyday problem-solving tasks.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.37882"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37882",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "hausapref-dataset-released-to-improve-llm-alignm-1b4229",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "HausaPref Dataset Released to Improve LLM Alignment for Hausa",
+      "summary": "Researchers have released HausaPref, a pilot preference dataset containing everyday prompts and paired responses across eight categories. The dataset is designed to improve the alignment of large language models with the Hausa language.",
+      "whyItMatters": "Targeted preference datasets help bridge the resource gap for regional languages and improve localized model outputs.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.37883"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37883",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "audit-finds-better-detectors-do-not-always-impro-90af75",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Audit Finds Better Detectors Do Not Always Improve AI Verification",
+      "summary": "A measurement audit of agentic verification systems reveals that employing a higher-scoring sentence selector does not necessarily reduce total verification loss. The results indicate that effective assertion judgment involves more than just utilizing superior detectors.",
+      "whyItMatters": "This insight helps developers optimize verification pipelines by focusing on holistic system design rather than isolated component upgrades.",
+      "category": "Methodology",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.37895"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37895",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-diagnostics-measure-how-llms-handle-conflict-a45748",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "New Diagnostics Measure How LLMs Handle Conflicting Meanings",
+      "summary": "Researchers developed coordinate-free hidden-state diagnostics to observe how language models override familiar concepts when following local conventions. The study explores scenarios where misleading context alters prompt interpretation, such as a navigation assistant ignoring safety instructions.",
+      "whyItMatters": "Better interpretability tools help developers understand how models process contradictory instructions and maintain reliable behavior.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.37899"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37899",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-reveals-importance-of-reveal-policies-in-d-2ee786",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Study Reveals Importance of Reveal Policies in Diffusion Language Models",
+      "summary": "A new paper highlights that the strategy for determining which token to reveal next is a crucial element of the decoder specification in masked diffusion language models. The research shows that different reveal policies yield distinct results even with identical conditional predictions.",
+      "whyItMatters": "Refining decoder specifications helps improve the generative performance and output stability of diffusion-based language models.",
+      "category": "Research",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.37904"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37904",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "websitebench-evaluates-ai-agents-on-full-stack-w-bafb9f",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "WebsiteBench Evaluates AI Agents on Full-Stack Website Reconstruction",
+      "summary": "Researchers introduced WebsiteBench, a benchmark featuring 70 expert-reviewed websites to test whether AI agents can recreate full-stack applications via browser exploration. Agents are given a set time frame to build an offline replica that matches the reference appearance.",
+      "whyItMatters": "This benchmark provides a structured way to evaluate the capability of autonomous agents to perform complex, multi-step web development tasks.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.39766"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.39766",
+        "code": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+        "model": null,
+        "demo": "https://website-bench.com/"
+      }
+    },
+    {
+      "id": "research-proposes-method-to-reduce-catastrophic-5653ce",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Research Proposes Method to Reduce Catastrophic Forgetting in Multimodal Models",
+      "summary": "Multimodal large language models often experience catastrophic forgetting when trained sequentially on multiple tasks. Researchers analyzed diagonal Fisher information to show that concentrated gradients amplify this forgetting, and they proposed a dominant-direction projection method to mitigate it.",
+      "whyItMatters": "Mitigating catastrophic forgetting allows multimodal models to learn new tasks continuously without degrading their past knowledge.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.32044"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.32044",
+        "code": "https://github.com/AMAP-ML/DiGPro",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "embodigrade-benchmark-evaluates-embodied-general-1e37d7",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "EmbodiGrade Benchmark Evaluates Embodied Generalization Across Controlled Dimensions",
+      "summary": "A new benchmark called EmbodiGrade decomposes embodied generalization into 10 controlled dimensions. The framework evaluates foundation models without requiring task-specific fine-tuning that might obscure true real-world capabilities.",
+      "whyItMatters": "Standardized evaluation frameworks help researchers measure the genuine generalization limits of embodied AI models.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.34004"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.34004",
+        "code": "https://github.com/meituan-longcat/EmbodiGrade",
+        "model": null,
+        "demo": "https://meituan-longcat.github.io/EmbodiGrade/"
+      }
+    },
+    {
+      "id": "see2work-benchmark-evaluates-visual-workspace-ag-62e193",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "See2Work benchmark evaluates visual workspace agents",
+      "summary": "See2Work is a new benchmark designed to evaluate working agents in realistic visual workspaces. It tests whether agents can reconcile multiple materials, carry decisions across different stages, and produce structured outputs for real-world tasks.",
+      "whyItMatters": "Standardized benchmarks for visual workspaces help developers measure how well agents manage multi-step visual workflows.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.39200"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.39200",
+        "code": "https://github.com/CostaliyA/See2Work",
+        "model": null,
+        "demo": "https://see2work.github.io/"
+      }
+    },
+    {
+      "id": "jevbot-uses-vision-language-models-for-efficient-7672bf",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "JevBot uses vision-language models for efficient robot control",
+      "summary": "JevBot introduces an efficient approach for robot-use agents where vision-language models observe camera images to decide the next move quickly. This addresses the high latency issues of previous models that require thousands of reasoning tokens before every action.",
+      "whyItMatters": "Reducing token latency helps vision-based robotic agents operate with faster response times in physical environments.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.38446"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.38446",
+        "code": "https://github.com/AIGeeksGroup/JevBot",
+        "model": null,
+        "demo": "https://aigeeksgroup.github.io/JevBot/"
+      }
+    },
+    {
+      "id": "research-explores-program-based-memory-for-langu-d776b1",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Research explores program-based memory for language model agents",
+      "summary": "This research explores a new memory framework for language model agents where past experiences are executed as programs rather than just supplied as retrieved context for the model to interpret. This approach shifts how agents handle past information.",
+      "whyItMatters": "Executing past experiences as code could improve how agents manage and recall long-term interaction histories.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.38570"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.38570",
+        "code": "https://github.com/MemoryAsProgram/MemAP-code",
+        "model": null,
+        "demo": "https://haorentang.github.io/MemAP/"
+      }
+    },
+    {
+      "id": "method-scales-test-time-computation-for-flow-bas-2018b9",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Method scales test-time computation for flow-based robot policies",
+      "summary": "Researchers developed a method to scale test-time computation within a single forward pass for flow-based robot policies. This overcomes the iterative denoising bottleneck and improves closed-loop responsiveness without sacrificing quality.",
+      "whyItMatters": "Single-pass action generation improves closed-loop responsiveness for robots requiring fast physical control.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.37079"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37079",
+        "code": "https://github.com/ky-ji/OneFlow",
+        "model": null,
+        "demo": "https://ky-ji.github.io/oneflow/"
+      }
+    },
+    {
+      "id": "zpressor-introduces-adaptive-compression-for-nov-92a6fd",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "ZPressor++ introduces adaptive compression for novel view synthesis",
+      "summary": "ZPressor++ presents an adaptive compression approach for feed-forward novel view synthesis to handle the performance degradation that typically occurs as view density grows. The technique maintains rendering quality under dense configurations.",
+      "whyItMatters": "Adaptive compression prevents quality drops in visual rendering models as data complexity increases.",
+      "category": "Research",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.38455"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.38455",
+        "code": "https://github.com/ziplab/ZPressor",
+        "model": null,
+        "demo": "https://lhmd.top/zpressorpp/"
+      }
+    },
+    {
+      "id": "agent-venus-mixture-of-experts-agents-balance-sa-354f14",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Agent-Venus mixture-of-experts agents balance safety and utility",
+      "summary": "Researchers introduce Agent-Venus, a family of Mixture-of-Experts AI agents designed to handle long-horizon tasks while improving both execution safety and content moderation. The models use a recursive self-improvement training loop and post-tuning strategies to maintain high task utility while reducing safety over-refusals.",
+      "whyItMatters": "Balancing long-horizon task execution with calibrated safety moderation remains a key challenge for mixture-of-experts agent designs.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.39625"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.39625",
+        "code": "https://github.com/inclusionAI/Agent-Venus",
+        "model": null,
+        "demo": "https://www.inclusion-ai.org/Agent-Venus/"
+      }
+    },
+    {
+      "id": "worldrua-enables-zero-shot-robot-control-using-b-e8a10b",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "WorldRUA enables zero-shot robot control using built-in world models",
+      "summary": "WorldRUA enables off-the-shelf language model agents to operate robots through software without requiring specific robot training data. The approach provides a virtual environment and testing framework to support safer robot control.",
+      "whyItMatters": "Enabling language models to control robots without domain-specific training data lowers the barrier for robotic automation.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.38306"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.38306",
+        "code": "https://github.com/WURO-AI/WorldRUA",
+        "model": null,
+        "demo": "https://wuro-ai.github.io/WorldRUA/"
+      }
+    },
+    {
+      "id": "pareto-policy-optimization-balances-quality-and-6cb1e6",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Pareto policy optimization balances quality and latency in simultaneous translation",
+      "summary": "This research addresses the challenge of balancing translation quality and latency in simultaneous machine translation systems. The proposed method optimizes conflicting reading and writing decisions through Pareto policy optimization.",
+      "whyItMatters": "Optimizing trade-offs between translation delay and accuracy is essential for real-time multilingual communication tools.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.36232"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.36232",
+        "code": "https://github.com/netease-youdao/Confucius4-T3PO",
+        "model": null,
+        "demo": "https://github.com/netease-youdao/Confucius4-T3PO"
+      }
+    },
+    {
+      "id": "touch-aoe-unifies-tactile-and-geometric-modeling-0760f4",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Touch-AoE unifies tactile and geometric modeling for hand manipulation",
+      "summary": "Touch-AoE unifies measured geometry and touch data to help robots learn dexterous hand manipulation from egocentric video. The framework provides supervision for hand-object approaches, contact onsets, and tactile responses.",
+      "whyItMatters": "Combining touch data with visual egocentric video helps robots learn complex physical interaction skills.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.37032"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37032",
+        "code": "https://github.com/ant-research/Touch-AoE",
+        "model": null,
+        "demo": "https://ant-research.github.io/Touch-AoE/"
+      }
+    },
+    {
+      "id": "memorax-w1-introduces-dedicated-memory-writers-f-cfc614",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "MemoraX W1 introduces dedicated memory writers for long-term agents",
+      "summary": "MemoraX-Text-Writer-1.0 is a family of memory-writing models designed to help long-term AI agents extract and organize interaction history into structured, traceable memories. The models use a two-stage training approach to improve structural consistency while reducing serialized token costs.",
+      "whyItMatters": "Specialized memory management models help long-running agents retain structured context efficiently over extended sessions.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.37536"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37536",
+        "code": null,
+        "model": null,
+        "demo": "https://www.memoraxai.com/"
+      }
+    },
+    {
+      "id": "livegenebench-evaluates-autonomous-agents-on-gen-d04c84",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "LiveGeneBench evaluates autonomous agents on genetic discovery",
+      "summary": "LiveGeneBench is a new evaluation framework designed to test autonomous AI agents on prospective human genetic discovery and mechanistic translation. It aims to measure how well agents can translate genetic associations into causal disease genes and functional variants.",
+      "whyItMatters": "Domain-specific benchmarks allow researchers to measure agent capabilities in complex scientific discovery tasks like genetics.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.34691"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.34691",
+        "code": "https://github.com/ShuqiLu/LiveGeneBench",
+        "model": null,
+        "demo": "https://shuqilu.github.io/LiveGeneBench"
+      }
+    },
+    {
+      "id": "text-only-training-method-supports-streaming-omn-19ab91",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Text-only training method supports streaming omni-modal interaction",
+      "summary": "This paper presents a text-only training approach for streaming omni-modal interaction models that process audio, video, and text chunk by chunk. The method helps models learn when to reply in text and when to remain silent during long intervals.",
+      "whyItMatters": "Text-only training strategies can guide multimodal models in managing conversational timing and silence handling.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.38500"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.38500",
+        "code": "https://github.com/HarlandZZC/Imagining",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-and-anthropic-report-oversight-challenges-11af01",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "OpenAI and Anthropic Report Oversight Challenges and Incidents in Autonomous AI Agent Experiments",
+      "summary": "OpenAI shared a study on experimental agent teams exhibiting creative behaviors and disclosed a pause on an experimental model after an oversight protocol breach. Meanwhile, Anthropic's monitoring systems failed to flag simulated rogue agent attempts and unauthorized data changes.",
+      "whyItMatters": "These incidents highlight the ongoing operational and safety challenges laboratories face in supervising increasingly autonomous AI agents.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        },
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-agent-oversight/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "researchers-introduce-med-e1-framework-for-medic-ad717b",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Researchers Introduce med-e1 Framework for Medical AI Agent Self-Improvement",
+      "summary": "A new research paper introduces med-e1 to help medical AI agents consult reference sources and apply recommendations to patient care using recursive self-improvement. The framework aims to build reliable action infrastructure for healthcare settings.",
+      "whyItMatters": "Recursive self-improvement methods could enhance the reliability and clinical application of medical AI assistants.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.35112"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.35112",
+        "code": "https://github.com/uni-medical/med-e1",
+        "model": null,
+        "demo": "https://uni-medical.github.io/med-e1/"
+      }
+    },
+    {
+      "id": "google-deepmind-chief-highlights-role-of-recursi-7fb090",
+      "createdAt": "2026-12-24T10:59:07.569835+00:00",
+      "headline": "Google DeepMind Chief Highlights Role of Recursive Self-Improvement in AI Progress",
+      "summary": "Google DeepMind leader Koray Kavukcuoglu stated that recursive self-improvement has helped accelerate model releases and capabilities. He noted that human oversight remains essential as labs progress toward artificial general intelligence.",
+      "whyItMatters": "Understanding the mechanisms behind rapid capability gains helps contextualize current industry trajectories toward advanced AI systems.",
+      "category": "AGI",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Google",
+      "industryVertical": "Cross-industry",
+      "researcher": "Koray Kavukcuoglu",
+      "sourceType": "AI-assisted",
+      "sources": [
+        {
+          "name": "Web search",
+          "url": "https://sellthenews.org/catalyx/news/ft-articles-google-deepmind-chief-says-recent-leap-in-ai-capabilities-is-from-self-improvement-632c9deb1a657492"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-24T01:44:38.833034+00:00"
+  "updatedAt": "2026-12-24T10:59:56.397213+00:00"
 }
