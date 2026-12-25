@@ -108,7 +108,61 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "polyphase-looped-language-models-improve-reasoni-a6022b",
+      "createdAt": "2026-12-25T01:35:29.755395+00:00",
+      "headline": "Polyphase Looped Language Models Improve Reasoning Accuracy and Generation Speed",
+      "summary": "Researchers introduced a language model that predicts a range of internal states instead of a single one, allowing it to evaluate multiple scenarios at once. This design yields better performance on reasoning tasks and faster text generation compared to earlier looped models.",
+      "whyItMatters": "It demonstrates a way to boost both accuracy and efficiency in language models without additional hardware.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.39608"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.39608",
+        "code": "https://github.com/ndrsn0208/Polyphase-Looped-Language-Models",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "cdup-method-enables-language-agents-to-learn-fro-95c24b",
+      "createdAt": "2026-12-25T01:35:29.755395+00:00",
+      "headline": "CDUP Method Enables Language Agents to Learn from Past Actions Without Rebuilding Environments",
+      "summary": "A new technique called CDUP lets AI agents analyze logs of their previous attempts and focus training on the steps where they struggled, even when the original environment is too complex to recreate. Experiments show higher success rates on simulated shopping and science tasks.",
+      "whyItMatters": "It reduces the cost and time needed to improve autonomous agents by reusing existing interaction data.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.38896"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.38896",
+        "code": "https://github.com/tim-siu/cdup",
+        "model": null,
+        "demo": "https://timxsy.com/cdup/"
+      }
     }
   ],
-  "updatedAt": "2026-12-24T19:09:28.314049+00:00"
+  "updatedAt": "2026-12-25T01:35:31.237612+00:00"
 }
