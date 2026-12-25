@@ -162,7 +162,169 @@
         "model": null,
         "demo": "https://timxsy.com/cdup/"
       }
+    },
+    {
+      "id": "peereval-open-toolkit-ranks-large-language-model-1ac5fc",
+      "createdAt": "2026-12-25T10:59:25.995481+00:00",
+      "headline": "PeerEval Open Toolkit Ranks Large Language Models Using Peer Review",
+      "summary": "Researchers introduced PeerEval, an open toolkit and public leaderboard designed to evaluate large language models using peer review. The system aims to reduce the bias that occurs when a single model judges others, as judges often prefer their own answers.",
+      "whyItMatters": "It offers a more reliable method for benchmarking language models by removing self-preference bias in automated evaluations.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.39779"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "rsi-galaxy-framework-scales-ai-agents-through-re-478721",
+      "createdAt": "2026-12-25T10:59:25.995481+00:00",
+      "headline": "RSI-Galaxy Framework Scales AI Agents Through Recursive Self-Improvement",
+      "summary": "RSI-Galaxy is a recursive self-improvement framework that helps AI agents perform better in complex tasks by optimizing their planning, memory, and tool use. The system aggregates over 1,000 open-source services to create a diverse set of training tasks, improving agent performance on standard benchmarks.",
+      "whyItMatters": "It demonstrates a scalable way for autonomous agents to improve their own capabilities across a wide range of open-source services.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.41368"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.41368",
+        "code": null,
+        "model": null,
+        "demo": "https://rsi-galaxy.github.io/index.html"
+      }
+    },
+    {
+      "id": "multivac-rsi-platform-enables-general-recursive-1cf455",
+      "createdAt": "2026-12-25T10:59:25.995481+00:00",
+      "headline": "Multivac-RSI Platform Enables General Recursive Self-Improvement Across Devices",
+      "summary": "Multivac-RSI is a platform that enables AI systems to improve themselves across various tasks and devices, including text, image, and video processing. It uses a unified loop and gate to safely manage how improvements are proposed and tested in different environments.",
+      "whyItMatters": "It provides a controlled, multi-modal approach for AI systems to safely manage their own self-improvement cycles.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.39353"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.39353",
+        "code": "https://github.com/biuboomc/Multivac-RSI",
+        "model": null,
+        "demo": "https://biuboomc.github.io/multivac-rsi-site"
+      }
+    },
+    {
+      "id": "research-proposes-organizational-agi-through-sel-257287",
+      "createdAt": "2026-12-25T10:59:25.995481+00:00",
+      "headline": "Research Proposes Organizational AGI Through Self-Evolving Teams of AI Agents",
+      "summary": "A new paper proposes Organizational AGI, a concept where general intelligence is achieved through persistent, self-evolving teams of AI agents rather than single models. The framework defines roles, shared memory, and safety rules to help these agent organizations adapt and improve over time.",
+      "whyItMatters": "It shifts the focus of artificial general intelligence research from standalone single models to collaborative, structured agent teams.",
+      "category": "AGI",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.31967"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.31967",
+        "code": "https://github.com/NoetixAI/awesome-org-agi",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "resink-addresses-repetition-issues-in-hybrid-lan-65c6d5",
+      "createdAt": "2026-12-25T10:59:25.995481+00:00",
+      "headline": "ReSink Addresses Repetition Issues in Hybrid Language Models",
+      "summary": "Researchers identified a problem in hybrid language models where keeping certain internal states while removing old data leads to repetitive outputs. The paper analyzes why this happens and offers insights into managing memory in models that combine linear recurrence with attention mechanisms.",
+      "whyItMatters": "It helps solve output generation flaws in emerging model architectures that combine recurrent states with attention.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.32186"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.32186",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "llava-onevision-2-5-enables-high-frame-rate-visu-209c14",
+      "createdAt": "2026-12-25T10:59:25.995481+00:00",
+      "headline": "LLaVA-OneVision-2.5 Enables High-Frame-Rate Visual Perception for AI Agents",
+      "summary": "LLaVA-OneVision-2.5 is a new model designed to process video at high frame rates, allowing AI agents to perceive motion and revisit key moments in real time. This capability is intended to support computer-use agents and embodied AI systems that require continuous visual perception.",
+      "whyItMatters": "It equips multimodal models with the real-time visual perception needed for advanced computer use and robotics.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.38897"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.38897",
+        "code": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+        "model": null,
+        "demo": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/"
+      }
     }
   ],
-  "updatedAt": "2026-12-25T01:35:31.237612+00:00"
+  "updatedAt": "2026-12-25T10:59:29.949200+00:00"
 }
