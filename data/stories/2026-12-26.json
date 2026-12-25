@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-26",
+  "stories": [
+    {
+      "id": "rsibench-benchmark-evaluates-ai-agents-ability-t-a606fa",
+      "createdAt": "2026-12-25T18:56:40.030038+00:00",
+      "headline": "RSIBench benchmark evaluates AI agents' ability to improve their own software frameworks",
+      "summary": "Researchers released RSIBench, a benchmark that tests whether AI agents can modify their own tools to achieve better performance on tasks. The results show mixed outcomes, with some models improving significantly while others do not generalize well to new tasks.",
+      "whyItMatters": "Understanding self-improvement in AI agents is key to building more autonomous and adaptable systems.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.41450"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.41450",
+        "code": "https://github.com/AgentExams/RSIBench",
+        "model": null,
+        "demo": "https://rsigym.org/"
+      }
+    },
+    {
+      "id": "omni-agent-open-source-tool-enables-ai-models-to-049b85",
+      "createdAt": "2026-12-25T18:56:40.030038+00:00",
+      "headline": "Omni-Agent open-source tool enables AI models to reason over diverse data types without retraining",
+      "summary": "Omni-Agent is a new open-source system that lets AI models interpret and answer questions about varied data such as medical scans and seismic signals without additional training. It improves accuracy on complex, multimodal inputs compared to standard agents.",
+      "whyItMatters": "The ability to handle many data formats out-of-the-box expands the practical use cases for AI across domains.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.35524"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.35524",
+        "code": "https://github.com/Omni-Verses/Omni-Agent",
+        "model": null,
+        "demo": "https://omni-verses.github.io/Omni-Agent"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-25T18:56:41.725438+00:00"
+}
