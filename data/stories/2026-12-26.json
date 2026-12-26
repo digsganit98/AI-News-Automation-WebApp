@@ -54,7 +54,61 @@
         "model": null,
         "demo": "https://omni-verses.github.io/Omni-Agent"
       }
+    },
+    {
+      "id": "new-compression-technique-reduces-llm-memory-req-95301c",
+      "createdAt": "2026-12-26T01:31:18.924931+00:00",
+      "headline": "New compression technique reduces LLM memory requirements by up to 72 times",
+      "summary": "Researchers introduced a method that compresses the memory needed for large language models, allowing them to handle much longer contexts on standard hardware. The approach maintains accuracy while dramatically lowering the size of key data.",
+      "whyItMatters": "It enables more efficient use of existing compute resources for long-context applications.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.40502"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.40502",
+        "code": "https://github.com/hashgrid-labs/kvbits",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "nesterov-policy-optimization-stabilizes-reinforc-fcdb9c",
+      "createdAt": "2026-12-26T01:31:18.924931+00:00",
+      "headline": "Nesterov Policy Optimization stabilizes reinforcement learning for LLM reasoning",
+      "summary": "A new reinforcement learning algorithm called Nesterov Policy Optimization improves reasoning abilities of large language models without degrading their general language performance. The method addresses instability that arises when training on outdated data.",
+      "whyItMatters": "It offers a more reliable way to enhance LLM reasoning through reinforcement learning.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.41057"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.41057",
+        "code": "https://github.com/callsys/NPO",
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-25T18:56:41.725438+00:00"
+  "updatedAt": "2026-12-26T01:31:20.573948+00:00"
 }
