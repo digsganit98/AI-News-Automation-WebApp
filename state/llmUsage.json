@@ -1,15 +1,18 @@
 {
   "byAgent": {
-    "scout": 3
+    "analyst": 1,
+    "scout": 7
   },
   "byModel": {
-    "groq/qwen/qwen3.8-27b": 3
+    "groq/openai/gpt-oss-120b": 1,
+    "groq/qwen/qwen3.8-27b": 7
   },
-  "calls": 3,
+  "calls": 8,
   "date": "2026-12-27",
   "tokensByModel": {
-    "groq/qwen/qwen3.8-27b": 2824
+    "groq/openai/gpt-oss-120b": 2608,
+    "groq/qwen/qwen3.8-27b": 6956
   },
-  "tokensIn": 2786,
-  "tokensOut": 38
+  "tokensIn": 9129,
+  "tokensOut": 435
 }
