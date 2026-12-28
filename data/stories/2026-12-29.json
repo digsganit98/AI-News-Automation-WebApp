@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-29",
+  "stories": [
+    {
+      "id": "amazon-bedrock-managed-agents-for-openai-enters-e9f115",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "Amazon Bedrock Managed Agents for OpenAI enters preview",
+      "summary": "AWS has introduced a preview feature that allows users to run OpenAI's agent loop as a managed service on Amazon Bedrock. This setup keeps model inference and session data on AWS while executing tools on user-controlled compute resources.",
+      "whyItMatters": "It gives organizations a managed way to integrate OpenAI agent loops while keeping sensitive session data and tool execution secure within their own infrastructure.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "aws-quick-adds-flows-automation-and-research-too-6b6171",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "AWS Quick adds Flows automation and research tools to GovCloud",
+      "summary": "AWS has made Quick Flows, research capabilities, and upgraded chat agents available in the AWS GovCloud region. These features let users describe processes in chat to build automations, expanding existing tools.",
+      "whyItMatters": "Public sector organizations in GovCloud can now use natural language chat to build process automations and access advanced research tools.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Public sector",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "mistral-ai-notifies-customers-of-security-breach-9f1891",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "Mistral AI notifies customers of security breach in Vibe sandboxes",
+      "summary": "Mistral AI has informed customers that unauthorized access occurred in a limited number of Vibe sandboxes created on November 3 and 4, 2026. The company advised affected users to rotate any credentials or secrets stored in those environments.",
+      "whyItMatters": "Users of development sandbox environments must remain vigilant and rotate exposed credentials promptly following security incidents.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "fastapi-adds-support-for-model-context-protocol-037d4f",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "FastAPI adds support for Model Context Protocol via FastMCP",
+      "summary": "FastAPI now includes support for the Model Context Protocol through the FastMCP library. This allows developers to easily expose Python functions as tools that AI applications can discover and use.",
+      "whyItMatters": "It simplifies the process of building backend services that can seamlessly integrate with modern AI tool-calling workflows.",
+      "category": "Framework/Tooling",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "basil-1b-a-resource-efficient-reasoning-diffusio-9f230c",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "Basil 1B: A resource-efficient reasoning diffusion language model",
+      "summary": "Researchers introduced Basil 1B, a one-billion-parameter diffusion language model trained to reason about mathematics, code, and science. The model was trained using significantly fewer compute resources than comparable models and achieves high generation speeds on a single GPU.",
+      "whyItMatters": "It demonstrates that compact diffusion language models can achieve strong reasoning capabilities while demanding fewer hardware resources.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.37545"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.37545",
+        "code": "https://github.com/Rhine-AI-Lab/basil",
+        "model": null,
+        "demo": "https://basil.rhinelab.ai/"
+      }
+    },
+    {
+      "id": "skydive-duo-framework-enables-efficient-multimod-c37c23",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "Skydive Duo framework enables efficient multimodal and speech processing",
+      "summary": "A new framework called Skydive Duo allows large language models to process continuous sensory streams like speech without degrading their reasoning abilities. The system uses a lightweight bridge to connect frozen language models with speech towers, enabling real-time understanding and synthesis.",
+      "whyItMatters": "It offers an efficient architecture for adding real-time speech and sensory handling to large language models without retraining the core networks.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.27098"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.27098",
+        "code": "https://github.com/Skywalker-yqz/SkydiveDuo",
+        "model": null,
+        "demo": "https://skywalker-yqz.github.io/SkydiveDuo/"
+      }
+    },
+    {
+      "id": "obs2act-framework-improves-robot-manipulation-th-bc28da",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "Obs2Act framework improves robot manipulation through memory and tools",
+      "summary": "Obs2Act is a framework that helps embodied agents improve their manipulation skills by co-evolving text-based strategic memory with executable perception tools. In tests on real robots, the system improved task success rates by 40 percentage points and reduced computational costs.",
+      "whyItMatters": "It provides a practical way for robotic agents to enhance physical task performance using persistent memory and self-selected perception tools.",
+      "category": "Agentic Systems",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.40783"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.40783",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "anthropic-expands-ai-for-science-initiative-to-f-ad1090",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "Anthropic expands AI for Science initiative to foundations and research institutions",
+      "summary": "Anthropic has expanded its AI for Science program to include research institutions and foundations. The initiative aims to support scientific research using artificial intelligence tools.",
+      "whyItMatters": "Broadening access to AI systems helps academic and scientific institutions accelerate discovery across complex research domains.",
+      "category": "Business & Funding",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Anthropic",
+      "industryVertical": "Healthcare",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "ai-media-trends-highlight-growth-in-interactive-a0ae90",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "AI Media trends highlight growth in interactive worlds and entertainment",
+      "summary": "In 2026, AI-generated songs went viral and AI microdramas topped viewing charts. Video models also began generating interactive worlds that users can explore in real time.",
+      "whyItMatters": "It marks a practical shift in consumer media where generative AI drives viral entertainment and real-time interactive virtual spaces.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ai-media-2026/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "openai-and-anthropic-release-new-models-and-math-63800f",
+      "createdAt": "2026-12-28T22:57:46.793255+00:00",
+      "headline": "OpenAI and Anthropic release new models and mathematical proof tools",
+      "summary": "OpenAI introduced GPT-Ada through its Voyager program, while Anthropic released Claude Opus 5.6. Both labs also shared new tools for checking mathematical proofs, including detailed documentation for referees.",
+      "whyItMatters": "The release of advanced models alongside rigorous proof-checking tools enhances the reliability of automated mathematical reasoning.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "The Sequence",
+          "url": "https://thesequence.substack.com/p/the-sequence-radar-issue-1001-last"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2026-12-28T22:57:51.576711+00:00"
+}
