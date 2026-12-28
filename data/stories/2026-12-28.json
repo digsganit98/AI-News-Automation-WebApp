@@ -108,7 +108,88 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "new-benchmark-evaluates-robots-ability-to-switch-782a66",
+      "createdAt": "2026-12-28T12:08:38.848319+00:00",
+      "headline": "New benchmark evaluates robots' ability to switch tasks via voice commands",
+      "summary": "Researchers released a benchmark and interactive agent harness that test whether robots can plan from prior actions and change tasks based on spoken revisions without resetting the environment. The suite measures how well robots handle evolving user intent in real time.",
+      "whyItMatters": "It provides a standardized way to measure and improve robots' adaptability to dynamic human instructions.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.37610"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "uspace-model-unifies-spatial-reasoning-and-3d-re-b682e6",
+      "createdAt": "2026-12-28T12:08:38.848319+00:00",
+      "headline": "Uspace model unifies spatial reasoning and 3D reconstruction in a single multimodal LLM",
+      "summary": "A new multimodal large language model called Uspace can stream spatial reasoning while simultaneously reconstructing 3D scenes from video, decoding depth and camera pose without separate geometry modules. It also answers spatial questions directly from the video stream.",
+      "whyItMatters": "It simplifies the pipeline for applications that need both understanding of space and 3D reconstruction, reducing system complexity.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.41456"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "steergen-framework-introduces-data-temporal-poli-77bb50",
+      "createdAt": "2026-12-28T12:08:38.848319+00:00",
+      "headline": "SteerGen framework introduces data-temporal policies for guiding LLM agents",
+      "summary": "Researchers presented SteerGen, a framework that steers large language model agents using policies that consider future consequences of actions across multiple tool calls. This helps agents follow domain-specific rules consistently over time.",
+      "whyItMatters": "It improves the reliability and safety of autonomous agents by enforcing policy compliance throughout their operation.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.39241"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-28T01:30:50.788794+00:00"
+  "updatedAt": "2026-12-28T12:08:41.217007+00:00"
 }
