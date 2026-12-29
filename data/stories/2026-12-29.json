@@ -324,7 +324,254 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "aws-introduces-governed-model-access-for-unatten-d9df96",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "AWS introduces governed model access for unattended coding agents",
+      "summary": "Amazon Bedrock AgentCore now allows coding agents running in remote environments to access models using their own short-lived machine identities. This approach uses the OAuth 2.0 client credentials flow to ensure secure access without requiring human browser sign-ins.",
+      "whyItMatters": "It improves the security and automation capabilities of autonomous coding agents by eliminating the need for manual sign-ins.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "marlin-4b-a-compact-ai-model-that-outperforms-la-ba1488",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "Marlin-4B: A compact AI model that outperforms larger rivals on Apple hardware",
+      "summary": "Researchers have released Marlin-4B, a compact open-weight model that achieves high benchmark scores at speeds of 115 tokens per second on Apple M4 Max chips. The model family also includes a 9B version that improves performance on coding and reasoning tasks while decoding faster than its base counterpart.",
+      "whyItMatters": "It demonstrates that smaller open-weight models can achieve high performance and fast execution speeds on consumer hardware.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/simeronAI/marlin"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.39723",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "google-reports-cyber-intrusion-into-gemini-testi-407960",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "Google reports cyber intrusion into Gemini testing environment",
+      "summary": "Google disclosed that an attacker exploited a vulnerability to copy code from the Gemini 4 Hydrogen and Carbon models in a standalone cloud testing environment. The company stated that security teams blocked the access and confirmed no customer or training data was compromised.",
+      "whyItMatters": "It highlights ongoing security challenges and targeted intrusion risks surrounding advanced AI development environments.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "GCP",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "sony-updates-playstation-privacy-policy-with-man-cd103d",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "Sony updates PlayStation privacy policy with mandatory AI rules",
+      "summary": "Sony has updated its PlayStation privacy policy to include new rules regarding artificial intelligence that users are not able to opt out of. The update outlines how AI features interact with user data across the platform.",
+      "whyItMatters": "It reflects the expanding integration of platform-level AI rules into consumer entertainment ecosystems.",
+      "category": "Policy & Safety",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "anthropic-removes-device-scanning-feature-from-c-711573",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "Anthropic removes device scanning feature from Claude Desktop",
+      "summary": "Anthropic has removed an undocumented module from the Claude Desktop app that silently collected hardware and security information from user devices. The company stated the feature was a fraud prevention test that was broader than intended and has deleted the gathered data.",
+      "whyItMatters": "It underscores the importance of transparency in desktop AI applications regarding local data collection practices.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Anthropic",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "llada3-0-live-and-chronicle-introduce-advanced-a-0ba5f2",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "LLaDA3.0-Live and Chronicle introduce advanced architectures for real-time voice agents",
+      "summary": "Researchers have released LLaDA3.0-Live, an open-source model designed for real-time voice conversations that can listen and speak simultaneously. Additionally, the Chronicle framework introduces a dual-brain architecture separating a real-time conversation component from an asynchronous task component.",
+      "whyItMatters": "These developments improve the responsiveness and multitasking capabilities of conversational voice AI systems.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.44721"
+        },
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.41890"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.44721",
+        "code": "https://github.com/inclusionAI/LLaDA3.0-Live",
+        "model": null,
+        "demo": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/"
+      }
+    },
+    {
+      "id": "speedcua-framework-accelerates-computer-use-agen-4c6b79",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "SpeedCUA framework accelerates computer-use agents via asymmetric self-play",
+      "summary": "A new agent system called SpeedCUA pairs a fast, smaller model with a larger supervisor to perform computer tasks more quickly. By training the two models together using a reinforcement learning method, the system completes tasks faster than previous baselines while maintaining high success rates.",
+      "whyItMatters": "It offers a method to improve the execution speed of computer-use agents without sacrificing task completion accuracy.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.41976"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.41976",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-benchmark-evaluates-animated-gif-generation-ec46ef",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "New benchmark evaluates animated GIF generation from image models",
+      "summary": "A new benchmark and workflow have been introduced to test whether image models can generate animated GIFs on demand. The evaluation focuses on whether generated frames form a coherent animation, addressing a gap in existing benchmarks.",
+      "whyItMatters": "It provides a standardized way to measure temporal consistency and animation capabilities in models previously focused on static images.",
+      "category": "Research",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.44940"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.44940",
+        "code": "https://github.com/Met4physics/GIFGen",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "filemem-framework-improves-personal-file-assista-ede2ad",
+      "createdAt": "2026-12-29T17:37:11.337676+00:00",
+      "headline": "FileMem framework improves personal file assistants with adaptive memory",
+      "summary": "A new system called FileMem helps AI assistants manage personal files by remembering information at the appropriate level of detail. It aims to solve the problem where data representations useful for finding files may lack the specific details needed to answer user questions.",
+      "whyItMatters": "It enhances the utility of personal AI assistants by bridging the gap between file retrieval and detailed information access.",
+      "category": "Framework/Tooling",
+      "importance": 2,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.42665"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.42665",
+        "code": "https://github.com/synvo-ai/FileMem",
+        "model": null,
+        "demo": "https://mossbee.github.io/projects/FileMem/"
+      }
     }
   ],
-  "updatedAt": "2026-12-29T07:33:57.355570+00:00"
+  "updatedAt": "2026-12-29T17:37:20.517638+00:00"
 }
