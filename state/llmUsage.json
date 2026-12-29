@@ -1,18 +1,20 @@
 {
   "byAgent": {
-    "analyst": 1,
-    "scout": 8
+    "analyst": 2,
+    "scout": 12
   },
   "byModel": {
     "gemini/gemini-3.5-flash-lite": 1,
-    "groq/qwen/qwen3.8-27b": 8
+    "groq/openai/gpt-oss-120b": 1,
+    "groq/qwen/qwen3.8-27b": 12
   },
-  "calls": 9,
+  "calls": 14,
   "date": "2026-12-29",
   "tokensByModel": {
     "gemini/gemini-3.5-flash-lite": 5227,
-    "groq/qwen/qwen3.8-27b": 12466
+    "groq/openai/gpt-oss-120b": 2938,
+    "groq/qwen/qwen3.8-27b": 17944
   },
-  "tokensIn": 14647,
-  "tokensOut": 3046
+  "tokensIn": 22215,
+  "tokensOut": 3894
 }

@@ -270,7 +270,61 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "terraweld-generates-persistent-3d-worlds-from-sp-01a86b",
+      "createdAt": "2026-12-29T07:33:54.999442+00:00",
+      "headline": "TerraWeld generates persistent 3D worlds from sparse panoramic images",
+      "summary": "Researchers introduced TerraWeld, a method that first builds a geometric structure from generated panoramic images and then adds visual details to create stable, explorable 3D environments. The approach enables the creation of persistent 3D worlds using only sparse image inputs.",
+      "whyItMatters": "It shows a way to build detailed virtual spaces without extensive 3D modeling, lowering barriers for content creation.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.42213"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.42213",
+        "code": null,
+        "model": null,
+        "demo": "https://ealicesora.github.io/TerraWeld/"
+      }
+    },
+    {
+      "id": "study-finds-language-models-encode-hidden-trait-7720ac",
+      "createdAt": "2026-12-29T07:33:54.999442+00:00",
+      "headline": "Study finds language models encode hidden trait meanings that affect outputs",
+      "summary": "A new study reveals that language models store implicit knowledge about traits such as animal weight, which can unintentionally influence unrelated generation tasks like numeric size predictions. This hidden encoding shows how internal representations can affect model behavior in subtle ways.",
+      "whyItMatters": "Understanding these hidden encodings helps improve model interpretability and reliability.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.40074"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.40074",
+        "code": "https://github.com/kkt94/trait-meaning",
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-28T22:57:51.576711+00:00"
+  "updatedAt": "2026-12-29T07:33:57.355570+00:00"
 }
