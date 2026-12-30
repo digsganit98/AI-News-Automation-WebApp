@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-31",
+  "stories": [
+    {
+      "id": "amazon-sagemaker-adds-automated-inference-optimi-b712c7",
+      "createdAt": "2026-12-30T23:57:52.058393+00:00",
+      "headline": "Amazon SageMaker adds automated inference optimization for HyperPod clusters",
+      "summary": "SageMaker now includes a tool that automatically tests different serving configurations for large language models on HyperPod clusters. It benchmarks setups against real traffic and ranks deployment-ready options for throughput, speed, or cost efficiency.",
+      "whyItMatters": "It simplifies and speeds up model deployment while reducing costs for enterprises using AWS infrastructure.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "senpex-builds-logistics-data-assistant-with-amaz-3e6002",
+      "createdAt": "2026-12-30T23:57:52.058393+00:00",
+      "headline": "Senpex builds logistics data assistant with Amazon Bedrock AgentCore",
+      "summary": "Last-mile delivery company Senpex created a self-serve agent on Amazon Bedrock AgentCore that lets dispatchers query live operational data in plain language. The assistant reduces answer times from minutes or hours to under 60 seconds and automates driver performance reporting.",
+      "whyItMatters": "It demonstrates how generative AI agents can streamline logistics operations and improve decision speed.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "swe-xplorer-framework-improves-coding-agents-wit-397d1f",
+      "createdAt": "2026-12-30T23:57:52.058393+00:00",
+      "headline": "SWE-Xplorer framework improves coding agents with iterative tree search",
+      "summary": "Researchers introduced SWE-Xplorer, a framework that helps AI coding agents fix software bugs more effectively by using additional compute for repeated search iterations. It achieves higher accuracy on benchmarks while lowering API costs and runtime compared to prior methods.",
+      "whyItMatters": "The approach advances the reliability and efficiency of AI-driven software development tools.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.44936"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.44936",
+        "code": "https://github.com/kagnlp/SWE-Xplorer",
+        "model": null,
+        "demo": "https://mahirlabibdihan.github.io/SWE-Xplorer/"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-30T23:57:54.396678+00:00"
+}
