@@ -502,7 +502,61 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "hyperclova-x-omni-introduced-as-a-cost-efficient-26fc29",
+      "createdAt": "2026-12-30T17:15:44.666000+00:00",
+      "headline": "HyperCLOVA X OMNI introduced as a cost-efficient multimodal agent for live services",
+      "summary": "Researchers released HyperCLOVA X OMNI, a multimodal model that can process text, images, video, and audio to act as an agent on real-world services. The model shows strong performance on Korean web-agent benchmarks and includes controls to follow operator policies.",
+      "whyItMatters": "It demonstrates a practical, low-cost approach to deploying multimodal agents in production environments.",
+      "category": "New Model Release",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.43893"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.43893",
+        "code": null,
+        "model": null,
+        "demo": "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team"
+      }
+    },
+    {
+      "id": "changejepa-proposes-a-geometric-change-focused-w-79baf1",
+      "createdAt": "2026-12-30T17:15:44.666000+00:00",
+      "headline": "ChangeJEPA proposes a geometric-change focused world model for visual planning",
+      "summary": "The ChangeJEPA model predicts only geometric changes such as position, angle, and scale, rather than full future states, improving planning success on visual control tasks with minimal data. This approach offers a more efficient way to train world models for robotics and simulation.",
+      "whyItMatters": "It provides a data-efficient method to enhance planning performance in visual control applications.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.32781"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.32781",
+        "code": "https://github.com/1e12Leon/ChangeJEPA",
+        "model": null,
+        "demo": "https://changejepa.github.io/"
+      }
     }
   ],
-  "updatedAt": "2026-12-30T07:05:43.232292+00:00"
+  "updatedAt": "2026-12-30T17:15:46.757225+00:00"
 }
