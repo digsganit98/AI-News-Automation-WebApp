@@ -270,7 +270,181 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "samsung-account-expands-multiagent-aiops-system-0d6990",
+      "createdAt": "2026-12-31T17:31:08.503026+00:00",
+      "headline": "Samsung Account expands multiagent AIOps system on Amazon Bedrock",
+      "summary": "The site reliability engineering team at Samsung Account has expanded its multiagent AIOps system, built on Amazon Bedrock AgentCore, to plan and execute approved operations. The system manages services for roughly 2.1 billion users while maintaining human oversight for production changes.",
+      "whyItMatters": "It demonstrates how agentic AIOps can safely scale to handle active operations for massive global platforms with human-in-the-loop controls.",
+      "category": "Industry Use Case",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "AWS",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/"
+        },
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "california-law-requires-ai-tools-to-embed-hidden-5217b1",
+      "createdAt": "2026-12-31T17:31:08.503026+00:00",
+      "headline": "California law requires AI tools to embed hidden disclosures in outputs",
+      "summary": "A new California law taking effect on January 1 requires websites hosting AI image, video, and audio generators to ensure tools embed hidden disclosures in their output. The regulation applies to all providers, including open-source and free offerings, and requires the output to identify the model provider.",
+      "whyItMatters": "It introduces mandatory technical requirements for AI-generated media traceability within a major regional market.",
+      "category": "Policy & Safety",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "r-dit-introduces-recursive-diffusion-transformer-80aa29",
+      "createdAt": "2026-12-31T17:31:08.503026+00:00",
+      "headline": "R-DiT introduces recursive diffusion transformers for multi-task generation",
+      "summary": "Researchers introduced R-DiT, a method that adds recursion depth as a scaling axis for diffusion models. The approach improves the trade-off between quality, compute, and parameters across image, language, and molecular generation tasks.",
+      "whyItMatters": "It provides a new scaling dimension for diffusion models to optimize performance across diverse generative modalities.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.48479"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.48479",
+        "code": "https://github.com/cosmosjhj/R-DiT",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "youtu-vl-gui-and-skycua-introduce-efficiency-upd-672146",
+      "createdAt": "2026-12-31T17:31:08.503026+00:00",
+      "headline": "Youtu-VL-GUI and SkyCUA introduce efficiency updates for computer-use agents",
+      "summary": "Youtu-VL-GUI is an open computer-use agent that operates macOS, Windows, and Ubuntu using screenshots, a mouse, and a keyboard with a compact model size. Separately, SkyCUA provides a dual-speed framework that enables single-pass action prediction for faster execution while preserving explicit reasoning capabilities.",
+      "whyItMatters": "These approaches reduce inference time and model size requirements for interactive computer-use agents across desktop and mobile tasks.",
+      "category": "Agentic Systems",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.48633"
+        },
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.48821"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.48633",
+        "code": "https://github.com/Accio-org/SkyCUA",
+        "model": null,
+        "demo": "https://tencentcloudadp.github.io/youtu-vl/"
+      }
+    },
+    {
+      "id": "streamingr2v-enables-long-interactive-video-gene-9d0700",
+      "createdAt": "2026-12-31T17:31:08.503026+00:00",
+      "headline": "StreamingR2V enables long interactive video generation with reference subjects",
+      "summary": "StreamingR2V allows the generation of long videos where user-specified subjects can enter or leave the scene dynamically. This method provides interactive control over the cast throughout the video generation process.",
+      "whyItMatters": "It expands user control over video generation timelines by supporting dynamic subject entry and exit during long-form playback.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.46912"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.46912",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "weavewam-and-goodrua-advance-training-methods-fo-1f17a5",
+      "createdAt": "2026-12-31T17:31:08.503026+00:00",
+      "headline": "WeaveWAM and GoodRUA advance training methods for robotics and action models",
+      "summary": "WeaveWAM integrates public human, handheld, and robotic videos to train generalist world action models despite varying perspectives and gripper articulations. Additionally, GoodRUA introduces a post-training method to improve the efficiency and generalization of vision-language robot manipulation agents.",
+      "whyItMatters": "These techniques address data heterogeneity and learning efficiency challenges to improve generalist robotics and action model training.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.48085"
+        },
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.44628"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.48085",
+        "code": null,
+        "model": null,
+        "demo": "https://guanjiechen118.github.io/WeaveWAM/"
+      }
     }
   ],
-  "updatedAt": "2026-12-31T07:06:41.441508+00:00"
+  "updatedAt": "2026-12-31T17:31:12.184707+00:00"
 }

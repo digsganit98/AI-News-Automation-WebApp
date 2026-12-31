@@ -556,6 +556,284 @@
           "checkedAt": "2026-12-31T07:01:18.220103Z"
         }
       ]
+    },
+    {
+      "runAt": "2026-12-31T17:25:56.949046+00:00",
+      "newItems": 20,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1492,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.953946Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.988305Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.988629Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.988895Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 101,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.989056Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.989211Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.989383Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.989530Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.989673Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.989816Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 16,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.989958Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.990015Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.990058Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.990319Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.990371Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.990527Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.990680Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.990821Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.990959Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.991228Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-31T17:25:56.991422Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.991569Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.992341Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.992495Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-31T17:25:56.992638Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.992781Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.992920Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.993061Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 28,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.993209Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.993442Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-31T17:25:56.994008Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.994180Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 4,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.994398Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 20,
+          "error": null,
+          "checkedAt": "2026-12-31T17:25:56.994452Z"
+        }
+      ]
     }
   ],
   "items": [
@@ -1274,7 +1552,301 @@
       },
       "id": "f18cc7c282cab1d7",
       "collectedAt": "2026-12-31T07:01:18.183791+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth as an additional compute-scaling axis. R-DiT repeatedly refines its hidden representation through…",
+      "author": "Hojung Jung, Youngrok Park, Sihyun Yu, Jaehyeong Jo, Sangwon Jang, Juhyeong Kim, Sangmin Bae, Se-Young Yun",
+      "extra": {
+        "upvotes": 23,
+        "githubRepo": "https://github.com/cosmosjhj/R-DiT",
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.48479"
+      },
+      "id": "80aa29dd13a8d795",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route…",
+      "author": "Zhixiang Wei, Yongxiang Hua, Yunhang Shen, Zhangquan Chen, Mingkong Tang, Haodong Lin, Zewen Ding, Zhouyang Jiang, Kai Wang, Deqiang Jiang, Yinsong Liu, Xin Li, Haoyu Cao, Zhengye Zhang, Shizhuo Hou, Cankun Guo, Jinliang Zeng, Hongze Shen, Xinghua Jiang, Shuangyin Liu, Kun Yin, Ke Li, Di Yin, Qianyu Li, Zhongpeng Cai, Bing Liu, Yunfei Wu, Xiaotian Li, Yanqiu Qu, Peng Li, Yi Zhang, Zhaoxu Zhong, Shunxing Zhong, Kaijing Chen, Huijun Cheng",
+      "extra": {
+        "upvotes": 39,
+        "githubRepo": null,
+        "projectPage": "https://tencentcloudadp.github.io/youtu-vl/",
+        "arxivUrl": "https://arxiv.org/abs/2612.48633"
+      },
+      "id": "6721465e5ec53b1a",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast…",
+      "author": "Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng",
+      "extra": {
+        "upvotes": 47,
+        "githubRepo": "https://github.com/Accio-org/SkyCUA",
+        "projectPage": "https://accio-org.github.io/SkyCUA",
+        "arxivUrl": "https://arxiv.org/abs/2612.48821"
+      },
+      "id": "bc28f0d12d730ba5",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+      "url": "https://huggingface.co/papers/2612.46912",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often enter or leave partway through a shot, and users need interactive control over the cast as the video unfolds over a long horizon. We therefore extend R2V to Streaming Reference-to-Video (SR2V), which keeps the horizon open and lets references be added or removed as generation proceeds, and…",
+      "author": "Yiyang Cai, Nan Chen, Rongchang Xie, Dengsheng Chen, Junwen Pan, Chunyang Jiang, Xinyu Liu, Zihao Wang, Chang Liu, Wenhan Luo, Yike Guo",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": null,
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.46912"
+      },
+      "id": "9d07003106a89529",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "url": "https://huggingface.co/papers/2612.48085",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a…",
+      "author": "Guanjie Chen, Runjia Qian, Zile Wang, Kai Zou, Jiaxing Li, Fan Wu, Yuhan Zhou, Boyi Jiang, Yunyi Li, Yuzhong Wu, Fan Xie, Yaokun Li, Xingyu Lai, Jihai Zhang, Zidong Wang, Ping Liu, Jingqi Tong, Yurong Mou, Zexiang Liu, Fei Kang, Mengyin An, Jiancheng He, Hua Xue, Bolun Wang, Yu Cheng, Yang Liu, Yaohui Wang, Yangguang Li",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": null,
+        "projectPage": "https://guanjiechen118.github.io/WeaveWAM/",
+        "arxivUrl": "https://arxiv.org/abs/2612.48085"
+      },
+      "id": "1f17a53894f1391c",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.44628",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on…",
+      "author": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": null,
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.44628"
+      },
+      "id": "a09cf4d915dcae49",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-31T15:38:20Z",
+      "excerpt": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy.",
+      "author": "Kyutae Park, Ph.D",
+      "extra": {},
+      "id": "5d38687d9cc28471",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-31T15:38:00Z",
+      "excerpt": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+      "author": "Kyutae Park, Ph.D",
+      "extra": {},
+      "id": "4e230cbb3fa6fa8a",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "ahead-of-ai",
+      "sourceName": "Ahead of AI",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "publishedAt": "2026-12-31T12:06:14Z",
+      "excerpt": "A (Mostly) Technical Recap of 2026&#8217;s AI Highlights and My Predictions for 2027",
+      "author": "Sebastian Raschka, PhD",
+      "extra": {},
+      "id": "ea2319d768610080",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Choosing Your First Generative AI Project in a Regulated Company",
+      "url": "https://medium.com/@amiaai_insights/choosing-your-first-generative-ai-project-in-a-regulated-company-fa1fefa7fa13?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-31T16:42:55Z",
+      "excerpt": "A simple way to score candidate use cases so your first pilot is useful, checkable and easy to approve Continue reading on Medium »",
+      "author": "Amia.ai",
+      "extra": {},
+      "id": "d85ecc9478f8494d",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "LoRA Rank, Alpha & Learning Rate Settings (FLUX, Qwen, SDXL)",
+      "url": "https://medium.com/@furkangozukara/lora-rank-alpha-learning-rate-settings-flux-qwen-sdxl-b7b70ccadd93?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-31T15:18:42Z",
+      "excerpt": "Compare LoRA rank, alpha, and learning rate settings for FLUX, Qwen, and SDXL. Continue reading on Medium »",
+      "author": "Furkan Gözükara - PhD Computer Engineer, SECourses",
+      "extra": {},
+      "id": "44fda877cec997cd",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "An AI visibility tracker built from your website can’t find what your website gets wrong",
+      "url": "https://medium.com/@ashutosh_veriprajna/ai-visibility-tracker-prompt-set-blind-spots-df96420cd347?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-31T15:15:28Z",
+      "excerpt": "In 2024 a 30-person company selling security-awareness training took a new name, which an accounting firm in Canada already had. Of 112… Continue reading on Medium »",
+      "author": "Ashutosh Singhal",
+      "extra": {},
+      "id": "e84629d84ff2bfc5",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Why AI search still describes the product you sold two years ago",
+      "url": "https://medium.com/@ashutosh_veriprajna/chatgpt-outdated-information-about-company-a8079a04b89b?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-31T15:15:24Z",
+      "excerpt": "In 2022 a US software company’s help centre published an article titled “Can I manage more than one warehouse?” It said the feature was on… Continue reading on Medium »",
+      "author": "Ashutosh Singhal",
+      "extra": {},
+      "id": "968b86bbe7519788",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Beyond the POC: From Chatbots to Enterprise AI Agents",
+      "url": "https://medium.com/@surabhiravichandra/beyond-the-poc-from-chatbots-to-enterprise-ai-agents-1d1fa8681a25?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-31T14:26:01Z",
+      "excerpt": "Part 1: My Enterprise AI Journey Continue reading on Medium »",
+      "author": "Ravi Chandra Surabhi",
+      "extra": {},
+      "id": "a174e8c6ebba8e1d",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "publishedAt": "2026-12-31T15:09:24Z",
+      "excerpt": "",
+      "author": "saltysalt",
+      "extra": {
+        "points": 113,
+        "comments": 101,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51133791"
+      },
+      "id": "c0031e9907d363a5",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "publishedAt": "2026-12-31T12:16:33Z",
+      "excerpt": "",
+      "author": "ndr",
+      "extra": {
+        "points": 93,
+        "comments": 97,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51131794"
+      },
+      "id": "f0f5e73fa2f266b0",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "publishedAt": "2026-12-31T09:16:33Z",
+      "excerpt": "",
+      "author": "vrganj",
+      "extra": {
+        "points": 406,
+        "comments": 420,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51130327"
+      },
+      "id": "59a42502f5758fb3",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "publishedAt": "2026-12-31T08:50:46Z",
+      "excerpt": "",
+      "author": "jacquesm",
+      "extra": {
+        "points": 1119,
+        "comments": 401,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51130170"
+      },
+      "id": "30ad3e9051d1066c",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "publishedAt": "2026-12-31T08:00:01Z",
+      "excerpt": "",
+      "author": "Brajeshwar",
+      "extra": {
+        "points": 171,
+        "comments": 90,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51129875"
+      },
+      "id": "5217b11db7ee8e25",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "publishedAt": "2026-12-31T06:05:19Z",
+      "excerpt": "",
+      "author": "anon373839",
+      "extra": {
+        "points": 68,
+        "comments": 5,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51129192"
+      },
+      "id": "559739f36e011407",
+      "collectedAt": "2026-12-31T17:25:56.949046+00:00"
     }
   ],
-  "updatedAt": "2026-12-31T07:01:18.183791+00:00"
+  "updatedAt": "2026-12-31T17:25:56.949046+00:00"
 }
