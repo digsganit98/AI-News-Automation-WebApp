@@ -1,0 +1,456 @@
+{
+  "date": "2027-01-01",
+  "runs": [
+    {
+      "runAt": "2026-12-31T23:48:13.103091+00:00",
+      "newItems": 12,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1492,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.107359Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.136625Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.136928Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137139Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 101,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137251Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137355Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137477Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137574Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137663Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137755Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 17,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137845Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137886Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.137914Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.138074Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.138103Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.138195Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.138284Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.138368Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.138472Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.138686Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2026-12-31T23:48:13.138778Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.138863Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.139513Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.139608Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2026-12-31T23:48:13.139691Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.139773Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.139854Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.139935Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 28,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.140017Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 20,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.140146Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2026-12-31T23:48:13.140616Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.140735Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 4,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.140841Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 20,
+          "error": null,
+          "checkedAt": "2026-12-31T23:48:13.140870Z"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "OCR Without Neural Nets",
+      "url": "https://huggingface.co/papers/2612.47867",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition. The shapes of characters and the spaces between them provide clues to both what we are reading and where one character ends and the next…",
+      "author": "Xingsong Ye, Yanglin Huang, Pinxuan Chen, Yuanjie Chen, Zhixian Li, Jinzheng Li, Zhiheng Li, Chenyu Mu, Linnan Zhao, Haojie Zhang, Chenmin Yu, Weiyao Zhang, Yunyan Xiao, Conghan Yue, Shijie Li",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": "https://github.com/YesianRohn/ocr-without-neural-nets",
+        "projectPage": "https://huggingface.co/spaces/Yesianrohn/ocr-without-neural-nets",
+        "arxivUrl": "https://arxiv.org/abs/2612.47867"
+      },
+      "id": "c63302fabd8a535a",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://huggingface.co/papers/2612.47240",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning…",
+      "author": "Faisal Ladhak, Shantanu Acharya, Adi Renduchintala, Brian Chmiel, Santiago Akle Serano, Simeng Sun, Krishna C Puvvada, Boris Ginsburg",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": null,
+        "projectPage": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+        "arxivUrl": "https://arxiv.org/abs/2612.47240"
+      },
+      "id": "4a53dc7600c3beb2",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "aws-whats-new",
+      "sourceName": "AWS What's New",
+      "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+      "publishedAt": "2026-12-30T20:33:00Z",
+      "excerpt": "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run high-volume, latency-sensitive use cases such as document processing, information extraction, and parallel agentic coding on Kimi K3.2 Flash, which delivers fast, cost-efficient results. According to Moonshot AI, Kimi K3.2 Flash is its first Flash model, an open-weight, natively…",
+      "author": "aws@amazon.com",
+      "extra": {},
+      "id": "9ce7fffcc0f580df",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "publishedAt": "2026-12-31T17:56:15Z",
+      "excerpt": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "author": "Pranav Batra",
+      "extra": {},
+      "id": "409a095bc867a4de",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap/",
+      "publishedAt": "2026-12-31T21:37:40Z",
+      "excerpt": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ...",
+      "author": "Latent.Space",
+      "extra": {},
+      "id": "36bb13ccfdd566d1",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "7 RAG Latency Optimization Techniques: Making AI Applications Faster Without Compromising Quality",
+      "url": "https://medium.com/@vani.pedaballi/7-rag-latency-optimization-techniques-making-ai-applications-faster-without-compromising-quality-5202c808787d?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-31T22:07:40Z",
+      "excerpt": "A practical guide using a simple data engineering example. Continue reading on Medium »",
+      "author": "Sreevani Pedaballi(Vani)",
+      "extra": {},
+      "id": "7c60b0202fde6c9a",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Turn a Song Into a Full Beat-Synced AI Music Video or a Script Into a 5-Minute Short Film Without a…",
+      "url": "https://medium.com/@hello_80876/turn-a-song-into-a-full-beat-synced-ai-music-video-or-a-script-into-a-5-minute-short-film-without-a-d1fa6a31967b?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-31T21:36:59Z",
+      "excerpt": "Turning a full song or short script into a cohesive multi-scene video is where most AI video workflows break down. Generating one 5-second… Continue reading on Medium »",
+      "author": "GenMagic Studio & API",
+      "extra": {},
+      "id": "a3ffe21bd5f6a334",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Stop Maintaining Four Sets of AI Rules: Write One .md Context Folder for Every Tool",
+      "url": "https://medium.com/@ai021/stop-maintaining-four-sets-of-ai-rules-write-one-md-context-folder-for-every-tool-19484e548a6e?source=rss------generative_ai-5",
+      "publishedAt": "2026-12-31T18:41:50Z",
+      "excerpt": "How to build one canonical Markdown folder, connect ChatGPT, Claude, Gemini, and Cursor to it, and catch conflicting instructions before… Continue reading on Medium »",
+      "author": "Zafrullah Khan, Ed.D.",
+      "extra": {},
+      "id": "106e6ad7f148a893",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "publishedAt": "2026-12-31T22:05:10Z",
+      "excerpt": "",
+      "author": "EA-3167",
+      "extra": {
+        "points": 70,
+        "comments": 38,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51139415"
+      },
+      "id": "6a1ecda269e9e2bb",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "publishedAt": "2026-12-31T19:27:22Z",
+      "excerpt": "",
+      "author": "billybuckwheat",
+      "extra": {
+        "points": 94,
+        "comments": 34,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51137617"
+      },
+      "id": "26cf138d18d00cd0",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "publishedAt": "2026-12-31T19:00:34Z",
+      "excerpt": "",
+      "author": "miohtama",
+      "extra": {
+        "points": 299,
+        "comments": 170,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51137223"
+      },
+      "id": "d4ba8511066dbccf",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "publishedAt": "2026-12-31T13:49:01Z",
+      "excerpt": "",
+      "author": "Alifatisk",
+      "extra": {
+        "points": 116,
+        "comments": 30,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51132673"
+      },
+      "id": "19fe9ed6aa44afff",
+      "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    }
+  ],
+  "updatedAt": "2026-12-31T23:48:13.103091+00:00"
+}
