@@ -81,7 +81,196 @@
         "model": null,
         "demo": "https://mahirlabibdihan.github.io/SWE-Xplorer/"
       }
+    },
+    {
+      "id": "dory2-0-4b-language-model-uses-a-looping-mechani-c45e79",
+      "createdAt": "2026-12-31T07:06:35.689611+00:00",
+      "headline": "Dory2.0 4B language model uses a looping mechanism to improve accuracy",
+      "summary": "Researchers introduced Dory2.0, a 4-billion parameter language model that reuses the same neural network layers multiple times per token. The model achieves performance comparable to much larger models while reducing output length and offering flexible inference speeds.",
+      "whyItMatters": "It demonstrates a way for smaller language models to achieve high performance through increased computation time rather than massive parameter counts.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.47240"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.47240",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "worv-0-vision-language-model-trained-in-simulati-b44df0",
+      "createdAt": "2026-12-31T07:06:35.689611+00:00",
+      "headline": "WoRV-0 vision-language model trained in simulation for robot control",
+      "summary": "WoRV-0 is a 9-billion parameter vision-language model trained entirely in simulation to control robots by remembering past evidence and reasoning about actions. It achieves high success rates on robot control benchmarks using significantly less training compute than previous methods.",
+      "whyItMatters": "It shows that simulation training can build efficient and capable visual reasoning models for physical robotics.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.47164"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.47164",
+        "code": "https://github.com/worv-ai/WoRV-0",
+        "model": null,
+        "demo": "https://worv-ai.github.io/worv-0/"
+      }
+    },
+    {
+      "id": "omniale-benchmark-evaluates-professional-audio-v-6bde42",
+      "createdAt": "2026-12-31T07:06:35.689611+00:00",
+      "headline": "OmniALE benchmark evaluates professional audio-visual AI agents",
+      "summary": "Researchers released OmniALE, a benchmark of 88 complex professional tasks that require both audio and visual processing. The test evaluates whether AI agents can independently complete real-world media workflows using professional software.",
+      "whyItMatters": "It highlights current performance gaps in handling long-horizon, multi-modal professional tasks with AI agents.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.48994"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.48994",
+        "code": "https://github.com/NJU-LINK/OmniALE",
+        "model": null,
+        "demo": "https://nju-link.github.io/OmniALE/"
+      }
+    },
+    {
+      "id": "precisegen-improves-fine-grained-image-generatio-1bfc30",
+      "createdAt": "2026-12-31T07:06:35.689611+00:00",
+      "headline": "PreciseGen improves fine-grained image generation in multimodal models",
+      "summary": "A new method called PreciseGen addresses limitations in unified multimodal models by enabling more precise image generation and editing. It helps models better handle complex tasks like multi-object composition and specific spatial manipulations.",
+      "whyItMatters": "It enhances the spatial control and accuracy of generative visual models.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.47191"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.47191",
+        "code": "https://github.com/luo0207/PreciseGen",
+        "model": null,
+        "demo": "https://luo0207.github.io/PreciseGen/"
+      }
+    },
+    {
+      "id": "cast-serving-strategy-improves-efficiency-for-mu-dd3bad",
+      "createdAt": "2026-12-31T07:06:35.689611+00:00",
+      "headline": "Cast serving strategy improves efficiency for multi-agent LLM systems",
+      "summary": "Cast is a new approach for serving multi-agent large language model systems that improves efficiency by strategically grouping agents. It leverages shared context to increase cache hits, reducing the computational overhead of running multiple AI agents simultaneously.",
+      "whyItMatters": "It provides a practical way to lower the computational cost and latency of running multiple collaborative AI agents.",
+      "category": "Infrastructure/MLOps",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.46239"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.46239",
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "alibaba-releases-qwen-image-3-5-and-qwen-audio-4-cbb13d",
+      "createdAt": "2026-12-31T07:06:35.689611+00:00",
+      "headline": "Alibaba releases Qwen Image 3.5 and Qwen Audio 4",
+      "summary": "Alibaba has released Qwen Image 3.5, which ranks as the third-best image model, and Qwen Audio 4, which is currently ranked as the top text-to-speech model. Unlike previous versions, these new models are not released with open weights.",
+      "whyItMatters": "It marks a shift for the Qwen series toward closed releases for their top-tier multimodal media models.",
+      "category": "New Model Release",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "new-ai-models-demonstrate-capabilities-in-puzzle-57db25",
+      "createdAt": "2026-12-31T07:06:35.689611+00:00",
+      "headline": "New AI models demonstrate capabilities in puzzle solving and chip design",
+      "summary": "Recent AI models have shown progress in handling complex tasks, such as Claude Opus 5.6 solving a jigsaw puzzle and OpenAI's GPT-Ada helping design a RISC-V processor. The updates highlight ongoing challenges in verifying when an AI agent has successfully completed a task.",
+      "whyItMatters": "It illustrates the expanding utility of frontier models in specialized engineering and logical reasoning tasks.",
+      "category": "Industry Use Case",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Cross-cloud",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Emergent",
+      "sources": [
+        {
+          "name": "The Sequence",
+          "url": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-b37"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
     }
   ],
-  "updatedAt": "2026-12-30T23:57:54.396678+00:00"
+  "updatedAt": "2026-12-31T07:06:41.441508+00:00"
 }
