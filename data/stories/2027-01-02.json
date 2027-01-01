@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-02",
+  "stories": [
+    {
+      "id": "abforge-framework-enables-llms-to-design-control-b36c77",
+      "createdAt": "2027-01-01T23:58:34.058717+00:00",
+      "headline": "ABForge framework enables LLMs to design controlled ablation studies",
+      "summary": "Researchers released ABForge, a post-training framework that guides large language models in creating ablation studies to pinpoint which components drive performance. The resulting ABForge-8B model outperforms larger open-source models on benchmark tasks for test objective identification and protocol synthesis.",
+      "whyItMatters": "It provides a systematic way for LLMs to generate and evaluate scientific experiments, improving model interpretability and research efficiency.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.49973"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.49973",
+        "code": "https://github.com/SlowGuess/Abforge",
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "metaenv-framework-adapts-human-centric-environme-19ea39",
+      "createdAt": "2027-01-01T23:58:34.058717+00:00",
+      "headline": "MetaEnv framework adapts human-centric environments for AI agents",
+      "summary": "MetaEnv introduces a new approach that modifies existing human-oriented environments to better accommodate AI agents, using shared conventions to transfer experience across settings. The method achieves state-of-the-art performance on several real-world benchmarks.",
+      "whyItMatters": "By aligning environments with agent capabilities, it can accelerate the deployment of robust AI agents in practical applications.",
+      "category": "Framework/Tooling",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.39189"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.39189",
+        "code": "https://github.com/Violet24K/MetaEnv",
+        "model": null,
+        "demo": null
+      }
+    }
+  ],
+  "updatedAt": "2027-01-01T23:58:36.075453+00:00"
+}
