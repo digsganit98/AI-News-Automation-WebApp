@@ -556,6 +556,284 @@
           "checkedAt": "2027-01-01T07:25:55.963014Z"
         }
       ]
+    },
+    {
+      "runAt": "2027-01-01T17:38:30.354680+00:00",
+      "newItems": 11,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1492,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.357409Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.380559Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.380835Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381003Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 101,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381093Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381188Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381263Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381329Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381392Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381456Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 13,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381524Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381557Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381580Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381693Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381715Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381782Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381846Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381907Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 0,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.381968Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.382144Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2027-01-01T17:38:30.382212Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.382272Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.382792Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.382859Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2027-01-01T17:38:30.382920Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.382980Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.383041Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.383102Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 28,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.383173Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 18,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.383270Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2027-01-01T17:38:30.383634Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 15,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.383717Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 4,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.383793Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 20,
+          "error": null,
+          "checkedAt": "2027-01-01T17:38:30.383814Z"
+        }
+      ]
     }
   ],
   "items": [
@@ -982,7 +1260,164 @@
       },
       "id": "002551760e9271c6",
       "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "excerpt": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask…",
+      "author": "Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou, Chengjing Yuan, Wende Tan, ZY Cui, Jingkang Yang, Shiqi Yang, Liang Wang, Chenyang Si",
+      "extra": {
+        "upvotes": 19,
+        "githubRepo": null,
+        "projectPage": "https://wozengyi.github.io/RoboITT/",
+        "arxivUrl": "https://arxiv.org/abs/2612.51119"
+      },
+      "id": "a445a69c7dd36228",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "hf-trending",
+      "sourceName": "Hugging Face Trending Models",
+      "title": "Trending model: Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "publishedAt": null,
+      "excerpt": "",
+      "author": null,
+      "extra": {
+        "likes": 18388,
+        "trendingScore": 387,
+        "task": "image-to-video"
+      },
+      "id": "04ce1345cda98e37",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "LLM Memory in August 2026 — How Long Should “This Time” Last?",
+      "url": "https://medium.com/@mouli9/llm-memory-in-august-2026-how-long-should-this-time-last-620302a20c25?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T17:16:32Z",
+      "excerpt": "AI-generated illustration of Mount Rainier from a window seat. Continue reading on Medium »",
+      "author": "Mouli BC",
+      "extra": {},
+      "id": "8331923cfda33fd1",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "A Belated Christmas Gift for a Friend You Can Make From One Photo",
+      "url": "https://medium.com/@lowellzhong/a-belated-christmas-gift-for-a-friend-you-can-make-from-one-photo-16df6d93158b?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T16:54:51Z",
+      "excerpt": "Turn a holiday memory into a personal thank-you song with Song.bio, even if you’ve already sent the photos. Continue reading on Medium »",
+      "author": "lowellzhong",
+      "extra": {},
+      "id": "1af6d2413dffb629",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "The Agent Is Not the System",
+      "url": "https://medium.com/@naraharihegde73/the-agent-is-not-the-system-132e5539e02c?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T16:39:32Z",
+      "excerpt": "What Happens When AI Agents Enter the Enterprise? Continue reading on Medium »",
+      "author": "Naraharihegde",
+      "extra": {},
+      "id": "ad77db9b09791357",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Why AI Video Faces Warp Mid-Clip, and 5 Fixes That Help",
+      "url": "https://medium.com/@nue_ai_video/why-ai-video-faces-warp-mid-clip-and-5-fixes-that-help-0c541416ccc6?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T16:23:52Z",
+      "excerpt": "Reduce face drift with a reference image, one motion per shot, and small test runs Continue reading on Medium »",
+      "author": "Nue",
+      "extra": {},
+      "id": "e540a0f47515d604",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "What Exactly Is Generative AI? Understanding the Technology Behind Artificial Intelligence",
+      "url": "https://medium.com/@krishtidas2004/what-exactly-is-generative-ai-understanding-the-technology-behind-artificial-intelligence-d7b1051ca5fc?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T16:22:17Z",
+      "excerpt": "From simple prompts to complex AI-generated content, let’s understand what Generative AI actually is, how it works, and what makes it so… Continue reading on Medium »",
+      "author": "Krishti Das",
+      "extra": {},
+      "id": "f23898a020ad054d",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "publishedAt": "2027-01-01T15:42:20Z",
+      "excerpt": "",
+      "author": "tjansen",
+      "extra": {
+        "points": 137,
+        "comments": 89,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51147905"
+      },
+      "id": "0d418c92aa20eeaa",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "publishedAt": "2027-01-01T15:04:49Z",
+      "excerpt": "",
+      "author": "kordlessagain",
+      "extra": {
+        "points": 264,
+        "comments": 178,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51147543"
+      },
+      "id": "c988cf4f6af06b95",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "publishedAt": "2026-12-31T22:05:00Z",
+      "excerpt": "",
+      "author": "gregsadetsky",
+      "extra": {
+        "points": 66,
+        "comments": 12,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51139410"
+      },
+      "id": "c51bb738074d1e24",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "publishedAt": "2026-12-31T15:09:57Z",
+      "excerpt": "",
+      "author": "lokicik",
+      "extra": {
+        "points": 54,
+        "comments": 22,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51133798"
+      },
+      "id": "6f655316353fe9be",
+      "collectedAt": "2027-01-01T17:38:30.354680+00:00"
     }
   ],
-  "updatedAt": "2027-01-01T07:25:55.916887+00:00"
+  "updatedAt": "2027-01-01T17:38:30.354680+00:00"
 }
