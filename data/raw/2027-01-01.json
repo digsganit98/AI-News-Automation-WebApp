@@ -278,6 +278,284 @@
           "checkedAt": "2026-12-31T23:48:13.140870Z"
         }
       ]
+    },
+    {
+      "runAt": "2027-01-01T07:25:55.916887+00:00",
+      "newItems": 19,
+      "health": [
+        {
+          "source": "openai",
+          "sourceName": "OpenAI",
+          "ok": true,
+          "items": 1492,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.921405Z"
+        },
+        {
+          "source": "deepmind",
+          "sourceName": "Google DeepMind",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.957163Z"
+        },
+        {
+          "source": "huggingface",
+          "sourceName": "Hugging Face",
+          "ok": true,
+          "items": 100,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.957522Z"
+        },
+        {
+          "source": "bair",
+          "sourceName": "BAIR Blog",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.957801Z"
+        },
+        {
+          "source": "mistral",
+          "sourceName": "Mistral AI",
+          "ok": true,
+          "items": 101,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.957960Z"
+        },
+        {
+          "source": "microsoft-research",
+          "sourceName": "Microsoft Research",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.958105Z"
+        },
+        {
+          "source": "nvidia",
+          "sourceName": "NVIDIA (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.958241Z"
+        },
+        {
+          "source": "nvidia-developer",
+          "sourceName": "NVIDIA Developer (generative AI)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.958372Z"
+        },
+        {
+          "source": "meta-engineering",
+          "sourceName": "Meta Engineering (ML)",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.958517Z"
+        },
+        {
+          "source": "qwen",
+          "sourceName": "Qwen",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.958645Z"
+        },
+        {
+          "source": "hf-papers",
+          "sourceName": "Hugging Face Daily Papers",
+          "ok": true,
+          "items": 16,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.958767Z"
+        },
+        {
+          "source": "hf-trending",
+          "sourceName": "Hugging Face Trending Models",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.958822Z"
+        },
+        {
+          "source": "aws-whats-new",
+          "sourceName": "AWS What's New",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.958861Z"
+        },
+        {
+          "source": "aws-ml-blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.959067Z"
+        },
+        {
+          "source": "azure-blog",
+          "sourceName": "Azure Blog",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.959106Z"
+        },
+        {
+          "source": "google-cloud-ai",
+          "sourceName": "Google Cloud AI Blog",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.959241Z"
+        },
+        {
+          "source": "databricks",
+          "sourceName": "Databricks",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.959372Z"
+        },
+        {
+          "source": "snowflake",
+          "sourceName": "Snowflake",
+          "ok": true,
+          "items": 6,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.959542Z"
+        },
+        {
+          "source": "arxiv",
+          "sourceName": "arXiv (cs.AI, cs.CL)",
+          "ok": true,
+          "items": 8,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.959667Z"
+        },
+        {
+          "source": "latent-space",
+          "sourceName": "Latent Space",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.959924Z"
+        },
+        {
+          "source": "import-ai",
+          "sourceName": "Import AI",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'",
+          "checkedAt": "2027-01-01T07:25:55.960061Z"
+        },
+        {
+          "source": "interconnects",
+          "sourceName": "Interconnects",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.960183Z"
+        },
+        {
+          "source": "ahead-of-ai",
+          "sourceName": "Ahead of AI",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.961035Z"
+        },
+        {
+          "source": "ai-snake-oil",
+          "sourceName": "AI Snake Oil",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.961203Z"
+        },
+        {
+          "source": "the-sequence",
+          "sourceName": "The Sequence",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thesequence.substack.com/feed'",
+          "checkedAt": "2027-01-01T07:25:55.961346Z"
+        },
+        {
+          "source": "one-useful-thing",
+          "sourceName": "One Useful Thing",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.961501Z"
+        },
+        {
+          "source": "bens-bites",
+          "sourceName": "Ben's Bites",
+          "ok": true,
+          "items": 3,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.961646Z"
+        },
+        {
+          "source": "medium-genai",
+          "sourceName": "Medium (generative-ai)",
+          "ok": true,
+          "items": 5,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.961779Z"
+        },
+        {
+          "source": "anthropic",
+          "sourceName": "Anthropic",
+          "ok": true,
+          "items": 28,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.961904Z"
+        },
+        {
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "ok": true,
+          "items": 17,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.962082Z"
+        },
+        {
+          "source": "reddit",
+          "sourceName": "Reddit",
+          "ok": false,
+          "items": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning+LocalLLaMA+singularity+artificial/top/.rss?t=day'",
+          "checkedAt": "2027-01-01T07:25:55.962641Z"
+        },
+        {
+          "source": "ai-explained",
+          "sourceName": "AI Explained",
+          "ok": true,
+          "items": 10,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.962812Z"
+        },
+        {
+          "source": "krish-naik",
+          "sourceName": "Krish Naik",
+          "ok": true,
+          "items": 2,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.962968Z"
+        },
+        {
+          "source": "web-search",
+          "sourceName": "Web search",
+          "ok": true,
+          "items": 20,
+          "error": null,
+          "checkedAt": "2027-01-01T07:25:55.963014Z"
+        }
+      ]
     }
   ],
   "items": [
@@ -450,7 +728,261 @@
       },
       "id": "19fe9ed6aa44afff",
       "collectedAt": "2026-12-31T23:48:13.103091+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "excerpt": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal…",
+      "author": "Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison Zhu, Yuchen Zhou, Saurabh Gupta, C. Karen Liu, Dhruv Shah, Huan Zhang, Jiayuan Mao",
+      "extra": {
+        "upvotes": 22,
+        "githubRepo": "https://github.com/jyzhang1208/DreamOne",
+        "projectPage": "https://projects.thelabone.org/dreamone/",
+        "arxivUrl": "https://arxiv.org/abs/2612.51192"
+      },
+      "id": "943c3227d96c0a07",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "excerpt": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present…",
+      "author": "Weifeng Lin, Xuecheng Wu, Ruiqi Yan, Chaojun Ni, Haotian Hou, Ganlong Zhao, Yuning Zhang, Yufei Liu, Hao Li, Huangxuan Lin, Xuanyao Tian, Yitao Huang, Siyuan Huang, Jianbo Liu, Xiaogang Wang, Hongsheng Li",
+      "extra": {
+        "upvotes": 10,
+        "githubRepo": null,
+        "projectPage": null,
+        "arxivUrl": "https://arxiv.org/abs/2612.47935"
+      },
+      "id": "a280e0ca9176132d",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "hf-papers",
+      "sourceName": "Hugging Face Daily Papers",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "excerpt": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for…",
+      "author": "Xuanwang Zhang, Yuteng Han, Xinyu Liu, Junze Zhu, Kaiyuan Peng, Yumeng Zhang, Kunze Meng, Yanquan Chen, Mingyu Pei, Zheng Ma, Lewei Lu, Zhen Wu, Xinyu Dai",
+      "extra": {
+        "upvotes": 11,
+        "githubRepo": "https://github.com/NJUNLP/webProgramBench",
+        "projectPage": "https://webprogrambench.com/",
+        "arxivUrl": "https://arxiv.org/abs/2612.44359"
+      },
+      "id": "50aac09a67214ac9",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "excerpt": "arXiv:2612.49216v1 Announce Type: new \nAbstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking…",
+      "author": "Shih-Hsuan Chiu, Ming-Syan Chen",
+      "extra": {},
+      "id": "ed8be17efa559bf7",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "excerpt": "arXiv:2612.49247v1 Announce Type: new \nAbstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven…",
+      "author": "Mir Arshad Ali Talpur",
+      "extra": {},
+      "id": "53f01f9d4d73e329",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "excerpt": "arXiv:2612.49257v1 Announce Type: new \nAbstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished…",
+      "author": "Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mukiibi",
+      "extra": {},
+      "id": "6df598163a5f4190",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "excerpt": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight…",
+      "author": "Jaeseok Kim, Anand Kumar Mishra",
+      "extra": {},
+      "id": "fd1ba3256c7eda42",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "excerpt": "arXiv:2612.49305v1 Announce Type: new \nAbstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six…",
+      "author": "Lucky Adoh",
+      "extra": {},
+      "id": "69c9e81b10f5690e",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "excerpt": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that…",
+      "author": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Dupriez, Rafael Macalaba, Mehmood Asghar",
+      "extra": {},
+      "id": "b09d6c3ace9b1933",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "excerpt": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out…",
+      "author": "Agastya Seth, Yash Tomar, Sehej Jain",
+      "extra": {},
+      "id": "7a19a7d45a97a2d7",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "arxiv",
+      "sourceName": "arXiv (cs.AI, cs.CL)",
+      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+      "url": "https://arxiv.org/abs/2612.49345",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "excerpt": "arXiv:2612.49345v1 Announce Type: new \nAbstract: Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric critiques,…",
+      "author": "Jun Qin, Moustafa Alzantot, Zhen Lin, Chu-Cheng Lin, Yunting Song",
+      "extra": {},
+      "id": "3e1a63f97017a8af",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "publishedAt": "2027-01-01T02:03:22Z",
+      "excerpt": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "author": "swyx .ai",
+      "extra": {},
+      "id": "44ad8013e6c94502",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Best AI 3D Model Generators in 2026: From Text and Images to Printable Models",
+      "url": "https://medium.com/@jiaalezhang/best-ai-3d-model-generators-in-2026-from-text-and-images-to-printable-models-ba4f2f6defdf?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T06:30:29Z",
+      "excerpt": "This comparison was generated with AI using publicly available product information. Continue reading on Medium »",
+      "author": "Gailoo",
+      "extra": {},
+      "id": "7e1372207c1d46c0",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Every word was right. Then I looked at the mouths of six talking AI clips",
+      "url": "https://medium.com/@embrylabs/every-word-was-right-then-i-looked-at-the-mouths-of-six-talking-ai-clips-44069aa6e1a1?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T05:24:45Z",
+      "excerpt": "This text was made with AI for E-Labs. The check was done on 1 January 2027 with two clips from E-Labs and four clips from an open MiniMax… Continue reading on Medium »",
+      "author": "E-Labs AI",
+      "extra": {},
+      "id": "9c6211c2bd2ab452",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Build vs Buy vs Partner for Enterprise AI in 2027",
+      "url": "https://medium.com/@smitgohel39/build-vs-buy-vs-partner-for-enterprise-ai-in-2027-436d442fcf1b?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T04:27:34Z",
+      "excerpt": "US buyers are no longer asking whether to “do AI.” They are asking which operating model gets a useful system into production without… Continue reading on Medium »",
+      "author": "Smitgohel",
+      "extra": {},
+      "id": "e8951119b322477f",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "medium-genai",
+      "sourceName": "Medium (generative-ai)",
+      "title": "Model Makers Are Building Their Own Agents. What Happens to the Platforms in Between?",
+      "url": "https://medium.com/@oulyjade/model-makers-are-building-their-own-agents-what-happens-to-the-platforms-in-between-031feb756520?source=rss------generative_ai-5",
+      "publishedAt": "2027-01-01T04:12:32Z",
+      "excerpt": "Notes from ByteDance’s Volcano Engine conference, and a 1.4% that didn’t mean what I thought. Continue reading on Medium »",
+      "author": "Oulyjade",
+      "extra": {},
+      "id": "41b8ba745b0264d6",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses",
+      "publishedAt": "2027-01-01T02:27:19Z",
+      "excerpt": "",
+      "author": "sexy_seedbox",
+      "extra": {
+        "points": 61,
+        "comments": 6,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51141956"
+      },
+      "id": "7096ae37dff81e2c",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "publishedAt": "2027-01-01T01:20:18Z",
+      "excerpt": "",
+      "author": "HotGarbage",
+      "extra": {
+        "points": 157,
+        "comments": 39,
+        "discussionUrl": "https://news.ycombinator.com/item?id=51141318"
+      },
+      "id": "fa35ced1d3e0e8e6",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
+    },
+    {
+      "source": "web-search",
+      "sourceName": "Web search",
+      "title": "AI Pricing Benchmarks 2026: 40+ Vendors Compared",
+      "url": "https://aibizmaster.com/pricing-benchmarks",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "excerpt": "# The complete AI pricing benchmark: every category, verified against official sources\n## LLM API pricing: OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Mistral, Cohere & the infrastructure layer\nWhere pricing diverges sharply is provider strategy: OpenAI and Anthropic price at the premium end for frontier capability; DeepSeek, Mistral's smaller models, and Amazon's Nova family compete aggressively on price for high-volume, simpler workloads; Groq and Together AI compete on inference speed…",
+      "author": null,
+      "extra": {
+        "query": "Meta AI OR xAI OR Cohere OR DeepSeek new model",
+        "score": 0.68
+      },
+      "id": "002551760e9271c6",
+      "collectedAt": "2027-01-01T07:25:55.916887+00:00"
     }
   ],
-  "updatedAt": "2026-12-31T23:48:13.103091+00:00"
+  "updatedAt": "2027-01-01T07:25:55.916887+00:00"
 }

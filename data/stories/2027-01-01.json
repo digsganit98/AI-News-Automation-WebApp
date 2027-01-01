@@ -27,7 +27,204 @@
         "model": null,
         "demo": null
       }
+    },
+    {
+      "id": "slmcoach-and-assayer-improve-efficiency-and-safe-ed8be1",
+      "createdAt": "2027-01-01T07:34:13.984322+00:00",
+      "headline": "SLMCoach and Assayer improve efficiency and safety for small language models on edge devices",
+      "summary": "Researchers introduced SLMCoach to use context-adaptive caching for better memory efficiency, alongside Assayer, which uses compilation strategies for deploying tool-using models locally. These methods aim to make small language models more practical and safer for edge hardware.",
+      "whyItMatters": "Optimizing local execution is crucial for deploying privacy-preserving and responsive AI applications on consumer and edge devices.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.49216"
+        },
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.49335"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "agent-native-compliance-database-designed-to-mee-53f01f",
+      "createdAt": "2027-01-01T07:34:13.984322+00:00",
+      "headline": "Agent-native compliance database designed to meet EU regulations",
+      "summary": "A new paper proposes a database system that creates verifiable records to help AI agents comply with regulations like the EU AI Act, DORA, and GDPR. The design includes features for data erasure and tamper protection.",
+      "whyItMatters": "Providing verifiable compliance records helps organizations navigate complex legal frameworks when deploying autonomous AI agents.",
+      "category": "Policy & Safety",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.49247"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "akili-framework-helps-language-models-manage-mem-6df598",
+      "createdAt": "2027-01-01T07:34:13.984322+00:00",
+      "headline": "Akili framework helps language models manage memory and user exposure",
+      "summary": "The Akili framework formalizes how language models distinguish between recognizing prior user information and recalling exact details. This helps models manage bounded memory more effectively during interactions.",
+      "whyItMatters": "Better memory management improves the contextual awareness and long-term utility of conversational AI systems.",
+      "category": "Methodology",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.49257"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "study-examines-the-reliability-of-language-model-69c9e8",
+      "createdAt": "2027-01-01T07:34:13.984322+00:00",
+      "headline": "Study examines the reliability of language model self-reports",
+      "summary": "Researchers investigated whether language models accurately report their internal states or simply reflect expectations from the prompt. The study compares activation patterns to evaluate the validity of these introspective reports.",
+      "whyItMatters": "Understanding whether language models can reliably report internal states is essential for safety monitoring and interpretability research.",
+      "category": "Research",
+      "importance": 3,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.49305"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "self-critic-reinforcement-learning-enables-model-3e1a63",
+      "createdAt": "2027-01-01T07:34:13.984322+00:00",
+      "headline": "Self-Critic Reinforcement Learning enables models to improve without external teachers",
+      "summary": "A new framework allows a single model to improve by judging its own output against specific rubrics. Training on these self-critiques boosts performance in mathematics and other tasks without needing external teacher models.",
+      "whyItMatters": "Self-improvement techniques reduce the reliance on expensive human annotations or larger teacher models for training capable AI.",
+      "category": "Methodology",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "arXiv (cs.AI, cs.CL)",
+          "url": "https://arxiv.org/abs/2612.49345"
+        }
+      ],
+      "goDeeper": {
+        "paper": null,
+        "code": null,
+        "model": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "dreamone-and-reflex-rua-advance-video-generation-943c32",
+      "createdAt": "2027-01-01T07:34:13.984322+00:00",
+      "headline": "DreamOne and Reflex-RUA advance video generation and control for robotics",
+      "summary": "DreamOne uses generated future videos to help world-action models improve generalization on unseen tasks without physical demonstrations, while Reflex-RUA pairs vision-language models with fast action policies for efficient robotics control. These frameworks address key bottlenecks in robotic data scarcity and control latency.",
+      "whyItMatters": "Combining generative video and efficient action policies helps robotics systems learn and adapt faster in real-world environments.",
+      "category": "Methodology",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.51192"
+        },
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.47935"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.51192",
+        "code": "https://github.com/jyzhang1208/DreamOne",
+        "model": null,
+        "demo": "https://projects.thelabone.org/dreamone/"
+      }
+    },
+    {
+      "id": "new-benchmark-tests-if-ai-coding-agents-can-rebu-50aac0",
+      "createdAt": "2027-01-01T07:34:13.984322+00:00",
+      "headline": "New benchmark tests if AI coding agents can rebuild live web apps from scratch",
+      "summary": "Researchers introduced webProgramBench to evaluate whether AI coding agents can reconstruct complete web applications by interacting with them directly without seeing source code. The benchmark uses automated tests to verify user interface, backend, and storage functionality across real-world applications.",
+      "whyItMatters": "Rigorous benchmarking of autonomous coding agents on live applications accelerates the development of reliable software engineering assistants.",
+      "category": "Methodology",
+      "importance": 4,
+      "status": "new",
+      "followUpOf": null,
+      "cloudPlatform": "Open-source",
+      "industryVertical": "Cross-industry",
+      "researcher": "Nivethitha",
+      "sourceType": "Directed",
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.44359"
+        }
+      ],
+      "goDeeper": {
+        "paper": "https://arxiv.org/abs/2612.44359",
+        "code": "https://github.com/NJUNLP/webProgramBench",
+        "model": null,
+        "demo": "https://webprogrambench.com/"
+      }
     }
   ],
-  "updatedAt": "2026-12-31T23:51:23.278835+00:00"
+  "updatedAt": "2027-01-01T07:34:27.382644+00:00"
 }
